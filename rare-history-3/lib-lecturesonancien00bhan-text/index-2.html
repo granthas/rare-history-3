@@ -1,0 +1,616 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-lecturesonancien00bhan-text/index-2.html">
+<link rel="prev" href="appendix-i-manu.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on the ancient history of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-carmichael-lectures-1918-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Carmichael Lectures, 1918-20
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-aryan-colonisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Lecture I. ARYAN COLONISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-political-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Lecture II. POLITICAL HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-administrative-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. ADMINISTRATIVE HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectureiv-administrative-history-coned.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE—IV. ADMINISTRATIVE History (Conéd.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix. I. MANU.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>[Abbreviations—Buddh, = Buddhist ; cap.=capital ; — cont.=contemporary; d.=daughter ; dy.=dynasty; f.=father; Gh.= Greek; k.=king; .=name or note; q.=queen; 7.=river; s.=son; Sh.= Sanskrit]. Abastanoi . n. of a tribe in the Panjab mentioned by Arrian,</p>
+<ol>
+<li>Abhaya . Ss. of k. Bimbisara, 74, 75. Acharyas . teachers, 100, 109, 111. n. 1, 145. Adi-parvan .. 102, 107. Aditya . god, 106, Agastya : Brahman sage; crossed the Vindhyas and carried Aryan Civilisation to the south, 18;</li>
+</ol>
+<p>his fight with the Rakshasas, 20, Agastya’s Hill</p>
+<p>. Mount Agastier in the Tinnevelly dist. where</p>
+<p>Agastya is supposed to have finally retired, 18. Agastya-tirtha</p>
+<p>- n. of a sacred place mentioned in the Mahabharata, 13, n. Aggaiiiia-suttanta co HA. Agni</p>
+<p>- god, 106. Ahichchhatra (Ahikshetra)</p>
+<p>- cap. of Uttara-Pafichala, 52. Aikshvakavas</p>
+<p>. n. of a dy., 56. Ailavarméa</p>
+<p>. n. of a dy., 16 &amp;n, Airavata w. 94, 95, Aitareya-Brahmana</p>
+<p>» 2,38, 21, 85. Ajaka ( Ajjaka)</p>
+<p>.. Aryaka, k. of Ujjain. See nuder Aryaka. Ajatasatru</p>
+<p>_k. of Magadha, s. of Bimbisara and cont.</p>
+<p>of Buddha, 57, 66, 67, 74.79;</p>
+<p>story about the murder of his father</p>
+<p>Bimbisara at the instigation of Devadaita,</p>
+<p>75-6; war between Ajatagatru and</p>
+<p>Pasenadi, final defeat of Ajatasatru, 76-7;</p>
+<p>war with the Lichchhavis, defeat of the</p>
+<p>Lichchhavis and their allies, the Mallas,</p>
+<p>77-9. Akouphis</p>
+<p>... president of the Nysians sent to Alexander at Nysa, 159, 194 Ambapali</p>
+<p>. q. of Bimbisara, 75. Ambashthas</p>
+<p>. n. of a tribe mentioned in the Mahabharata, same as Abastanoi, Sambastoi, Sabarcae and</p>
+<p>Sabagrae of the historians of Alexander, 158. Ambhiyah</p>
+<p>. corrected into a@charyah by Jacobi, 89 &amp; n. 1.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">1</a></sup></p>
+<p>.. a tribe, 144; identified with the Assyrian Asuras</p>
+<p>145, n. 1.</p>
+<p>_n.of a town occurring on the ‘negama’ Atakataka coins, 176,</p>
+<p>.. 110. Atharvaveda Bavarin</p>
+<p>.n.of a Brahman guru, description of his route to the North, 4-5, 19, 22. Bengali language</p>
+<p>.. Dravidian elements in, 27-8. Bhaddasala-Jataka Bhaddavatika</p>
+<p>.. n. of a she-elephant of k. Udayana, 59. Bodhi s. of k. Udayana, ruler of the Bhagga country, 63; Buddha’s sermon to, 69-70. Bodhi-rajakwmara-sutta... 68 Brahma</p>
+<p>. god, 92-4, 96, 120, 126, 128.<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">2</a></sup> 198</p>
+<p>.. n. of a Gk, lady occurring in a farce of the Charition second century A.D., 36.</p>
+<p>. a Sakya township, 160. Chatnma Chellana.</p>
+<p>. d. of Chetaka, a Lichchhavi chief, 74. Kshatriya tribes e.g. the Bhojas, Ailas and the Ikshvakus, 14-17; Agastya, an Aryan sage, accepted by the Tamil. people as the founder of their language and literature, 18 ; migration of the Rishis for missionary Devapi w« S. of k. Pratipa, 136. Devarata</p>
+<p>. adopted s. of Visvimitra, 3. Dhambhika</p>
+<p>. un. of a village, 177. Dhana</p>
+<p>. k. of the Nanda dy., 83. Dhanafijaya</p>
+<p>... k. of the Brahmadatta dy., 57.<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">3</a></sup> with vajan, means ‘the political rule of Many,’ 147; Kshatriya tribes having Collegiate Sovereign: Lichchhavis and Mallas, 148-50, 156; Madrakas, Kukuras, Kurns and Pafichdlas, 156; composed of</p>
+<p>. (state) ‘where Gana is the ruling authority’, Gana-raya</p>
+<ol>
+<li>Gauragiras</li>
+</ol>
+<p>. author of an Arthasdstra of the pre-Kautilyan period, 91, 96,97, 109, 112.</p>
+<p>. author of a Dharmasitra, 123. Gautama Itihasa</p>
+<p>. Kautilya’s definition of, 107-8, 108, n. 2, 110. Jaggayapeta</p>
+<p>.. Buddh. stépa at, 16 ; inscriptions,29. Jalika</p>
+<p>. 8. of Kalasgoka, 82. James IT</p>
+<p>. k. of England ; Parliamentary speech on the</p>
+<p>Divine Origin of Kingship, 130. 204:</p>
+<p>a work on Arthasastra, 97. Kamandukiya Nitisara ...</p>
+<p>. country, 48, 54; three meanings of, according Kamboja to Panini, 6. Kambujiya</p>
+<p>. n. of the Kamboja people in Ancient Persian inscriptions, 55.</p>
+<p>110; members of political Samgha designated kings by, 148-150. ... USanas, author of an Arthasastra, 93, 96, 104, Kavi</p>
+<p>111. See under USanas.<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">4</a></sup></p>
+<p>48 ; position of, 52; a tribal Samgha, 156;</p>
+<p>political constitutions of, 164-5. Kurukshetra ... country, 53. Kufinara ... modern Kasia, 5, 156. Kusumapura ... another n. for Patalipatra 79. Kutumbin ... head of the Aryan household, 163. Lalitavistara ... @ Buddh. work, 153, Lavanaka ... n. of a village, 62. Lichchhavi kumaras ... 150. Lichchhavis ... a tribal Samgha, 51, 74, 77, 78,79, 114, 148,</p>
+<p>149, 150, 154, 155, 156, 167-8, 179, 180. Locke .. 119. Machchha (Matsya) ... n. of a tribe and one of the Sixteen Great</p>
+<p>. Countries, 48 ; position of, 52-3. Madhariputra Sri-Virapurushadatta... an Ikshvaku king, 16 &amp; n. 4. Madoura (or Madura) ... cap. of the Pandyas in the South, 11. Madura ... a city, the ‘Mathuri’ of the eastern Archipelago, 12. Madbura ... Mathura, cap. of the Sttrasenas, 11, 53. MadhyadeSa ... Middle Country, 11, 42, 48, 44, 45, 46, 47, 48,</p>
+<p>147 ; situation of, according to Manu, 42, according to the Vinaya-pitaka, 43; its western boundary, the river Sarasvati, Madhyamika ... 0. of a province and cap., 173 &amp; n. 3. Madhyamikas ... 173, n. 8, 174; a democracy, 174. Madrakas ... a tribal Samgha, 156. Magadha ... one of the Sixteen Great Countries, modern</p>
+<p>Bihar ; 22, 39, 40, n.1, 48, 49, 50, 56,</p>
+<p>57, 59, 60, 62, 63, 67, 69, 71, 72,73, '78, 79,</p>
+<p>. 81, 82, 83, 84, 114; cap. transferred to</p>
+<p>Pataliputra from Rajagriha shortly after the death of Buddha, 50; dys. of, 67-86. Magadhamn puram ... cap. of Magadha, denotes Vesali, 72. Magadhi ... language, 39, 40, 41. Magandiya ... aq. of Udayana, 59. Mahabharata 1. 8, 15, 18, 52, 58, 91, 97, 108, 104, 111, 112,</p>
+<p>113, 131, 132, 136. Mahajana-sammata ... 121. os Maha-Kachehayana ... a Buddh. missionary, 48, 45. Mahakosala ... k., f. of Pasenadi, 76.</p>
+<p>.. a Sikya, 66, Mahanaman Mahanandin</p>
+<p>. k. of the Nanda dy. 68. Mahapadma</p>
+<p>.n. of a Nanda k., 83-5. See also under Ugrasena-Mahapadma. Maha-parinibbana-<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">5</a></sup> 208 Malloi (Malavas)</p>
+<p>... a tribe, 158. Maltecorae</p>
+<p>... @ tribe, 160, n. 1. Manavi Arthavidya Manavah</p>
+<p>. a School of Hindu Polity, 89.</p>
+<p>. ak, of 8. India, 33, n. 1. Mulananda Mitibas</p>
+<p>. n, of a leatherworker, 30. Naga</p>
+<p>. the last k. of the family of Bimbiséra, 71, 80. Naga-Dasaka 210 Pali language</p>
+<p>. 22, 24, n. 1, 81 &amp; un. 1, 382, 33, 34, 35, 38,</p>
+<p>39, 41.</p>
+<p>. 33, 34, Pallava dy.</p>
+<p>. n. of a Kshatriya tribe and country, 14; one Pajichala of the Sixteen Great Countries, 48; position<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">6</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">7</a></sup></p>
+<p>211 Patitthana (Pratish-</p>
+<p>Nizam’s territory, thana)</p>
+<p>. cap, of Mulaka, Paithan, cap. of Aila</p>
+<p>4, 5, 15-16,</p>
+<p>Pururavas, 15-16.</p>
+<p>. Town people, citizen, 186-7. 212 Pundras</p>
+<p>. 3, 21, 40, n. 1. Pupphavati</p>
+<p>. an. of Benares, 50. Pura</p>
+<p>.. cap. town, 175. Ptrana-kassapa</p>
+<p>.- 142, Puranas</p>
+<p>. 8,9, 17, 56, 57, 58, 63, 64,65, 67, 68, 69, 71, 72,<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">8</a></sup></p>
+<p>.n. of a r., boundary between Kosala and Sadanira</p>
+<p>Videha, 14. Sagara</p>
+<p>. 136.</p>
+<p>... grandfather of k. Udayana, 58. Sahasranika Sakatavyuha<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">9</a></sup> 214 Sauvira</p>
+<p>.. country, 24, 106. Savatthi (Sravasti)</p>
+<p>. cap. of Kosala, 5,19, 51, 66, 77 ; identification of, 51. Savitri,</p>
+<p>... god, 128. Seleukos Nicator Sonahsepa adopted s. of Visvamitra, 3, 21. Sirasena</p>
+<p>.n. of a tribe and country,</p>
+<p>48; position of, 53. Surashtra</p>
+<p>. country, 238, 24, 48. Surudhana</p>
+<p>. an. of Benares, 50 216 Usanas</p>
+<p>.. 97, 185. Usiraddhaja</p>
+<p>. n. of a mountain, 43.</p>
+<p>. country, not included in the Uttarapatha, 44, Utkala</p>
+<p>. 16, n. 4, 17, n. Uttara-Kosala</p>
+<p>. k. of Kosala; discourse with Brihaspati, 106, Vasnmanas</p>
+<p>189.</p>
+<p>. a pre-Kautilyan author of Arthasastra, 90. Vatavyadhi</p>
+<p>... dy. and kingdom 57, 81, 84, 114. Vatsa</p>
+<p>. author of the Kamasiitra, 90, 93, 94. Vatsyayana Vrishni</p>
+<p>. a Samgha; numismatic evidence of the existence of, 157.</p>
+<p>. 155, 156. Vyavaharika Yakshini</p>
+<p>.. story of, 134-35.</p>
+<p>. god, 106. Yama</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0237.jpg" alt="Page 237 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="903">
+<figcaption><strong>Scan page 237.</strong> Page 237 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0238.jpg" alt="Page 238 of the scan: a picture, a plate or a page with little text." loading="lazy" width="471" height="905">
+<figcaption><strong>Scan page 238.</strong> Page 238 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0239.jpg" alt="Page 239 of the scan: a picture, a plate or a page with little text." loading="lazy" width="471" height="905">
+<figcaption><strong>Scan page 239.</strong> Page 239 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0240.jpg" alt="Page 240 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="905">
+<figcaption><strong>Scan page 240.</strong> Page 240 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0241.jpg" alt="Page 241 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="905">
+<figcaption><strong>Scan page 241.</strong> Page 241 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0242.jpg" alt="Page 242 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="948">
+<figcaption><strong>Scan page 242.</strong> Page 242 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 211–242 of the <a href="https://archive.org/details/lecturesonancien00bhan">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p212-1">
+<p>Amravati . in the Kistna dist., Madras Presy.; Buddh.</p>
+<p>stupa at, 29. Andhras . n. of a tribe, 3, 21. Anga . one of the Sixteen Great Countries, modern</p>
+<p>Bhagalpur dist., Bihar, 40. n. 1, 48, 49,</p>
+<p>55,73; in the time of Buddha annexed to</p>
+<p>Magadha, 49,73; also n. of a k, of Anga</p>
+<p>who gave a daily pension of 500 Karsha-</p>
+<p>panas to a Brahman, 73. Angaravati . q. of k. Pradyota, 64, Angarishtha . n. of a k.; his dialogue with the sage Kaman-</p>
+<p>daka, 112, n. 2. Anguttara-Nikaya . Buddh. Pali work, 48, 55, 69, 80; enumera-</p>
+<p>tion of the Solasa Maha-janapada, 48. . successor of k, Udayabhadra of Magadha, 80. Anuruddha araya . where there is no ruler, 146. Arrian . a Gk. writer, 158. .. 8, 15, 88, 98-101 ; date of, 88; consists of Arthasastra of Kautilya.</p>
+<p>sutra and bhashya, 98-101. . enemy of k. Udayana, 62; driven away from Aruni</p>
+<p>Vatsa kingdom, 63. Aryadeva . a Buddh. monk, 129. Aryaka .k. of Ujjain, s. of Gopala; ousted his</p>
+<p>uncle Palaka, 64-5, ... k., exiled at the desire of the people, 136. n. 1. Asamaiijas Asana-prajnapaka . “seat-regulator ’’, 180. Asatarupa-Jaiaka . officer appointed over eight Kulas, 155. Ashta-kulika . Maurya emperor, 6. n. 1, 7, 23, 29, 32, 35, Agoka</p>
+<p>89, 54. n. 3, 82. ... Kala&#36;oka, of the Saiguniga dynasty ; removal Agoka</p>
+<p>of the cap. of Magadha to Pataliputra and</p>
+<p>holding of the Second Buddh. Council, 82, . stories about the Maurya k. ASoka, 69, Aéokavadanu Assaka (A&#36;maka) . country, 4&amp;n.3,5,6, 19, 22, 24. n. 1, 40,</p>
+<p>n. 1, 48, 58 &amp;u.5,54 hn. 2, 56; asso-</p>
+<p>ciated with the Avantis in the Jataka, 53. . a Pali work, 154, Atthakatha a work on Hindu Polity, 107, n. 2. Aufanasa Arthaséstra ... . a School of Hindu Polity, 89. Anfganasah Avadana-sataka . country, 8, 22, 45, 48, 53, 54 &amp; n, 2, 57, Avanti 60, 64, 84, 114, 178, n, 3; mentioned by Panini, 3; the Aryan route lay through this country, 22; two capitals, Ujjeni and Mahissati, 45; one of the Sixteen Great Countries, 48; associated with the Assakas, 53; one of the four kingdoms in the time of Buddha, 57; the Pradyota dy. of, 64-5, the southern division of the Avanti country, Avanti-dakshinapatha ... 48, 45, 46, 54; outside the Madhyadega, 43; capital at Mahissati (Mandhata), 45, 54. . matronymic of the k. of Madhura in Buddha’s Avantiputta time, 53. .. a Jaina work, 146. Ayaranga-sutta ... city and province, 16, 51, 173, n. 3. Ayodhya Ayodhyakanda . 117. . a book on the Science of Polity, 92; meaning Bahudantaka of, 94-5. .. n. of a Pre-Kautilyan author of ArthaSastra, Bahudantiputra 90, 95. ... a general, 167. Baladhikrita . Sk. author, 47, 48. Bana cap. of the Kasi kingdom, . n.of a river, 50; Baranast 46, 50, 56. . n, of a dy., 73. Barhadratha _.. @ School of Arthasastra, 89, 93, 96. Barhaspatyah _ site of old Vesali in the Muzaffarpur Dist., Basarh Bihar; seals discovered at, 170-71. . author of a DharmaSistra; his quotation Baudhayana from the Bhallavin School of Law, 23-4; his view that revenue is king’s wage, 123. . k, of the Sakyas, 161, 162. Bhaddiya. .. q. of k. Munda, 80. Bhadra-devi Bhadrasena . s. of Kalagoka, 82. Bhagavata-Purana Bhagga ° ... country, 63. Bhagwanla) Indraji 177. Bhallata ( Bhallatiya) ... k. of Brahmadatta’s dy., 57. Bhallatiya-Jataka Bhallavin . School of Law, 23. Bhandagarika . treasurer, 154, 156, 162. Bharadvaja . a pre-Kautilyan author of Arthasastra, 89, 91, 96, 97, 104, 106, 108, 111, n,1, 113, 189; mentioned by Kautilya, 89 ; mentioned in the Mahabharata, 91; proof of his work having been in verse, 104; dialogue with k. Satrn: fijaya, 106-7. Bharata family . 59 &amp;n. 2. Bharukachchbha . modern Broach, 23. Bhasa . n. of a poet, 58; date of, 59,70; his dramas, 60, 64, 80, 89. .. ‘spoken language’, 26. Bhasha Bhattiproln . in the Madras Presy.; Buddh, stupa at, 29. Bhima . n. of a ‘prince of Vidarbha’, 2. . 90, n. 2, 111, 120, 124, 125 127; identified with Bhishma Kannapadanta, author of an Arthasastra, 90, n. 2, 111. . seals discovered at, 170-71. Bhita Bhoja .. designation of some Rajans, 174. ... k. of the Nanda dy., 83. Bhitapala . k. of Magadha, 57, 67, 68,71, 72, 78, 74, Bimbisara 75, 76, 81-2; a cont. of Buddha, 57, 67; his dy. probably called the Naga dy., 71; called seniya i.e. Senadpati which perhaps indicates that he was the founder of the dy., 72; expulsion of the Vajjis from Magadha and conquest of Anga, 73. Brahmadatta . dy. of, ruling at Benares, 56-57. Brahmarshi-dega . situation of, 53. Brahmavaddhana . an. of Benares, 50. Brahui .. a language; Dravidian words in, 25. Brihachcharana . the Great Immigration, a section of the Tamil Brahmans, 23. Brihad-Granyakopanishad . reference to the Vaigya class of gods in, 169. Brihaspati - an author on kingly duties, 91, 92, 93, 94, 96, 97, 104, 106, 111, 187-89; founder of the Barhaspatya School, mentioned in the Mahabharata, 91; his abridgement of the Science of Polity, 92-4, 96; quotation from his work in the Mahabharata, 97; discourse with Vasumanas, k. of Kosala, 106.. Brihat-sanhita . a Sk. work by Varahamihira, 53, 168. Buddha - Sakyamuni, 1, 4, 5, 17, 41, 43, 44, 49, 51, 53, 55, 57, 67, 68, 70, 72, 73, 75, 76, 77, 78, 84, 142, Bihler, Prof,&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>91, n. 1, 108. Ceylon . Aryan colonisation of, 2, 12, 13, 24, 38, 39, 40,</p>
+<p>41; cause of there being an Indo-Aryan</p>
+<p>Vernacvlar in, 38; converted to Buddhism</p>
+<p>by Mahinda, 39; Magadhi already intro-</p>
+<p>duced before the advent of Mahinda, 40;</p>
+<p>Magadhi superseded by Pali, 41. Chaidya . n. of a country, 52. Chakravartin . Universal monarch; its idea older than</p>
+<p>Alexander’s invasion, 85-86;</p>
+<p>meaning</p>
+<p>of, 128. Chalukya . descendants of Chalukyas, 10, n. 1. Chammakaras . leather workers, 30. Champa . cap. of Anga, 49; called also Kalachampa, 50, Champa 1. separating Anga from Magadha, 49, Champeyya-Jataka Chanda-Pradyota, . k. of Avanti, a cont. of Buddha, 57, 59. Cheta (Chetiya) . same as Chedi, 52. See under Cheta-rattha. ... a Lichchhavi chief, 74, 78. Chetaka . n of a kingdom, modern Bundelkhand, 51, 52. Cheta-rattha . country, 48, 51. See under Chetarattha. Cheti Chhanda . ‘an absentee vote,’ 188, 184. Chhandogya Upanishad 26, 27. . n. of a tribe, 6,7; called Chola in Tamil and Chada Chola in Telngu, same as Sk. Chora, 8. . a people; its Choras (Cholas) meaning ‘thief’ in Sk, derived from,8; mentioned for the first time in the Taittiriya Aranyaka, 9. Chullasutasoma Birth ... Chullavagga . n. of a Dravidian k., 38, 84, n. 1. Chutnkala, Cleisobora (Krishnapura) . 148. Collegiate Sovereign ... 49, 52, 175. Cunningham ... a Gk. writer, 158. Curtius Dakshina-Kosala . 16, n. 4. Dakshina-Knrn . country, 52. . ‘with southward foot’, 2. dakshina pada Dakshina-Pafichala S. India ; 2-41, 44-7, 48; Aryan colonisation Dakshinapatha of the country : the Aryans going down to Vidarbha in the period of the Aitareya Brahmana, and coming in contact with the Sonth Indian tribes, Andhras, Pnndras, Sabaras, Pnlindas and Miutibas, 2-3; Panini mentions no province south of the Narmada except ASmaka, 4; route of Bavarin to N. India straight through the Vindhyas, 4-5; S. Indian countries, Choda and Kerala, known to Katyayana but not to Panini, 6-7 ; the migration of the Aryan tribe Pandyas from the North to the South, 9-18; colonisation of S.India by Aryan purpose e.g, Bavarin, 17-21; the Aryan route to the south lay through Avanti, the Vindhyas, then Vidarbha, then Mulaka and then Asmaka and from there through the Raichur, and Chitaldrug districts to Madura, 22-3; the sea-route to the S., 23-4; the Aryan language could not supplant the Dravidian languages of the S., 25; as a result of Aryan influence even the aborigines began to adopt Aryan names, and in the Kisina dist. from about 15) B.C. to 200 A.D. the people spoke an Aryan tongue, 30-31; the Aryan Pali, the official language of the Canarese-speaking and Tamil-speaking countries, 32-4; Aryan vocables mixed up with Dravidian vocables in the second century A.D,, 35-7 ; the Aryan domination failed to eradicate the Dravidian languages, 37; the term used with reference to the MadhyadeSa, 44-7 ; original meaning of, 45, Damodarpur plates the Imperial Guptas, details of udministrative history contained in, 171, n. Dandakaranya Dandakya . k. of Dandaka, 15. Dandanayaka .. general, 167. Dandaniti . Science of Polity, 92, 94, 126. .. cap. of Kalinga, 54. Dantapura Darsaka . k. of Rajagriha, 59, 69, 70, 71, 80, 81; called Naga-Dasaka, 71, 80. Dasaka (Dargaka) See under DarSaka, Dagasiddhaka ... k. of the Nanda dy., 83. Dasyus (Dasa) ... n. of atribe, 3; originally denoted the Dahae people, 8. 1a Sakya township, 161. Devadaha Devadatta - cousiu but enemy of Buddha, 75, 76, Dharmapala . k. of the Pala dy., 118. Dharmasastra . 103, n.2, 107, 108, 1.2, 123; included under itihasa, 108, n.2. Dharmasttra Digha-Nikaya . a Pali work, 69, 79, 121; description of the evolution of men and society contained in, 121. Diodorus . a Gk. writer, 158. Dirgha-charayana . a Pre-Kautilyan author of Arthasdstra, 90. Divine Right of Kings... 129. Dojaka . un. of a town occurring on ‘negama’ coins, 176. do-rajja .. government by two, 147. Dravidianus . arace, 18, 25, 26, 27, 28, 37, 38; their language once spoken in N. India, later on superseded by the Aryan tongue, 25, 28. Dronacharya see 96, Dronaparvan co [Skt.] Dushtakumara . story of, 135-136. Dvaraka . n, of a city, 10. Egyptian papyrus . evidence of, 35-7; Canarese words traced in, 86; Canarese spoken by even princes of Dravidian extraction in 8. India in the&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>second century A.D., the language strongly</p>
+<p>tinctured with Aryan words, 37. Ekapanna-Jataka . 185. Eka-pundarika ... a favourite elephant of k. Prasenajit, 66. . tribe possessed of individual sovereign, 148. eka-raja eka-rat . ‘sole monarch’, 84. Gamani (Gramani) . head of a Samgha, 145. Gana (Samgha) . corporate collection for a definite purpose, in</p>
+<p>which technical sense</p>
+<p>it was known to-</p>
+<p>Panini, 141-2, 146; gana, religious, 142-3,</p>
+<p>178; formed for the purpose of trade and</p>
+<p>industry, 143-4, fighting corporations, 144-5;</p>
+<p>gana synonymous with samgha, 146; a</p>
+<p>form of political samgha, 146-47 ; contrasted vajakulas or ‘royal families’, 150-51; appointment of gana-mukhyas or a gana cabinet or executive 152-4; judicial administra tion in the Vajjian gaya, 154-5; power to kill, burn or exile a man, 155; testimony of Gk. writers regarding Indian tribes having republican form of political government, 157-60, 171-72, and 160, n.1; kula, the corporate unit of a gana, 160-64; proof of its being an oligarchy, 165; instances of eka-raja Kshatriya tribes becoming raja-sabd-cpajivt eg. Kurus, Pafichalas and Yaudheyas, 164-67; the period when it flourished, 168-69; how the institution arose, evidence of the Brihad- Granyak-opanishad, commercial ganas the prototype of political ganas, 169-70, 178; other kinds of political Samgha—Nigama and Janapada, 171-78 ; Janapada, rule of a country by its people, 174; MNigama, town-democracy, 177-78; the mode in which deliberations were carried on in the councils or assemblies of the ganas, 180-84; Buddha’s gana or satrgha not the first of its kind, 142-3, 184. . teachers of ganas, 142. Ganachariya . Gandhara, 54, n. 3. Gandarai . one of the Sixteen Great Countries, 48 ; posi- Gandhara tion of, cap. at Takshasila, 54; two caps., 54, n. 3. .. heads of ganas, 142. Ganino . Elders of a Gana, 160. Gana-jetthakas . Chiefs of a Gana, 152-3, Gana-mukhyas . Heads of Ganas, 169. Gana-punhgavas . Gana, composed of rajakulas, 150-51. Gana-rajakula . kingdoms of tribal Ganas, 168-69. Ganarajyas Ghoshavati .. n. of a lute, 59 &amp; n. 2. Ghotakamukha . author of an Arthasastra, 90. . cap. of Magadha, 50, 81. Girivraja .. [Skt.] 4, 16, 19, 53, a. 5. Godavari Goldstticker . 105, 106. . birth place of Patafijali, 4 &amp; n. 4. Gonardda Gopala s. and successor of k. Pradyota, 64; n. omitted in the Puranas, 65. ... k, of the Pala dy. elected by the people, 118. Gopala Gopatha-Brahmana Govishanaka . one of the Nine Nandas, 83. ... village, 175 ; power to issue money, 176. Grama Harwansa Harshacharita . life of k. Harsha by Bana, 47. . k. of Kanauj, 47. Harshavardhana . mountain, 42, 44, 85. Himalaya Hindu monarchy . conceptions of, 114-39; necessity of a king, 114-18 ; notions of the origin of kingshiptheories of the Social Contract and Divine Origin of kings, 119-28; checks on the arbitrariness of a king, 129-39. . literature on, 87-113 ; Kautilya’s enumeration Hindu polity of different schools of, 89 and individual authors of, 89-90, 111; individual authors as known from the Mahabharata, 91, 96; the form in which the ancient authors wrote, 97-98; the ArtbaSdstras of the pre-Kautilyan period were metrical in form, 106; the origin of Arthasastra in India cannot be later than 650 B.C., 110. Hobbes . 119, 122, 124. . placed in the Uttarapatha, 47. Hina territory Ikshvakus . an historical royal dy. of N. India, 16, 17, 84. .. author of an ArthaSastra, 92, 94, 95. Indra .. city, 157. Indraprastha Trenreus . a Christian f., 129. Jdnapada . Country people, 136, Janapada . a form of political Samgha, provincial democracy, 172-4, 178, 179; evidence re. Janapada-samgha e.g., coins of Rajanya and Sibi peoples, 172-4 ; traceable to the period of the Aitareya-Brahmana which refers to the Janapadas Uttara-Kurus and Uttara- Madras when who are styled Virats consecrated to sovereignty, 174, Janapada-samgha . 179. Jatakas . a Pali work containing Buddha’s pre-birth stories, 44, 46, 49,51, 53, 55, 56, 57, 149, 154. Jaugada ... in the Gafijam dist., 29. Jayaswal, K. P. . 58, n. 1, 140, 145, n. 1. .ak.ofS. India 33. Jayavarman Jivaka Komdarabhach- .. a physician, 74, 75. chha Iiapti . announcement of a motion to the assembly, 181. . (state) ‘where the ruler is a youngster’, 147. juva-raya Kachchha ... country, 3, 23; mentioned by Panini, 3. . descendants of the Kadambas, 10,n.1; the Kadamba dy., 33. . a Sk. work by Bana, 96. Kadambari Kadera . tribe, country and king, 6-7. Kaivarta . one of the Nine Nandas, 83. Kajangala . a town to the east of the Madhyadei’a, 43; situation of, 44. Kakavarna . the Puranic epithet of Kalasoka, 82. Kalachampa . See under Champa. . a Dravidian royal name, 34, n. 1. Kalalaya Kalasoka, . See under Asoka. 3, 24, n. 1, 39, 40 &amp; n. 1, 54; Kalinga - country, mentioned by Panini, 3; cap. at Dantapura, 54. Kamandaka . date of 94, n. 1. Kampilya ... modern Kampil, U. P., 157. Kajichipura . modern Conjeveram, 33, 34. . n, of a village, 23 Kandra-Manikkam Kanha (Krishna) . a Damila, 30. Kanihka-Bharadvaja . a pre-Kautilyan author of Arthasastra, 90 (Kapila- Kapilavatthu vastu) . Bnddha’s birth-place, 5, 160. Karma . execution of a motion, 182. Karmavacha . placing of a motion before the Samgha, 182, . originator of the science of theft, 95. Kartikeya Kageyas . n. of a dy., 56. Kasi . one of the Sixteen Great Countries, 48, 49, 55, 74. Kasi-KoSala . country, 65, 81, 84. Kagipura . Benares, cap. of the Kasi Kingdom, 50. Kaéi-rattha . Kagi Kingdom, 46, 50, 51, 55,56, 74; independent before the rise of Buddhism, in the time of Buddha formed part of Kosala, 50; immediately bordering on Kosala, 51; the family of Brahmadatta in, 56. Kathanians . a tribe, 158. . story of k. Udayana contained in, 58, 64. Kathasarit-sagara Katyayana ... n. of a grammarian, 6-7, 9, 10; date of, 6. Katyayana . a Pre, Kantilyan author of Arthasastra, 90. Katyayana .. author of a Smriti, 147-9, 151. Kaulindas . a Gana, 169. Kaunapadanta Arthasastra; . a Pre-Kautilyan author of same as Bhishma, 90 &amp; n. 2, 111. Kausambi kingdom and cap, of the Vatsas, 5, 52, 69, Kaushitaki-Upanishad ooo (A. . author of an Arthasdstra Kautilya and cont. of Chandragupta Maurya, 8, 15, 61, 85, 89, 91, 100 ; quotation from Bharadvaja, 104, 113; his attempt to rescue the Artha- Sistra which was being forgotten, 108- ... USanas, 91, 96. Kavya . a work by Rajasekhara, 47. Kavya-Mimainsa . country, 6, 7. Kerala Kern, Prof. Khalimpur copperplate... 118. Khandahala Birth . n. of a k. deposed by his people, 136. Khaninetra . Emperor of Kalinga, 39. Kharavela Kifijalka . a Pre-Kautliyan author of Arthasastra, 90. ... his list of Dravidian words in the Sanskrit Kittel language, 26, 27. ... n. of a palace of prince Bodhi, 638. Kokanada Korandavarna . s. of Kalagoka, 82 . s. of Kalasoka, 82. Koravya . country, 3, 4,17, 19, 48, 49, 50, 51, 55, 56, 57, Kosala 62, 65-7, 79,114; mentioned by Panini, 3; one of the Sixteen Great Countries, 49; dy. of 65-7; . q. of Bimbiséra and d. of Mahakosala, Kosaladevi&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>&amp;n.3; died of grief at the news of</p>
+<p>Bimbiséira’s death, 76. Krishna v9, 10, Krita age . 105. Kshatriya .» meaning of, in the Buddh. literature, 121;</p>
+<p>the authority exercised by, 163. Kshatriya tribe . 14, 15, 21, 147, 148. . un. of a tribe, 158. See also under Oxydrakai. Kshaudrakas Kshemadharman . n. of ak., 68, Kshemavit wk, 68. La Sakya township, 161. Kshomadussa Kshudraka . 3. of Prasenajit, 65. ... a tribal Samgha, 156, 157 &amp; n. 1. Kukuras . a clan or group of families, 151, 160, 179. Kula . 162-3; meaning of, 163. Kuladhipatya Kulikas ... heads of Kulas, 170 &amp; n. 1, 171 &amp; n. 1. Knurus ... tribe and country 26, 48, 49, 52, 56, 156,</p>
+<p>164-5 ; one of the Sixteen Great countries,&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>sutta . a Pali work, 78, 179. Maharashtra . country, 15, 39, 40. Maharshis . authors of ArthaSastra, 112 &amp; r. 1. Mahasala . a place, 43. Mahasammata . story of, 121-22, Mahasamghikas . a Bnddh. sect, 82. Mahasena . another n. of Pradyota, 60, n. 1, 61, 63 &amp; n. 1,</p>
+<p>64, See under Pradyota. Mahasendpati . 167, Mahasilava ... k. of Benares, 57. Mahasilava-Jataka we 55. Mahavagga Mahavainsa . the Ceylonese Chronicle, 67-69, 71, 72, 79,</p>
+<p>80, 82, 83 ; more reliable than the Puranas</p>
+<p>with regard to the family of Bimbisara, 67. Mahavastu . a N. Buddh. work, 122. Mahendra . n, of a mountain, 8. Mahendra . author of an ArthaSastra, 91; same as Bahu-</p>
+<p>danti, 95. Mahinda (Mahendra) ... 8. of ASoka; his missionary work in Ceylon,</p>
+<p>39, 40. 41. Mahissati . modern Mandhata, Indore State; one of the</p>
+<p>caps. of Avanti, 4, 5, 22, 45, 54, Maithilas Majjhimadesa .. MadhyadeSa, See under Madhyadeéga. Majjhima-Nikaya . a Pali work, 60, 63, 64, 65, 73, 148, 155. Makkali-gosala, - a religious teacher, cont. of</p>
+<p>Buddha,</p>
+<p>142, Malavas . a tribe, 158, 169. Mallas . n.of a tribe and one of the Sixteen Great Countries, 48, 49, 51, 55, 79, 114, 148-9;</p>
+<p>assisted the Lichchhavis in their war,</p>
+<p>but were defeated and became subject to</p>
+<p>Ajatasatru, 79. Mallika . d.of the chief of the garland-makers in</p>
+<p>Sravasti, married to Prasenajit, 66, Mangudi .. n. of a village, 23. Mangaora .. 8. of KalaSoka, 82. Mantradhikara oo RD Manu . author of a DharmaSgastra, 42, 44, 46, 58, 91, 96, 97, 104, 106, 108 &amp; n. 2, 111, 185; date of its present form, 42 ; original Manu probably prior even to the Dharmasiitras, 108, n. 2. Manu .. S. Of Vivasvat, first elected k. of men, 119-20. ... of Agoka, 22. Maski edict . town of the Siirasenas, 10, 11, 12, 16, 53. Mathura . a Dravidian word traced in the Vedic literamatachi ture, 26-7. Mathava . the ‘Videgha,’ k. of Videha, story of, 14. . an internecine quarrel or rebellion, 116, 117, Matsya-nyaya 118, 119. Matsya-purana . the ‘Mathura’ of Ceylon, 12. Matura . n. of a country, same as Mulaka, 4, n. 3. See Maulika under Mulaka. ... 6, n. 1, 40, 72. Maurya dy. Max Miiller . 105. ' . author of an ArthaSastra, 112. Maya Mazhnadu . n. of a village, 23. . Gk. ambassador to the court of Chandra- Megasthenes gupta, 6, n. 1, 7, 8,9, 11, 12, 160, n. 1. .. town of the Saurasenas, 9. Methora (Mathura) oo Bele midiche . modern Darbhanga District, Bihar, 50. Mithila . n. of a village, 23. Molagu ... an. of Benares, 51. Molini Mrichchhakatika ... a Sk. drama, 64, 95. ... god, 106. Mrityu ... a Sk. drama, 70, n. 1. Mudrarakshasa Munda . k., 68, 80. . country, associated with Asmaka, 4 &amp; n. 3, Mulaka 5, 22, 53 &amp; n. 5. Naga dy. . 71, 80, 81. . bath and perfume money, 74. nahana-chunna-mula . citizens, 175. Naigamas Nanda dy. Nandivardhana .. k., s. of KalaSoka, 82. Nandivardhana . k. of the Nanda dy., 68, 83. Narada . a Pre-Kautilyan author of a work on kingly duties, 90, n. 1, 95. Narada . n, of a Buddh. monk, 80. Naradeva . 127, 180. Narayana . god, 93, Narmada 1. T., 4, 5, 22, 45, 60. Nasik . gift of the inhabitants of, 176-77. Negama . ‘body of townsmen’, not Biihler’s ‘mercantile guild,’ 176, n. 1. . a kind of political gana town-ship, 170, Nigama n. 1, 172; seal of, associated with the seal of kuwma@ramatya, 171, n. 1; government of, 174-78; Naiguma, a corporate body, the word derived from Nigama, 175; cannot mean a ‘guild’, 175, n. 1; power to issue money, 176. .. 177, nigama-gramas . 177-9. Nigama-samgha . 141, n, 1. nikaya . a Jaina work, 78. Nirayavali-sutra . form of government at, 178. Nysa Nysians coo NaS). ... a Gk. historian, 158. Orosius Oldenberg, Prof. . a tribe, identified with the Kshaudrakas, Oxydrakai 158. .. Sister of k. Dargaka and q. of Udayana, 59, Padmavati 62, 68, 69, 70, n. 1, 80. Padma-vyuha . 8. of Pradyota, onsted by Aryaka, s. of Gopala, Palaka of, 52-3 ; kings of, 56; cap. at Kampilya, 157; double meaning of the word, 148; constitution of, 164-5. . k., s. of Kalasoka 82. Pafichamaka Pafichavati . See under Pandya. Pandion d. of ‘the Indian Hercules,’ 9. Pandea one of the Nine Nandas, 83. Pandugati . an Aryan tribe, 9, 11, 14. See under Pandya. Panda . one of the Nine Nandas 83. Panduka . same as Pandya, 10. See under Pandya. Pandoénoi . an Aryan Kshatriya tribe, 6, 7, 9, 14; connect- Pandya&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>; migration of,</p>
+<p>ed with the North,</p>
+<p>10-11 ; colonisation of Ceylon, 12-13; their</p>
+<p>kingdom, 23. Pandya .. d. of Krishna, 10. Pandyakavataka . identification of, 8, n. 1. . grammarian, 3, 5, 6, 7, 14, 141-2, 147 ; date of, Panini</p>
+<p>8; his school of grammar, 5; reference to</p>
+<p>Samgha and Gana, 141-2. . a Pre-Kantilyan author of Arthasastra, 89, ParaSara</p>
+<p>104, 191; work metrical in form, 104. . School of Polity, 89. Parasarah . a Kshatriya, 84, Parasurama . 180. parishads . a tribe, 144; identified with the Persis, 145 Parsus Pasinaka Chetiya . a place, 5. k. of Kosala, a cont. of Buddha, 57, 60, 65, 66, Pasenadi (Prasenajit) ...&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>&amp; n.3, 76, 77, 81, 148 . 175. Pashandis ... @ Village on the road from Vesiali to Rajagriha; Pataligrama</p>
+<p>fortification of, 78. cap, of Magadha, 4, n. 4, 50, 78,79, 80, 82. Pataliputra</p>
+<p>4, 6, . grammarian; native place of, 4, n. Patafijali Paura Paurava dy. . a place, 5. Pava Paveni-potthaka .. Book of Precidents, 155, Periplus Pharaohs . of Egypt, 128. Pindola . 63 n. 3. ArthaSastra, Pisuna . a pre-Kautilyan author same as Narada, 90 &amp;n. 1, 95. ... author of an Arthagastra, 90, 95. Pisunaputra Pliny . 9, 11, Potana (Potali) . cap. of Assaka, 53. Prabhakaravarddhana ... k. of Sthanvifvara, 47. Prachetasa Manu Pradyota ... k. of Avanti, 58, 60, 64, 81. Pradyota dy. . 81, 84. Pradyota-Mahasena Prajapati . 128. . ak.; discourse with the sage Uéanas, 107, Pralhada Prathama-kayastha . 171, 0, Prathama-kulika . 171. Pratijnha-yaugandharaya- ... a Sk. drama by Bhasa, 58. w» k., 186. Pratipa Prayaga .. Allahabad, 42, 44. Pre-Maurya period . circa 650-325 B.C., 1. ... modern Pehoa, 47. Prithidaka Prithu Vainya . 126, 127. Priyaka . treasurer of k. Munda, 80. .. Gk, n. of Pushkaravati, 54, n. 3. Proklais .. 11, 13, n., 54, n. 3. Ptolemy . 175. Pugas . Elders of a Gana, 160. Piiga-gamanikas . n. of an aborigina] tribe, 3. Pulindas . a. S. Indian royal name, 34, n. 1. Pulumavi . author of an Arthasastra, 112. Puloma 78, 79, 80, 81, 82, 83, 84, 86, 106, 107, 131; chaotic condition of the Puranic accounts,&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>; value of, 67-8. Pushkaravati . cap. of Takshasila, 54, n. 3. . founder of the Suga dy., 72. Pushpamitra . a city, 82. Pushpapura Rajadharma . 92, 96, 120. Raja-dharm-anusasana ...</p>
+<ol>
+<li>Rajagriha</li>
+</ol>
+<p>modern Rajgir, Bihar, the earlier cap, of</p>
+<p>the Magadha empire, 50, 59, 60, 63, 64,</p>
+<p>73, 74, 78, 82. Rajakulas . 151. ... meaning of, in the Buddh. literature, 121. Rajan Rajanya . 127. Rajasabdin w 158. Raja-sabd-opajivin .. 148, 156. Rajasastra Rajasekhara ... @ poet, 47 . s, of k. Prabhakaravardhana of Kanauj, 47. Rajyavardhana Rakshasas .. tribe, 20, 21, 145. Rakshases ... tribe, 144.</p>
+<p>march,</p>
+<p>18, 20, 21; his southward Raima</p>
+<p>18-20; war with the Rakshasas, 21. . 8, 17, 18, 19, 117, 186, 145. Ramayana .. an. of Benares, 51. Ramma Rashtrapala . one of the Nine Nandas, 83. Ratnavalit ... a Sk. drama, 62, Rhys Davids, Prof. . 40, 44, 140, 161, coo (A Rigveda «. 119. Rousseau ... minister of k. Udayana, 63. Rumanvat . n. of a tribe, 158 Sabagree Sabaras ... an aboriginal tribe, 3, 21. .. n. of a tribe, 158. Sabarcae ww» 180, sabhas ... his discussion with Buddha, 95, n. 2, 148-9. Sachchaka ... Oudh; cap. of Kosala in the period imme- Saketa diately preceding Buddha, 4,n. 4, 5, 16, n, 4, 51. Sakyas . a tribe, 65-7, 160, 164; their territory subjected to Prasenajit, 65-7. Salaka-gahapaka . 183. Salalavati&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>ar, 43. we @ Sakya township, 160. Samagama . 148. Samana-brahmana . aq. of Udayana, 59. Samavati Sambastai . n. of a tribe, 158. Samgha .. See under Gana. Sainghamukhyas w. 152. w. 159. Sarigha tribes Samitis .. 180. .. ak, of the Brahmadatta dy., 57. Samyama Satiyutta-Nikaya . 145 Safijaya ... k., s. of Kalasoka, 82. Sahkaracharya . 169. Sankararya ... commentator of Kamandaka, 97. Santiparvan . 91-94, 96, 97, 102, 103, 106, 108-114, 118, 120,</p>
+<p>123-4, 149, 151, 152, Sarafijita gods we 145, uy, 14, 42, 46, 47. Sarasvati Sarayiti . ., 136, n. 1. Sarvafijaha .. ks. of Kalagoka, 82. Sarvilaka Sastr-opajivin (Ayu- ... ‘(a corporation) subsisting vn arms’, 144, 148. dhajivin) Satanika .. £. of k. Udayana, 58. Satapatha-Brahmana ... 14, 52, 127, Sathiyamahgalam .. k. of Sauvira; discourse with the sage Satrufijaya</p>
+<p>Bharadvaja, 106-7, 188, 190. Satru-shad-varga .. 181. Saubhreyas .. tribe, 158. Senapati . 72, 154, 155, 162. Setakannika . n. of a town, 43. Setavya see OW Seven Prakritis . Ill,n. 1. Shamasastry, R. Siddhartha . n, of a goldsmith, 30. . s. of Bimbisara, 75. Silavat .. country, 13; inhabitants of, 24. Sindhu Sire . 128. . his opinion about the Aryan language, 24. 5. Sir George Grierson .. minister of Prasenajit, 66. Siri-Vaddha Sigunaga . founder of a Magadhan dy., 68, 81. Siva . god, abridged Danda-niti into a treatise called Vaisalaksha, 92, 94. Sivaskandavarman . a Pallava k., 33, n 2. Sivis . a Janapada tribe, 178-4. enumeration of, 48; conterminous countries Sixteen Great Countries ... specified by pairs, 49. Skandaputras Social Contract . theory of, 119, 122, 124, 129; known to Kautilya, 119. Solasa Mahajanapada ... Sonanandana Birth . 50, 53. . cap. of Chetarattha,, 52. Sotthivati-nagara Sovereign One . 146, Sovereign Number . 146. Srenis ... mercantile guilds, 144. ... @ Christian Father, 129. St. Ambrosiaster . a Christian Father, 129. St. Augustine .. modern Thane&#36;var, 47. Sthanvisvara . 178. Sthaviravali . an, of Benares, 50. Sudassana ... country, 40, n. 1. Suhma Sukraniti ... a Sk. law-book, 1380. . a Pali work, 154. Sumangalabilasint . a town, 63, Sumsumaragiri Susunaéga . k., 71, 81-2. See under Sisunaga. Snpparaka . country, 23. Sitra class of composition .. theory of the date of, 104-106. Sitradhara rehearser of law-maxim, 155. Suttanipata ... a Pali work, 4, 15, 19. Snyatra Svapna-Vasavadatta . a Sk, drama by Bhasa, 58, 61-62, 69, 70, n. 1. Takshasila . cap. of Gandhara, 46, 54 &amp; n. 3, 74, 184. Talimata .. n. of a town occurring on ‘negama’ coins, 176. Tamil Brahmans Tamilmuni Agastya, 18. . Ceylon—seeunder Ceylon; also n. of a river, &amp;, Tamraparni 12-13. . Gk. n. of Ceylon, 7. Taprobani Telapatta-Jataka . 134. Thera-then-gatha Theravada Thitna ... n. of a Brahman village, 43. Trigarta a. 144, Ubhaka ... k., s. of Kalagoka, 82. Udaksena eK ods Udayabhadda (Udayi).. successor of k. Ajatasatru, 69; murdered his f., 79; cap. at Kusumapnra, 80. Udayabirth Udayana . k. of Vatsa, a cont. of Buddha, 57 ; account of, 58-9, 69; marriage with Padmavati, 59, 70, n. 1, 81. Udyogaparva .. 118, 136, 133. Uggasena Ugrasena-Mahapadma .. ak., 83, nprooted ‘all’ the Kshatriyas and made himself master of about the whole of India as it was then known to the Aryans, 84; Chakravartin or universal monarch, 85. Ujjeni ... cap. of Avanti, 45. Uparicharu Uttara-Kuru . country, 52; Janapada Government in, 174, Uttara-Madras . a Janapada, 174. Uttara-Pajichala . country, cap. at Ahichchhatra, 52, Uttarapatha . 44, 46, 47,48; theterm used with reference tothe Madhyadega, 44; sense of, 46 ; Benares excluded from, in a Jataka, 46 ; Takshasila included in, 46, n. 3 ; placed outside Thanegvar and Pehoa by Rajasekhara, 47. vaddhakt ... Carpenter, 63. Vahika . 144, . probably identical with Bodhi, s. of Udayana, Vahinara . q. of Bimbisara, 73, 74, 77. Vaidehi princess Vaidehiputra ... modern Banavasi, 33. Vaijayanti Vaisalaksha ... god, 106, Vaisravana Vaivasvata Manu . ad. of Prasenajit, married to AjataSatru, 66, Vajira (Vajiri) Tie . n.of a tribe and one of the Sixteen Great Vajji Countries, 48, 49, 51,55, 78, 154; known also as Lichchhavis, 51. . a sage, 133, n. 1. Vamadeva . same as Vatsas, cap. at Kausambi, 48, 51, Vamsa . an aboriginal tribe, 20. Vanaras Vanasahvaya . country, 40, n. 1. Vanhga ... astronomer, 4, n. 3, 10-11. Varahamihira .. acraft guild 144, 148. Vart-opajivin . d. of Mahanaman, a Sakya, from a slave Vasabhakhattiya woman, married to Pasenadi ; mother of k. Vidudabha, 66-67. . q. of Udayana, 59, 62, 64, Vasavadatta Vasishthipntra Pulnmavi 110. Veda . 74, n. 3. Vedehiputto Vedisa . cap. of the Lichchhavis; 5, 51, 72, 73, 74, Vesali (Vaisali) 77, 78, 149, 150, 155; identification of, 51; called Magadhaia puram, 72. . a Rékshasa, 20. Vibhishana ... country; Aryan colonisation of, 2, 5, 22, 45. Vidarbha . country, 44, 45, 51, 59, 78. Videha .. s. of Pasen adi, k, of Kosala, a cont. of Buddha, Vididabha 57; perhaps the same as Kshudraka, 65; born of Vasabhakhattiya, 66; when grown up, went to the Sakya country and because of his low birth was subject to indignities, 66; massacre of the Sakyas, 67. Vijayadevavarman . kingdom, 149, 155. Vijita . a [Skt.] Indian royal n., 34, n. 1. Vilivayakura . 8. of Bimbisara, 75. Vimalakondafifia ... the place where the Sarasvati disappears, 42, VinaSana . a Buddh. Canonical work, 41, 43. Vinayapitaka . mountain, 2, 3, 5, 18, 19, 22, 42, 45, 46. Vindhya Vinhukada Chatukalananda 154, 156. ViniSchaya-Mahamatra... .. 126, 127. Virajas . k. of Matsya, 53, Virata Visakhaytpa . a pre-Kantilyan author of Arthasdstra, 89, 91, Visalaiksha 94, 104, 191. . 125, 128. Vishnu ... same as Kautilya, 98. See under Kautilya. Vishnugupta a. Kk, 57. Vishvaksena . k. of the Brahmadatta dy., 57. Vissasena . n. of a sage, 2, 21. Visvamitra . n. of a leather-worker, 30. Vriddhika Yaudheyas . a tribe, 144, 158 ; constitution of, 165-67. .. prime-minister of k. Udayana, 60-62. Yangandharayana soo Bg BY ts Ie Yayati Yebhuyyasika .. 183, 184. Yodhajiva . 145. ... k. of the Brahmadatta dy,, 57. Yogasena Yuvaiijaya Birth C. U. Press—Reg, No. 672—29-5-19—1000. H 29 93 aM&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-i-manu.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Appendix. I. MANU.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Appendix. I. MANU.
+</div>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

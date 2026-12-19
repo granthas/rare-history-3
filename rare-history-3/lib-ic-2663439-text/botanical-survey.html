@@ -1,0 +1,748 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663439-text/botanical-survey.html">
+<link rel="prev" href="geodesy.html">
+<link rel="next" href="economic-botany.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. BOTANICAL SURVEY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-botanical-survey" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. BOTANICAL SURVEY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. APPLIED CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. METEOROLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TERRESTRIAL MAGNETISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geodesy.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. GEODESY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. BOTANICAL SURVEY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="botanical-survey.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. BOTANICAL SURVEY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-botanical-survey" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 BOTANICAL SURVEY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="economic-botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ECONOMIC BOTANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mycology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MYCOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sylviculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SYLVICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ECONOMIC FOREST PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. INDIAN ZOOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-entomology.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ECONOMIC ENTOMOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="programmes-of-work-for-1911-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PROGRAMMES OF WORK FOR 1911-12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-botanical-survey" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 BOTANICAL SURVEY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-botanical-survey">Chapter 7: BOTANICAL SURVEY<a class="headerlink" href="#chapter-7-botanical-survey" title="Permanent link">&para;</a></h1>
+<h2 id="71-botanical-survey">7.1 BOTANICAL SURVEY<a class="headerlink" href="#71-botanical-survey" title="Permanent link">&para;</a></h2>
+<p>Eastern India.—Two fasciculi—comprising 6,000 numbers—of the enumeration and identification of the non-herbaceous phanerogams cultivated in the Royal Botanic Garden, Calcutta, have appeared during the year, while the numbers between 6,000 and 10,000 are now in the press. There are still left over 3,400 numbers for identification before the first part of the catalogue can be nominally completed.</p>
+<p>An account of the results of Messrs, Smith and Cave’s expedition to the extreme north-west of Sikkim that was referred to in last year’s report has been issued as a number of the Records of the Botanical Survey, with a map and two photographic plates. The species new to science yielded by the collection include Clematis zemuensis, Arenaria thangoensis, Astragalus zemuensis, Potentilla perpusilloides; Saxifraga UonakKhensis, S. Caveana, S. coarctata, S. inconspicua; Sedum Levii, S. Smithii, S. Fischeri, S, Carei, 8, Oreades, S. Quevat, S. Gagei; Cremanthodium cuculliferum; Primula atrodentate, P. Caveana, P. flagellaris; Parajaeschkea Smithti, Aphyllorehis Pantlingii, Allium Gageanum. Of these Parajacschkea is a new genus of Gentianacew described by Mr. I. H. Burkill. In July-August of 1910, Mr. Smith was deputed to explore the south-east corner of Sikkim, more particularly the ridges lying between the Cho-La and Tanka-La. Both those passes had been visited previously by botanists, but not very much was known of the vegetation of the intervening country. During his tour Mr, Smith collected over 6,000 specimens and made careful observation of the vegetation. A detailed account of the tour and its results will appear in the Records of the Botanical Survey so that here only a brief summary need be given, Summer on the Cho-La range would appear to be short and very rainy, the rain coming more as a steady drizzle than in heavy downpours, with rather a limited amount of sunshine in consequence, The flora is less diverse than that of northern Sikkim. The dominant orders are Ericacer, Primulucew, Composite, Crassulacea, Sazifragacec and in a less degree Ranunculacea, Caryophyllaceaw, Juncacea, Cyperacew, Graminee, Scrophulariacea, Gentianacew, Salicacee. The more important genera are Rhododendron, Primula, Senecio, Sedum, Sazifraga, Potentilla, Gentiana, Pedicularis, Salix, Swertia, Meconopsis, Ranunculus, Anemone, and in a less degree,—Juncus, Corydalis, Rheum, Codonopsis, Parnassia, Arisema.</p>
+<p>Prominent species are:—-Abies Webbiana, Clematis montana, Chrysanthemum Atkinsoni, Swertia Hookeri, Gentiana stylophora, Rhododendron campanulatum, Primula sikkimensis, P. reticulata, P. obtustfolia, P, Stuartii, Trollius pumilus, Meconopsis paniculata, Iris Clarkei, Cardamine macrophylla, Lloydia serotina.</p>
+<p>There were lacking or scanty the tufted Arenarias of north-west Sikkim, Leguminose, Tamariz, Saussurea and Conifera except Abies.</p>
+<p>Mr. Smith notes that “‘ Ranunculacee are represented chiefly by Anemone, Caltha, Trollius ond small Ranunculi. These occur in large numbers wherever there is any approach to meadow conditions. Aconites are apparently much scarcer than in western Sikkim. Of /erberidea, Decaisnea frequents the moist woods just below 9,000 feet, while Berberis macrosepala is a trial to travellers on the higher slopes. Meconopsis is plentiful and there are several prolific species of Corydalis. Crucifere are not well represented, Cardamine sps., Cochlearia sps. and Draba elata being the most conspicuous. The almost entire absence of cultivated land precludes many wide-ranging species usually associated with agriculture. Of Caryophyllacee the region yielded chiefly species of Stellaria and Arenaria, mostly straggling forms typical of moist alpine conditions and very different from the ‘ rosette’ plants of those genera in northern Sikkim. Leguminosa are almost entirely absent. Rosacee are represented chiefly by species of Potentilla while Rosa sericea and Geum elatum are common, Sazifraga shows many species though not quite so many as northern Sikkim. This is also true for Crassulacee, prolific in individuals but restricted in species. UmbelNfera show more species than in northern Sikkim but compare unfavourably with the Singalela range in number of species and individuals. Both Caprifoliacee and Rubiaceae are poorly represented, the dearth »f species of Lonicera being noteworthy. Of the abundant Composite the most conspicuous are species of Senecio of which three are new species. Rhododendron. and Primula are the most prevalent genera in the area. Genttana and Swertia are also well represented. Boraginee are scarce with the exception of Paracaryum glochidiatum and Onosma Emodi, In Solanacew, Mandragora caulescens is the only common plant. As elsewhere in Sikkim, Pedicularis is well represented while Veronica is not uncommon. In the moist forest Utricularia js frequent and two species are found above the forest zone. Labiate are not common, the most conspicuous members being Dracocephalum speciosum, Phlomis sps. and Calamintha umbrosa, Of Polygonum there are several species. Euphorbiacew and Urticacer are scarce. Prostrate Salices are abundant and in the valleys are a few trees of fair height. Among monocotyledones, Orchiis and Habenaria are frequent, round clumps of Jris Clarkei in the moist valleys and Lloydia everywhere. Arisema is prominent. Juncacee and Gramineae show an average of species equal to other alpine areas of Sikkim.”</p>
+<p>More than twenty new or noteworthy species were discovered. In addition to working out the results of his own tours Mr. Smith has also worked up the collection made in Bhutan by Mr. J. C. White, C.LE., late Political Officer in Sikkim, and the Sikkim collections generally in the Calcutta Herbarium. The following species new to science have so far been yielded by these collections and have been described in No. 5 of Volume IV of the Records of the Botanical Survey :—Garuga Gamblei, Enonymus tibeticus. Pirus bhutanica, Sarifraga Gageana, Pimpinella radiata, Pentapterygium sikkimense, Primula Whitei, P, Jonardunt, Buddleia tibetica, Aerides Greenii, Hedychium Greenti, The following new species also from the Eastern Himalaya have been described by the Curator of the Herbarium elsewhere :—Senecio biligulatus, S. Lagotis, S. Chola, Saussurea fibrosa, S. Pantlingiana, S. nimborum, S. Laneana, Gentiana pluriarum, Swertia ramosa, S, Burkilliana, Species not hitherto recorded as occurring in the Eastern Himalaya include Spenceria ramaldnu Trim., Cydonia cathayensis Hemsl., Rodgersia pinnata Franchet, Ribes Grossularia L., Uncaria macrophylla Wall., Senecio arnicoides Wall., Calorhabdos Brunoniana Benth., Trichodesma calycosum Coll. &amp; Hemsl. Mr. J. R. Drummond, I.C.S. (retd.), has described the following new species of Composite from collections made in the Eastern Himalaya by Calcutta Botanic Garden collectors or with their aid by others: — Senecio lancifer, S. rumicifotius. M. H. Léveillé has published a diagnosis of Hemibera himalayensis as a new species of Gesneracee from the Government Cinchona Plantation, Mungpoo. Mr. W. R. Dykes has described Jris himalaica as a new species from near Darjeeling. The moss flora has been studied by Mr. H. N. Dixon who has described as new species from the Eastern Himalaya Merceyopsis minuta, M. sikkimensis, M. angulosa and Hymenostylium anotinum. A notable contribution to our knowledge of the vegetation of Bengal is ‘ A Forest Flora of Chota Nagpur including Gangpur and the Santhal Parganahs” by Mr. H. H. Haines, Deputy Conservator of Forests. Although nominally a Forest Flora the work includes reference also to the principal economic herbs and the more commonly cultivated trees and shrubs. The area dealt with is over 37,400 square miles in extent and, with the exception of a strip of the Gangetic plain lying along the east and north of the Santhal Parganahs, is composed of plateaux and hills that vary from 400 to 3,000 feet in elevation. A succinct account is given of the topographical and geological features and a comprehensive account of the climate and rainfall of the area. The vegetation is essen~ tially of the monsoon forest type and more or less deciduous during the dry months, although the cool valleys and the tops of some of the highest hills exhibit a vegetation differing somewhat from the general type. The most characteristic tree of the area is Shorea robusta Gertn. (the Sal), which on the driest aspect gives place to such species as Cleistanthus collinus Benth., Anogeissus latifolia Wall., Odina Wodier Rosb., Nyctanthes Arbor-tristis Linn. and others of the ‘‘ mixed forest” type. On the driest rocks purely xerophilous species occur, such as the fleshy Euphorbias and Sarcostemma. Most of the species avoid the evils of excessive transpiration during the dry season by declining to wear any leaves. Mr. Haines mentions Sterculia urens Roxh., Odina Wodier Roxb. and Cochlospermum Gossypium DC. as typical examples of trees leafless from November to May or June. The area is characterised by the general association of Shorea robust« Gertn., species of Anogetssus, Bassia latifolia Roxb., species of Gardenia, Butea and Schleichera and the grasses Ischa‘mum angustifolium Hack. and Heteropogon contortus Rem, The common sub-Himalayan associates of the Sal, such as Dillenia pentagyna Roxb., D. indica L., Careya arborea Roxb., Stereospermum chelonoides DU. and Sterculia villosa Roxb. are scarce in the area, while Teak, Dalbergia sisson Roxb., Cupulifere and Conifere are entirely abseut in a wild state. Rubiacer especially of the genera Gardenia and Wendlandia, Acanthacea, species of Bauhinia, Diospyros, Terminalia, Zizyphus and such species as Cleistanthus collinus Benth., Nyctanthes Arbor-tristis L., Agile Marmelos Morr. and Dendrocalamus strictus Nees abound. Dillenia pentagyna Roxb., the common sub-Himalayan associate of the Sal, is replaced in Chota Nagpur by Dillenia aurea Sm. The Anonacew are fairly well represented, as also are the small families Menispermacee, t'apparidacee, Polygalacee, Combretacee and Tythracee. On the other hand Urticacea, Magnoliacea, Ranunculacea, Cruciferae, Guttifere, Ternstramiacea, Rosacea, Umbellifere and Lauracew are poorly represented. The more important orders according to the number of species represented are Graminew, Leguminose, Cyperacee, Orchidacea, Composite, Euphorbiacee, Acanthacee, Rubiacee, Scrophulariacee, Pilicales, Labiatew, Urticacer, Cucurbitacew. Altogether about a thousand species are described or referred to. Keys to the genera and species are furnished and notes added with reference to such practical points as habitat, times of flowering and fruiting, renewal of the leaves and such like. A good map accompanies the volume,</p>
+<p>In Assam Mr. I. H. Burkill, while officiating as Director of the Botanical Survey, made along with Mr. S. C. Banerji a tour in the Khasia Hills district. His collections are now being worked up.</p>
+<p>The collections previously made in Assam were worked up as far as possible partly by the Herbarium staff at Calcutta and partly by botanists in Europe. From Mr. Meebold’s Manipur collections—referred to in the report for 1908-09—the following new species have been described :—ZImpatiens spissiflora, 1. teneriflora, 1. longirama, I. gibbisepala, I. odontosepala, J. rubrolineata, and a new variety of Z. tripetala Roxb. and of J. leviguta Wall., by the late Sir Joseph Hooker, and Epipremnum Meeboldit by K. Krause. From other collections there have been described as new species—Justicia Craiiii by the Curator of the Calcutta Herbarium, Uraria Lacei by W. G. Craib of the Kew staff, Prunus (Padus) bracteopadus by E. Koehne, Cirsium Lipshkyi by Fr. Petrak, Potamageton orientalis by O. Hagstrém, Tinospora Masterst by L. Diels.</p>
+<p>Mr. I. H. Burkill has observed the further spread in Assam of the American species Croton sparsiflorus Morung that was referred to in last year’s report as a recent introduction to India. Mr, Burkill found it at Shamshernagar, at Tilagaon, at “mile 296°’ a halting place for Haflong, at Lumding and at Gauhati. The species seems to have spread from Chittagong as its point of arrival in India. In Burma Mr. A. Meebold has partly explored the district of Tavoy, but. his collections therefrom still remain to be worked up. In northern Burma Captain S. M. Toppin, R.G.A., collected over the hitherto unexplored country between Mogoung and the Chindwin river, his route being through Kamain, Haungpa and Nainpaw. These collections also still remain to he worked up. Mr. Toppin has in addition contributed to the Survey his collections made in the neighhourlood of Bhamo. Captain R. W. MacGregor, I.M.S., has sent from the Shan States an interesting collection of about 1,600 specimens. Messrs. A. Rodgers, G. B. S. Cubitt, and H, W. A. Watson, Deputy Conservators of Forests, have sent material from respectively the Ruby Mines district, the Bhamo division and Taunggyi. These and previous collections made by the same officers, by Mr. J. H. Lace, Chief Conservator of Forests, and by Mr. Meebold, have been to a considerable extent worked up by the Calcutta Herbarium staff and by botanists in Europe. So far these collections have yielded the following species new to science: — Manglietia Hookeri, Melodorum minuticalyz, Paranephelium Hystriz, Crarbiodendron shanicum (a new genus), Beaumontia brevituba, Didymocarpus bracteatus, D. graciliflurus, Stereospermum grandiflorum, Nyctocalos shanica, Jone salweenensis, Stauropsis shanica described by the Curator of the Caleutta Herbarium; Puecraria alopecuroides, Indigofera Lacei, Ophiorrhiza Lacei, Adenosacme chasalioides, Gymnema Lacei, Swertia Lacei by Mr. W. G. Craib of the Kew Herbarium; Impatiens Lacei by the late Sir Joseph Hooker; Oxytenanthera Lacei by Mr. J. 8S. Gamble; Osbeckia Hildebrandii by Dr. 0. Stapf; Carex plesiocephala by Mr. Turrill; Xylia Kerriit by Messrs. Craib and Hutchinson; Amorphophallus kachinensis by Dr. Engler and Herr Gehrman, A. Krauset by Dr. Engler. From the collections made many years ago in the Malayan region by Calcutta Botanic Garden collectors and others Mr. J. 8. Gamble has described the following new species of Lauracee :-—Cinnamonum graciliflorum, C. Ridleyi, C. Dechampsii, C. Scortechinit, C. aureo-fulrum, (, cinereum; Alseodaphne Wrayi, A. paludosa, A. insignis, A. Ridleyi, A. pendulifolia, A. borneensis; Notaphebe fruticosa, N. Kingiana, N. reticulata, N. sarawacensis, N. Havilandi; Machilus Scortechinii; Phabe Kunstleri, P. Forbesii; Stemmatodaphne perakensis; Actinodaphne montana, A. Ridleyi, A. johorensis, A. oleifolia, A. Hullettit, A. cuspidata, A. fragilis; Litsea johorensis, L. trunciflora, L. artocarpifolia, L. gracilis, L. Ridleyi, L. quercina, L. eylindrocarpa, L. Wrayi, L. Teysmanni, L. machilifolia, L. hirsutissima, L. fenestrata, L. Foriana, L. monticola, L. Scortechinit, L. oblanceolata, L. Kunstleri, L. claviflora, L, Curtisii, L. megacarpa, L. nidularis, L. sarawacensis, L. ujongensis; Neolitsea mollissima, N. kedahensis, Lindera Wrayi. Sir Joseph Hooker had described two new species of Balsam from the same region—Impatiens peltata and /. Vaughanii—and Lieutenant-Colonel Prain has figured and re-described a new Labiate genus and species Acrymia ajugiflora. Other new species from the same region are Amorphophallus perakensis and A. carnosus described by Dr. Engler and Tinospora macrocarpa and T. andamanica by Dr. Diels, and Selaginella strigosa by the late Colonel Beddome. Southern India.—From Madras, Dr. C. A. Barber, Madras Government Botanist, has contributed to the Survey over 800 specimens oan a Mr. C. E. C. Fischer, Deputy Conservator of Forests, has as usual sent a rich collection of over 1,600 specimens. Mr. Alfred Meebold during the later months of 1910 made an extensive tour through the States of Cochin and Travancore, which yielded a fine collection including rare and new species. Mr. Meebold has presented a set of over 2,000 sheets to the Calcutta Herbarium. The new species published during the year from these and from previous collections from Southern India include Vernonia Meeboldii, V. comorinensis, Anaphalis travancorica, A. Meeboldii described by the Curator of the Calcutta Herbarium; Oldenlandia Prainiana, Strobilanthes Meeboldit by Mr. W. G. Craib; Jmpatiens Natalie, I. bababudenensis, I. microtheca, I. lenta, 1. trichocarpa by Sir Joseph Hooker; Anaphyllum Beddomet by Dr. Engler.</p>
+<p>Mr. Meebold has published a sketch of the vegetation of Mysore and Mr. R. J. D. Graham, Economic Botanist, Nagpur, has published a useful list of the wild plants—except grasses and sedges—found on the Nagpur and Telinkheri farms. He enumerates 309 species belonging to 205 genera and 56 orders and gives a short description of each species, its frequency of occurrence, time of flowering, vernacular name and use. Western India.— Mr. G. A. Gammie has continued his studies of the orchids of the Bombay Presidency and has published an account of the species of the genera Pogonta, Spiranthes, Zeuzine, and Chetrostylis. Mr. W. Burns, Economic Botanist, has described a Tamariz association and the sea-shore vegetation in the neighbourhood of Bassein, He has also presented the Survey with a small but interesting collection of specimens from the Bombay side. During the yeur he and his assistants collected in various districts of the Presidency. A new species of Balsam—/mpatiens rupicolu—-was described by Sir Joseph Hooker.</p>
+<p>A second list of mosses from Western India has been published by Mr. L. J. Sedgwick, I.C.8., in which twenty genera are enumerated. Mr. Sedgwick points out that Western India is practically an untouched field as far as the study of mosses is concerned. From amongst the moss collections made by Mr. Sedgwick and others, Mr. H. N. Dixon has described a new genus Hyophilopsis and the following new species— Hyophilopsis entosthodontacea, Bryum sahyadrense, B. ghatense, Merceyopsis pellucida, Campylopus Sedgwickii, Fissiden: Sedgwick. ‘alymperes tortelloides, Professor W. West has described a new Alga Tolypothriz lophodellophila which was discovered by Dr. N. Annandale in association with freshwater Polyzoa in Igatpuri Lake.</p>
+<p>Northern India,— uring the year, collections were made in Kumaon by Indian collectors working under the supervision of Mr. N. Gill of the Government Gardens in Kumaon. Captain 8. M. Toppin, R.G.A., contributed a small collection of Malakand plants gathered by himself when stationed in that part of India.</p>
+<p>The second volume of Mr. J. F. Duthie’s ‘‘ Flora of the Upper Gangetic Plain” has been issued during the year. The scope of this Flora was referred to in the report for 1908-09. The present volume contains descriptions of the species in the orders from Plumbaginacea: to Plantaginew, comprising 26 orders, 185 genera and 331 species. The more important orders as regards specific richness are Acanthaceaw with fifty-one species, Labiata with forty, Scroplulariaceaw with thirty-seven, Convolrulacee with thirty-four, Asclepiadaceaw with thirty-three, Boraginacea with twenty-four. Colonel J. C. Bamber, I.M.S8., has continued his descriptive Key to the Flora of the Punjab, North-West Frontier Province and Kashmir. Sir Joseph Hooker published an account of the Balsaminacea: of the State of Chitral, in which he enumerates eight species of Impatiens.</p>
+<p>Mr. R. N. Parker, Deputy Conservator of Forests, has studied the forest vegetation of Hazara district and has made out a provisional Tist of species occurring there. His observations have increased the geographical range of not a few species, but details cannot well be given here.</p>
+<p>From the previous collections of various botanists the following new species have been described during the year:—Gerbera Lacei by Sir George Watt, Aristolochia punjabensis by Mr. J. H. Lace, A. dilatata by Mr. N. E. Brown; 7mpatiens Meeboldii, 1. pahalyamensis, 1. Reidii, 1. Jaeschkei, 1. Aitchisonti, I. Stoliczkai, 1. vezillaria, I. polysciadia, I. Langeana, 7. coriosepala by Sir Joseph Hooker; Prunus anadenia and P. glaucifolia by Herr E. Koehne. In the moss flora of the North-West Himalaya Mr. H. N. Dixon has described as new species—Merceyopsis minuta (also in the Eastern Himalaya), M. hymenostylivides, Hymenostylium Shephearde, and from Lucknow Hyophila subflacrida—also occurring near Bombay. Additions to the known Flora.—The number of new plianerogamic species added since last year’s report {o the flora of India within the area covered by Sir Joseph Hooker's ‘‘ Flora of British India” js not less than one hundred and eighty. General Systematic.—The Rev. Father Blatter, &#36;.J., has published three more instalments of his account of the palms of British India and Ceylon. The species described so far belong to the genera Phwniz, Chamerops, Trachycarpus, Rhapis, Coccothrinaz, Thrinaz, and Corypha. Full descriptions are given of the species, and notes on their geographical range, flowering time, uses, English and vernacular names. There are copious references to the literature of the subject and the papers are illustrated with figures of flower analyses and with photographie plates of living specimens, a fair proportion of the photographs having been supplied by the Calcutta Botanic Garden. Signor Beccari’s Monograph on ‘‘ The species of the genus Demonorops ” appeared during the year as Part I of Vol. XII of the Annals of the Royal Botanic Garden, Calcutta, The genus Vamonorops belongs to the Lepidocaryea division of palms to which Calamus—the subject of a previous monograph by the same author—belongs. The geographical area of the genus is comprised between Lat. 10° 8. and 25° N. and between Long. 85° and 132° K., with the greatest frequency of species in the Malayan Archipelago. Signor Beccari in an introductory essay gives a general account of the morphology of the various organs, the uses of the genus, and a more detailed account of the geographical distribution of the species. A key to the species is followed by very full descriptions of the individual species and varieties with critical observations. Altogether 91 species are described of which the following are new to science :—Damonorups acamptostachys, 1), aruensiz, D, asteracanthus, D. bakauensis, D. Binnendykii, 1). Clemenstanus, D. floridus, D, Hallierianus, D. Loherianus, D. pachyrostris, D. spectabilis, D. Treubianus, D. turbinatus. The monograph is illustrated with two plates of analytical figures and 109 magnificent double plates of the species described, and—like its pre-decessor the monograph on Calamus—is one of the finest contributions to botanical science that have appeared in recent years. Mr. I. H. Burkill has published in the Records of the Botanical Survey an account of the Prickly Pears now wild in India. He gives a general sketch of the distribution throughout the world of the species of the genus Opuntia to which the Prickly Pears belong, a detailed account of the occurrence of the five species found in India, a history of their introduction and spread, and their connection with the cochineal insect. A’key to the species now wild in India and references to illustrations and descriptions in standard works are furnished as well as critical notes, A map showing the distribution of the genus in India is appended. ‘Mr. A. W. Lushington, Conservator of Forests, has written a critical paper on the genus Citrus, in which after discussing the inconsistencies in the various accounts of this perplexing genus he gives a synoptical table distinguishing eighteen forms with varieties and sub-varieties. Mr. J. R. Drummond has summarised the more recent information regarding Agave lurida and allied species. Mr. S. T. Dunn has rearranged several Indian and Malayan species hitherto included in the genus Millettia under the genus Padbruggea and a new genus to which Mr. Dunn gives the name Adinobotrys. The same botanist has also published a revision of the genus Acfinidia, giving an account of its history, systematic position—which Mr. Dunn would seem to refer to the Yernstrwmiacea—geographical distribution, and an enumeration of and key to the species. A map showing the sectional distribution of the genus accompanies the paper. M. A. Finet has described as distinct species Bulbophyllum cylindraceum Ldl. and B. khasianum Griff. that are treated as one species in the Flora of British India. Professor M. Miyoshi has discussed the variability of Prunus Puddum Roxb. as exhibited in the Eastern Himalaya and the characters that distinguish the species from P. campanulata Maxim. of Japan. Mr. W. B. Hemsley has cleared up the confusion between Divspyros Kaki Linn. f. and D. Rowhurghii Carrizre. Hitherto the latter has been included in the furmer, but Mr. Hemsley demonstrates that the true Y. Kaki is coutined to Central and Eastern China and Japan, whereas J), Rorburghii is u native of Eastern India and Western China.</p>
+<p>fris Clarkei Baker, Aster Falconeri Hutchinson and Meconopsis simplicifolia Walp. have been figured in the Botanical Magazine.</p>
+<p>Several orders and genera represented more or less in India have been studied from the systematic side by various botanists in Europe and America. As such work has a bearing upon the botany of India, brief reference is here called to it. The list of papers at the end of this sketch of the year’s work indicates where the reader may look for further information. It is sufficient here to mention the following orders and genera:—Composita, Menispermacea, Loganiacea, Papaveracee, Nyctaginacew, Olacinea, Malvacer, Sterculiacew, Tiliacew, Rutacea, Myristicacer, Simarubacea, Connaracea, Barleria, Pedicularis, Juncus, Peperomia, Doronicum, Strychnos, Palaquium, Siderozylon, Eremurus, Leea, Grewia, Tetrastigma, Cissus, Cayratia; Opuntia, Atalantia, Mastersia, Ougeinia, Cornus, Epilobium, Pogostemon, Aglaia, Amoora, Lansium, Saponaria, Scrophularia, Coffea.</p>
+<p>Anatomtical, morphological and physiological,._In India Mr. I. H. Burkill has continued his studies in pollination and has publishéd his observations on the plants of the Central Provinces and Berar. The plants chiefly observed were Cotton, Elaodendron glaucum Pers., Hardwickia binata Roxb. and Dalbergia Sissoo Roxb. Five species of insects were seen to visit cotton flowers and Mr. Burkill’s results support the views of Messrs. Middleton, Leake and Fyson that cross-fertilisation occurs naturally in cotton in opposition to Mr. G. A. Gammie’s statement that cotton plants are not naturally cross-fertilised. Mr. C. E. C. Fischer has a paper on the effects of the poisonous juice of Semecarpus Anacardium Linn. f. A remarkable example of leaf variation in an individual of Sterculia alata Roxb. cultivated in the Calcutta Botanic Garden has formed the subject of independent papers by Mr. W. W. Smith and by Professor M. Miyoshi. Mr. V. N. Hate has published a note on the structure of the giant creeper Calycopteris floribunda Lamk. which is remarkable for its capacity for storing water. Professor Miyoshi has written an account of the physiognomy of the vegetation of the outer hills of the Himalayan range.</p>
+<p>Outside India a number of orders, genera and species that as occurring in or represented in India are of Indian interest have been investigated by botanists in Europe or America. In a fair proportion of cases the Royal Botanic Garden, Calcutta, aided the investigation by supplying in part or in whole the material. These researches are indicated in the list of papers appended. They include work on Tamaricacea:, Pandanus, Orchidacew, Lythracew, Anacardiacew, Dipterocarpea, Urticaceaw, Musa, Piperacew, Dendrobium, Oryza sativa ., Erivbotrya japonica Ldl., Ardisia crispa A.DC., Agare, Trapa natans L., Ficus, Dracena, Cordyline, Carica Papaya L., Morus, Nymphaadea, Diospyros Kaki L., Podocarpinew, Podostemonacea. A list of papers containing references to the Botany of India published mostly during 1910-11, Bamser, C. J. . . Plants of the Punjab. Part VI. (Jonrx. Bomb.</p>
+<p>Nat. Hest. Soc., rx, 1910-11, Nos. 2-4, p.</p>
+<p>468-502, 800-836, 1084-1102. Beavverp, G. , . Contributions &amp; étude des Composées asiatiques.</p>
+<p>II-IV. (Bull. Soc. Bot. Genire, 1910, p. 36-51,</p>
+<p>99-145, 207-253.) Brccanr, O. . z The species of the genus Damonorops. (Ann.</p>
+<p>Roy. Bot. Gard., Caleutta, rit, Parét, 1911, pp.</p>
+<p>239, with 109 plates and 2 plates of analytical figures.) Bepvows, R.H. _Selaginella strigosa in “Devades Kewenses,”</p>
+<p>(Kew Bull., L911, No. 4, p. 192.) Brnorst, R. - Espéce et localités nouvelles de Barleria. (Notule</p>
+<p>Systematica, i, No. 12, p. 362.) Buarrer, E. J. . The Palms of British India and Ceylon. II-IV.</p>
+<p>(Journ. Bomb. Nat. Hist. Soc., rx, 1910-11,</p>
+<p>Nos. 2-4, p. 347-360, 675-705, 981-995, with</p>
+<p>16 plates and 1 map.) Bowati, G. - Contribution &amp; Vétude du genre Pedieularis.</p>
+<p>(Bull. Soe. Bot. France, lit, 1910, Mem. 18.) Brown, N. E. «Aristolochia dilatata in “ Decades Kewenses.”</p>
+<p>(Kew Bull., 1911, No. 6, p- 274.) Brunygr, C.. - Beitriige zu vergleichenden Anatomie der Tamaricaceen. (Drssert, Erlangen, 1909, pp. 94.) Borxit, I, H. - Notes on the pollination of flowers in India. Note</p>
+<p>No. 7. A. few observations made in the Central</p>
+<p>Provinces and Berar. (Jour. Asiat. Soe.</p>
+<p>Beng., vf, 1910, No. 3, p. 101-107.) . Notes from a journey to Nepal. (Ree. Bot. Surv.</p>
+<p>Ind., iv, No. 4, 1910, p. 59-140, with map.) - Note on the spreading of Croton sparstflorus</p>
+<p>Morung along the Assam-Bengal Railway.</p>
+<p>(Journ. § Proc. Asiat. Soc. Beng., vi, 1910,</p>
+<p>No. 3, p. ci-cit.) - Determinations of the Prickly Pears now wild in</p>
+<p>India. (Rec. Bot. Surv. Ind., iv, 1911, No.</p>
+<p>6, p: 287-322, with a map.) Burys, W. - A Tamariz association. (Journ. Bomb. Nat. Hist.</p>
+<p>Soc., x2, 1910, p. 198-200.) - A study of sea-shore vegetation. (Journ. Bomb.</p>
+<p>Nat. Hist. Soc., 2x, 1911, p. 1024-1027.) Campsety, D. H. . The Embryo-sue of Pandanus. (Bull. Torr. Bot.</p>
+<p>Club, exert, 1909, p. 205-220, with 2 plates.) Camus, A. . Contribution &amp; Pétude des espéces asiatiques du genre Juneus. (Notula Systematica, t, 1910,</p>
+<p>No. 9, p. 274-283.) Canpoie, C. vg - Note sur la distribution phique des espéce du genre Peperoméa, e( Bal ews Bot., xz.</p>
+<p>1911, p. 3-6.) Cavitiizr, FP. - Nouvelles études sur le genre Doronicum. (Ann.</p>
+<p>Conservat. et Jard. Sot. Genéve, 1909-10, p.</p>
+<p>195-368, with 1 plate.) Crais, W. G. [Diagnoses of new species in] “ Decades Kewen= ses.” (Kew Bull., 1910, p. 275-280, 382, and</p>
+<p>1911, p. 189-191.) Crain, W. G., &amp; Hurcuin- Xylia Kerrit (Hooker's Ie. Plant., «, 1911, Pt. 2, son, J.</p>
+<p>tab. 2932.) Czarex, F,</p>
+<p>- Beitrage zur Morphologie und Physiologie der epiphytischen Orehideen Indiens. (Sttzungsber,</p>
+<p>Kass. Akad. Wiss. Wien, 1909, exvitt, p. 1555-</p>
+<p>1580.)</p>
+<p>. Ueher die Blattenfaltung der Amberstieen.<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">2</a></sup></p>
+<p>. dracee-Lasioidee. (Das Pflanzenretch, iv, 23C, Enetrr, A.</p>
+<p>pp. 130, with 44 figures.)</p>
+<p>- Papaveracea-Hypecotdee et Papaveracea-Papave- Feppg, F.</p>
+<p>voidea. (Das Pflanzenreich, 1910, Heft 40, pp.</p>
+<p>430.)</p>
+<p>. Eremurus. Kritische Uebersicht der Gattung. FeptscuHEenxo, O.</p>
+<p>(Mem. Acad. Imp. Se. St. Petersbourg, xrxitt,</p>
+<p>1909, pp. 210, with 24 plates.)</p>
+<p>. Beitriige zur Kenntnis der Nyctaginiaceen. (Bos. Fixpisr, II..</p>
+<p>Jahbriuch., xliv, 1910, No. 5, p. 572-605.)</p>
+<p>» Bulbophyllum eylindraceum Lal. et B. shasyanum Finer, A.</p>
+<p>Griff. (Notvle Systematica, i, L910, No. 7, p.</p>
+<p>193-14.) Fiscuenr, C. E. C.</p>
+<p>. Poisonous plants. Semecarpus Anacarditum Linn.</p>
+<p>f. var, cunetfolta, (Ind. Forest., zxxoi, 1910, p. 861-362.)</p>
+<p>. Catalogue of non-herbaceous Phanerogams culti- Gace, A.T..</p>
+<p>vated in the Royal Botanic Garden, Calcutta.</p>
+<p>Part I. Numerical list. lst and 2nd Fasciculi.</p>
+<p>(Lee. Bot. Surv. Ind., v, Nos. 1 and 2, p. 1-</p>
+<p>168, with map.)</p>
+<p>. Sur la famille des Olacacées. (Bull. Soc. Bot. GaGNeraly, F.</p>
+<p>Franee, lrti, 1910, No. 5, p. 373-380.)</p>
+<p>- Essai d'une classification des Leea asiatiques.</p>
+<p>(Bull. Soc. Bot. France, Ivit, 1910, No. 6, p. 831-836.)</p>
+<p>. Malvacées et Stereuliacées nouvelles de I’Indo-</p>
+<p>Chine. (Notula Systematice, t, 1909, No. 8, p. 77-85.)</p>
+<p>. Essai d’une classification du genre Gretota.</p>
+<p>(Notule Systematicd, t, 1909, Nos. 4-5, p. 119-</p>
+<p>132.)</p>
+<p>. Tiliacées nouvelles d’Asie. (Notule Systematica, i, 1910, No. 5, p. 132-187.)</p>
+<p>. Essai de classification du genre 7'efrax/igma.</p>
+<p>(Nolule Systematice, t, 1910, Nos. 10-11, p. 806-3826.)</p>
+<p>. Un genre méconnu: classification des Cissus et</p>
+<p>Cayratia. (Notula Systematiow, +, 1910,</p>
+<p>Nos. 11-12, p. 339-362.)</p>
+<p>. Oxytenanthera Lace’, in “ Deeades Kewenses.” Gameue, J. 8.</p>
+<p>(Kew Bull, 1910, p. 385, and 1911, p. 192.) Gamatr, J. S.</p>
+<p>- New Lawracee from the Malayan region. TI-IV.</p>
+<p>308) Bull., 1910, p. 218-228, 312-321, 357- Gamuuig, G..</p>
+<p>. Orchids of the Bombay Presidency. XI. (Journ.</p>
+<p>Bomb. Nat. Ilist. Soe., xx, 1911, No. 8, p. 597-</p>
+<p>602.) Gin, A.</p>
+<p>. Recherches sur les Lythracées. (/.ons-/e-Saunter,</p>
+<p>1909, p. 166, with 3 plates.) Gonts, M. A.</p>
+<p>. Contribution a l'étude des Anacardiacées de Ia tribu des Mangiférées. (Ann. Se. Nat., Bot., xi, 1910, p. 1-29.) Granam, R. J. D.</p>
+<p>. List of Wild Plants found on the Nagpur and</p>
+<p>Telinkheri Farms. (Nagpur, 1911, pp. 96.) Grirritus, D.</p>
+<p>- Illustrated studies in the genus Opuntia. (Rept.</p>
+<p>Missouri Bot. Gard., xxi, p. 165-174, with 10 plates.) Guerin, P.</p>
+<p>. Recherches sur la structure anatomique de la fleur du froit, et en particulier de la giaine des</p>
+<p>Diptérocarpées. {Bnil. Soe. Bol. Franer, lriii,</p>
+<p>1911, Nos. 1-8, p. 9-17, 39-18, 2-89}</p>
+<p>. Cellules &amp; mucilage chez les Urticées. (Bul/.</p>
+<p>Soc. Bot. France, lotit, 1910, No. 5, p. 399-</p>
+<p>406.) Guittaumin, A...</p>
+<p>. Revision des Atalantia asiatiques. (Nofule</p>
+<p>Systematiow, i, 1910, No. 6, p. 175-184.)</p>
+<p>= —— ou localités nouvelles pour les Rutacées</p>
+<p>*Extreme-Orient. (Nofule Systematice, 4,</p>
+<p>1910, No.7, p. 207-224.)</p>
+<p>- Polamogetones novi. (Repert. apec. nov., rete, Haesrrém, O.</p>
+<p>1910, p. 145-148.)</p>
+<p>.A Forest Flora of Chota Nagpur including Harxegs, H. H.</p>
+<p>Gangpur and the Santal-Parganals. (Cu/ew¢/a,</p>
+<p>910, py. VIT + G34 + earzrii.) Hamer, R.</p>
+<p>- Note sur deux especes nouvelles de Sedum.</p>
+<p>(Repert. spec. nov., viti, 1910, p. 263-266.)</p>
+<p>. Uber die Verhreitung der Leguminosen-Gattung Haras, H.</p>
+<p>Mastersta. (Repert. spec. nov., #2, 1911, p. 367-</p>
+<p>869.) Harz, V.N..</p>
+<p>- Two species of Chara from the Bombay Island.</p>
+<p>(Journ. Bomb. Nat, Htst. Soc. xix, 1909,</p>
+<p>No. 3, p. 762-763.)</p>
+<p>. A note on the structure of the giant creeper Hate, V.N..</p>
+<p>Calycopteris florilunda. (Journ. Bomb. Nat.</p>
+<p>Hist. Soe., xz, 1911, No. 3, p. 837-840, with</p>
+<p>1 plate.)</p>
+<p>. Entwurf eines Cruciferen-Systems auf phylo- Hayek, A. v.</p>
+<p>genetischer Grundlage, (Bot. Centrall. Beih., wavtt, 1911, Ist Abt., Heft 2, p. 127-335, with 5 plates.) Hemstry, W. B. . . Persimmons. [Diospyros Kaki Linn. f. and D.</p>
+<p>Rowxburghtt Carriére.] (Kew Bull., 1911, No.</p>
+<p>5, p. 234-245.)</p>
+<p>. Eine bliitenmorphologische und embryologische Hiwuersaurr, W..</p>
+<p>Studie tiber Datisea cannabina L. (Sttenngsb.</p>
+<p>kais, Akad. Wiss, Wien, mathem-nat. &amp;., exvitt, 1, 1909, p. 91-113, with 1 double plate.)</p>
+<p>Snr un point de nomenclature relatif du genre Hocureutiner, B. P. G..</p>
+<p>Ougeinta. (Ann, Conservat. et Jard. Bot.,</p>
+<p>Genere, 1909-10, p. 50-51.) Hooxrr, J. D. . . Indian species of Jmpatiens. (Kew Bull., 1910, p. 291-300.)</p>
+<p>» : . Iocker’s Jeoues Plantarum, «, Pt. 1, 1910, Tab.</p>
+<p>2901-2925. [Contains descriptions of Indian and Indo-Chinese species of Impatiens, mostly new. ]</p>
+<p>» ‘ . On the Balsaminacee of the State of Chitral.</p>
+<p>(Kew Buli., 1911, No. 5, p. 209-211.)</p>
+<p>” . . On some species cf Jupatiens from the Malayan</p>
+<p>Peninsula: I]. (Kew Ball., 1911, No. 6, p.</p>
+<p>249-250, with 1 plate.)</p>
+<p>. Ueber Anatomie und Microchemie der Bananen- JauKEL, P.</p>
+<p>frucht und ihrer Reifungserscheinungen.</p>
+<p>(Diss. 1909, pp. 41.)</p>
+<p>. Studies in the development of the — Jonnsow, D. 8.</p>
+<p>(Journ. exp. Zod!., iz, 1910, p. 715-749.)</p>
+<p>. Notes on the pollination of certain species of Kerr, A. F. G.</p>
+<p>Dendrobium. (Notes Bot. School Trin. Coil.,</p>
+<p>Dublin, ti, 1909, p. 31-37, utth 1 plate.)</p>
+<p>. Was ist Cornus macrophylla? (Mitt. deutsch. Korung, E. . om dendrol. Ges., xvitt, 1909, p. 122-125.)</p>
+<p>\: 7 . Prunt, sub-generis Padi, species nove. (Repert<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">3</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">4</a></sup> Kuwapa</p>
+<p>- A ertological study of Oriza sativa L. (Bot. Mag.</p>
+<p>Tokyo, rin, 1910, p. 267-281, with 1 plate.) Lace, G. H..</p>
+<p>. Aristolochia punjabensis in “ Decades Kewenses.”</p>
+<p>(Kew Bull., 1911, No. 6, p. 273-274.) Lecomts, H.</p>
+<p>. Les Myristicacées d’Indo-Chine. (Notule</p>
+<p>Systematice, i, 1909, No. 4, p. 981-01.)</p>
+<p>. Simaroubaecéeg de I’Indo-Chine et de la Chine.</p>
+<p>pase Systematic, ¢, 1909, No. 4, p. 101-</p>
+<p>. Decades plantarum novaram, XXVI. (Repert. Lévertit, H.</p>
+<p>spec. nor., tz, 1910, p. 19-21.)</p>
+<p>. Iconographie du genre Fptlobium IZ. Epilobés d’Asie. (1910, p. 69-167, with 61 plates.)</p>
+<p>. Hemtbea himalayensis in “ Decades Plantarum novarum.” (Repert. spec. nov, tx, 1911, Nos.</p>
+<p>19-21, p. 329.) Luaarest, E.</p>
+<p>- Recherches morphologiques, anatomiques et physiologiqnes sur le Néflier du Japon.</p>
+<p>[Brivbotrya japonica.) (Thése pour le Doct.</p>
+<p>Sez. nat. Paris, 1910.) Lusutneton, A. W.</p>
+<p>. The genus Citrus. (Ind. Forest., xrxvi, 1910, p.</p>
+<p>823-353 Mayer, KF.</p>
+<p>. Systematisch-anatomische Untersuchung = der</p>
+<p>Pogostemonee. (Dess. 1904, p. 88.) Mexrnotp, A..</p>
+<p>. Die Vegetationsverhiltnisse von Maisor.</p>
+<p>(Jahrber. schlesiseh Ges. vat. Kult., Breslau, laxxrit, 1910, p. 35-46.)</p>
+<p>. Die sogenannten Ejweissdriisen an den Blittern Mirner, H.</p>
+<p>von Ardista erispa A.DC. (Ber. deutsch.</p>
+<p>bot. Ges., reir, 9, p. 156-157.) Mryosur, M..</p>
+<p>. Botanische studien aus den Tropen. (Journ.</p>
+<p>coll, se. Imp. Unir. Tokyo, xreviti, 1910, pp. 51, with 3 plates.)</p>
+<p>. Beitriige zur vergleichenden Anatomie der Blitter Meurer, C..</p>
+<p>der Gattung Agare und ihrer Verwertung fiir die Unterscheidung der Arten. (Bot.</p>
+<p>Keil. 1, lerti, 1909, Alt. 22, p. 98-189.) Peiecrin, F.</p>
+<p>. Sur les genres Aylata, Amoora et Lanstum,( Notule</p>
+<p>Syslematiew, 1, 1910, Nos. 9-10, p. 284-299.) Perrak, Fr..</p>
+<p>. Uber cine neve Art der Gattung Cirstum aus den nordlichen Indien. (Jteper!. apee. nov., tx,</p>
+<p>1911, p. 197-199.)</p>
+<p>. Acrymta ajugifora. (Hook. Te. Plant., 2, 1911, Pt. Pratn, D.</p>
+<p>2, Tub. 2946.)</p>
+<p>. Observations anatomiques sur le Trapa natans L. Qureva,C,..</p>
+<p>(Assoc. France. Av. Se. Congres de Lille, 1909, p. 512-517.)</p>
+<p>- Die Lithocysten der Gattung Frens. (Beth. Renner, O.</p>
+<p>Bot. Centrald., 1, xxv, 1910, Abt. 21, p.</p>
+<p>183-200.)</p>
+<p>. Ueber die anatomischen Differenzen der Gattun- Roruerr, W.</p>
+<p>gen Dracena und Cordyline. (Bull. Depart.</p>
+<p>de l’ Agric. Ind. néerland., 1909, p. 15.)</p>
+<p>. Beitriige zur vergleichenden Anatomie und zur ScHELLENBERG, G.</p>
+<p>Systematik der Connaraceen. (Mitt. Bot.</p>
+<p>Mus. Univ. Zurich; und Dissert. Zirich, 1910, pp. 158.)</p>
+<p>A second list of Mosses from Western India. Szpewicr, L. J.</p>
+<p>(Journ. Bomb. Nat. Hist. Soc., xz, 1911, No.</p>
+<p>4, p. 1043-1045.)</p>
+<p>\: ar iy der Gattung Saponarta. (Denkschr. Snover, G..</p>
+<p>Ak, Wien, 1910, pp. 77, with 2 plates.)</p>
+<p>- Plantarum Novarum in Herbario Horti Regii Ssrrn, W. W.</p>
+<p>Caleuttensis Cognitarum Decas. (Journ.</p>
+<p>Asiat. Soc., Beng., vtt, 1911, No. 3, p. 69-</p>
+<p>. Anew Gentian and two new Swertias from the</p>
+<p>East Himalaya. (Journ. Astat. Soc., Beng., vit, 1911, No. 8, p. 69-79, with 2 plates.)</p>
+<p>- Note on Sterenlia alata Roxb. var. trregulartsa remarkable instance of leaf variation.</p>
+<p>(Journ. Astat. Soc., Beng., vit, 1911, No. 3, p.</p>
+<p>85-86, with a reE,</p>
+<p>. Goortngia Littledalet. (Hook. Ice. Plant., 2, 1911, Spracur, T. A.</p>
+<p>Pt. 2, Tab. 2944.)</p>
+<p>. Ein Beitrag zuz Kenntnis der Gattung Pedi- Sraptmann, J.</p>
+<p>ewlaris L. (Jahrber. k.k. Staatsgym. im XIII</p>
+<p>Berg. in Wien, x, 1910, p. 1-7.)</p>
+<p>. Osbeckia Hildebrandt ia “ Decades Kewenses.’’ Srapr, O.</p>
+<p>(Kew Bull., 1911, No. 6, p. 269-270.)</p>
+<p>. The development of the seed coat of Carica Srepnens, E. L.</p>
+<p>Papaya L. (Ann. Bot., xxiv, 1910, p.</p>
+<p>607-610)</p>
+<p>. Systematische und pflanzengeographische Studien SrizrerHacey, H.</p>
+<p>zur Kenntnis der Gattung Serophularia. (Bot.</p>
+<p>Jahriuch., xliv, 1910, No. 4, p. 409-496.)</p>
+<p>. Ueber die Kernteilung bei Morus. (Bot. Mag. Tanana, M..</p>
+<p>Tokyo, xxiv, 1910, p. 281-289, with 1 plate.)</p>
+<p>. Vergleichenden Anatomie der © Nympheen. Tvzson, J.</p>
+<p>oT Math. Naturw. Ber. Ungarn., xxiv, 1909, p. 381.)</p>
+<p>. Gerbera Lacei in “ Decades Kewenses.” (Kew Warr, G.</p>
+<p>Bull., 1911, No. 6, p. 272.)</p>
+<p><em>Scan pages 88–105 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663439">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>(Sitzungsb. Math.- Nat. Kl. Kats. Akad. Wiss.</p>
+<p>Wien, cxritti, 1, 1909, p. 201-230, with 4</p>
+<p>pilates.) Di«is, L.</p>
+<p>(Das Phlanzeureich, 1910, Heft Menispermacen.</p>
+<p>4G, pp. 345.) . Merceyopsts, a new genus of Mosses, with further Dixox, H.N.</p>
+<p>contributions to the Bryology of India. (/ourn.</p>
+<p>Bot., alviv, 1910, No. 576, p. 297-310, with&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>plates.) . Uyuphilopsis, a new genus of Poltiacea, with</p>
+<p>further contributions to the Bryology of</p>
+<p>India. (Journ. Bot., zlix, 1911, No. 581, p.</p>
+<p>137-150, with 1 plate.) Dor, P. . Sur les Sérychuos de l’Asie Orientale.</p>
+<p>(Compl.</p>
+<p>Reud. Acad. Se., 1910, p. 1256-1275.) . Contribution &amp; étude des Loganiacées asiatiques</p>
+<p>de Pherbier du Museum de Paris. (Bull. Soe.</p>
+<p>Bot. France, Ivti, 1910, Mem. 19, pp. 30.) . Agave lurida. (Kew Bull., 1910, p. 344-349.) Drummonp, J. RB, . Desvriptions of several new species of Compostia</p>
+<p>in “ Decades Kewenses.” (Kew Bull., 191),</p>
+<p>Na. 6, p. 270-272.) . Recherches sur le genre Palagatum. (Bull. Soe. Dunarp, M..</p>
+<p>Bot. France, lvi, 1909, Mem. 16, pp. 24.) . Remarques sur la classification des Sideroxylées.</p>
+<p>(Compl. Rend. Acad. Se. Paris, elit, 1911, 7,</p>
+<p>p. 890-393.) Denn, 8. T.. . Adinobotrys and Padbruggea.</p>
+<p>(Kew Bull., 1911,</p>
+<p>p. 198-198.) . A Revision of the Genus 4effnidia Lindl. (Journ.</p>
+<p>Linn. Soc., rxxiz, No. 278, p. 394-410, with</p>
+<p>a map.) . Tris himalaica. (Gari. Chron., zlv, 1909, p. 3.) Dyxrs, W. R. . Considerations sur l’origine du Sésame. Son intro- Esernanot, Pu.</p>
+<p>duction et répartition en Indo-Chine. (Bull.</p>
+<p>Mus. Hist. Nut. Parts, 1909, pp. 80.)&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>spec. non., tz, 1910, p. 33-37.)&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>. . . Die Gliederung von Prunus, Sub-genus Padus,</p>
+<p>(Verh. bot. Ver. Prov. Brandenburg, vit.)</p>
+<p>. Neue Araceen. (Bot. Jahrbiich., cliv, 1910, Beil cial No. 101, p. 9-14)&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geodesy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. GEODESY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. GEODESY
+</div>
+</div>
+</a>
+<a href="economic-botany.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. ECONOMIC BOTANY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. ECONOMIC BOTANY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

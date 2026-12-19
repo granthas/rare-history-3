@@ -1,0 +1,561 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663724-text/astronomy.html">
+<link rel="prev" href="economic-and-agricultural-chemistry.html">
+<link rel="next" href="geodesy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. ASTRONOMY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-astronomy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-archeological-survey-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / ARCHEOLOGICAL SURVEY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT / BOARD OF SCIENTIFIC ADVICE FOR INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ANNUAL REPORT / OF THE / BOARD OF SCIENTIFIC ADVICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-and-agricultural-chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ECONOMIC AND AGRICULTURAL CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="astronomy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-astronomy" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ASTRONOMY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="geodesy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. GEODESY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-geography-of-tibet.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON THE GEOGRAPHY OF TIBET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Southern India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FOREST PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progress-of-zoology-in-india-during-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE PROGRESS OF ZOOLOGY IN INDIA DURING THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-entomology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AGRICULTURAL ENTOMOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="programme-of-work-of-the-various-scientific-depart.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PROGRAMME OF WORK OF THE VARIOUS SCIENTIFIC DEPART.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departmental-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+Departmental Publications
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-astronomy" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ASTRONOMY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-astronomy">Chapter 3: ASTRONOMY<a class="headerlink" href="#chapter-3-astronomy" title="Permanent link">&para;</a></h1>
+<h2 id="31-astronomy">3.1 ASTRONOMY<a class="headerlink" href="#31-astronomy" title="Permanent link">&para;</a></h2>
+<p>G. T. WALKER, M.A., Sc, D., F.R.S. Meteorological Reporter to the Government of India and Director-General of Indian</p>
+<p>Observatories.</p>
+<p>Solar Physics.—Research in solar physics is carried on under the direct contro] of the Government of India at Kodaikanal, the Director being Mr. Michie Smith. The chief instruments there are :—</p>
+<p>(2) A spectroheliograph recently made by the Cambridge Scientific</p>
+<p>Instrument Company. In this apparatus the image of the sun—made by a 12” triple-achromatic lens of 20’ focus fed by an 18” Foucault siderostat—and the camera are stationary, while the collimating and camera lenses, each of 5” aperture and 6’ focal length, together with the prisms and slits, are moved on a rigid framework.</p>
+<p>The spectroheliograph arrived and was erected in August last: it is carefully designed and well made, and the photographs obtained are extremely promising.</p>
+<p>(4) Two 6” refractors with one of which an Evershed spectroscope has been used since November, 1904.</p>
+<p>These are used for visual examination of the sun and for spectroscopic study of spots and prominences.</p>
+<p>(c) A spectrograph consisting of an 11” polar siderostat with a 6”</p>
+<p>Grubb lens and a 4” grating. The details have been improved, but the apparatus has been out of use for a large part of the year owing to building operations. It will shortly be used for sun-spot spectra.</p>
+<p>(¢@) A photoheliograph by Dallmeyer. With this a photograph of the sun is made daily when possible.</p>
+<p>2. The routine work now includes photographs of the sun in ordinary and in mono-chromatic light, visual examination of sun-spots and feculze, observations of widened and displaced lines in sun-spot spectra, and spectroscopic observations of prominences, A monthly article describing the solar activity is contributed tothe ‘ Monthly Weather Review,” while for more technical purposest he publication of bulletins of the observatory has been decided upon. Of these one was printed during the year 1904-05, and two have appeared since then.</p>
+<p>There is also at Poona, under the Government of Bombay, the Takhtasingji Observatory, where research in solar physics is carried on by Mr. Naegamvala. The chief apparatus is :—</p>
+<p>(2) a Foucault 12” siderostat with an 8” image lens and a spectroscope with a 14” Rowland grating. With these daily observations are made of the twelve most widened lines in sun-spot spectra in .the region D—F: the results are forwarded to Sir Norman Lockyer;</p>
+<p>(4) an equatorial refractor with a Cooke 6” triple photovisual lens. This is provided with two 45° objective prisms, but has been dismounted during a large part of the year in order that alterations and additions might be effected;</p>
+<p>(c) an equatorial reflector with a 20” mirror by Common. This has also been dismounted for alterations.</p>
+<p>At Debra Dun, under the Survey of India, the photoheliograph has been in regular use, and photographs of the suil have been transmitted to Greenwich |for measurement in the joint series with those of Greenwich and Mauritius.</p>
+<p>METEOROLOGY,</p>
+<p>G. T. WALKER, M.A., Sc.D., F.R.S. Meteorological|Reporter to the Government of India and Director-General of Indian</p>
+<p>Observatories.</p>
+<p>Study of the monsoon region.—Investigation has been carried on of the marine data for the northern Indian Ocean as extracted from logs, and of the pressure and temperature conditions in the countries bordering that ocean, Thepreparation of the series of daily charts extending southward to latitude 12° S and based on copies of logs made at Calcutta and Bombay was discontinued from 31st December 1904 in view of the extension of the area over which data are collected, and data are now coming in from Washington and Mauritius, as well as from Calcuttaand Bombay, from ships whose voyages extend over an area exteniling from longitude 20°E, to 125° E, and from latitude 25°N. to 50°S.; arrangements have also been made for the supply of copies of logsfrom Londonand Hamburg. As the observations of wind appear to be more reliable than those of pressure, a beginning has been made with the study of the connection between their abnormalities and those of Indian weather.</p>
+<p>Meteorological data for the chief stations in south and central Asia, east and south Africa, and Australia have been collected, and the departures from normal of their monthly means have been tabulated up to date: these departures have been entered on a series of small charts for convenience in discussion, and have also been subjected to analysis with the view of finding causal relationships with Indian rainfall. Some relationships appear to have been established while others are merely foreshadowed: chief among the former is the prejudicial influence of very heayy rain in April and May at Zanzibar or the Seychelles, whether preceded by heavy snowfall or not, upon the subsequent Indian monsoon rainfall, especially on the Bombay side : among the latter may be quoted the surprising tendency of deficiency of pressure at Mauritius during June, July, August or September to be followed by excess of rainfall in India, and vice versd.</p>
+<p>Investigation of the upper air.—A s/es.—Owing to delay in the arrival of materials it was not possible to start ascents until 27th August 1905, when Mr. J. H. Field went to Karachi with eight kites of the “box” pattern made at Simla and three Dines’ meteorographs recording temperature, pressure and humidity. The winding gear was for hand power and contained several devices for avoiding the usual difficulties: both it and the kites proved successful and no accidents occurred. Eleven ascents in all were made and the greatest height reached was 4,700 feet with two kites in tandem and 10,300 feet of steel wire out.</p>
+<p>The moisture-laden wind from the Arabian Sea was found to extend up to between 2,000 and 3,300 feet, with a humidity varying from 70 per cent. to saturation, and an approximately adiabatic temperature gradient. An additional ascent of 1,000 feet into the gentle current above this was only rendered possible by rapid hauling in of the wire, and a strong temperature inversion was found in this relatively dry stratum,</p>
+<p>Balloons.—For ascertaining the nature of the upper air currents it has been decided to use free balloons and to make observations of the path with two theodolites at a distance of 2} miles apart : as there is no chance of retrieving the balloons no meteorographs are employed. Some difficulty was found in securing a material that was impervious to hydrogen and light enough to reach great heights without adopting a larger size of balloon than was consistent with economy; and gutta percha tissue weighing 100 grains per square foot was finally adopted. In each of two ascents made in October a height of 25,000 feet was reached, and the velocity of the air at that height was on the 6th 30} miles an hour in the direction 13° north of east, and on the 18th 35 miles an hour in the direction 17° south of east,</p>
+<p>Daily Weather Work.—A beginning has been made with the preparation of files of small sized charts of typical depressions and storms for use in connection with the daily forecasting, so that in cases of uncertainty it may be possible torefer at once to previous cases of similar conditions. For subsequent verification and criticism full sized copies of the daily weather maps are being made, indicating as far as possible the character of the actual rainfall as given by the returns from the 2,500 rain-recording stations: these will materially increase mechanical facility in handling the records of the past and deducing practical maxims for future guidance. . Special researches.—Apparatus for measuring the electrical condition of the air has been set up at the Calcutta Observatory, and observations now forma part of the routine work. Professor Cunningham has also made a special tour in the Bay of Bengal just before the advent of the monsoon in order to ascertain whether special electrical conditions prevail at that time.</p>
+<p>Publications.—In addition to the Daily Weather Reports published at Simla, Calcutta, Bombay and Madras, the Monthly Weather Reviews, the Annual Summary and various administrative pamphlets, the followtng memoirs have been published during the = 1904-05 in the series of Indian Meteorological Memoirs :—</p>
+<p>(1) Discussion of monthly mean surface and underground tem.</p>
+<p>pétatures deduced from observations taken at Lahore,</p>
+<p>Jaipur, Dehra Dun, Allahabad and Calcutta during the years 1880-1901, by R. Ll Jones, M.A., F.R.AS.,</p>
+<p>Meteorological Reporter to the Government of Madras,</p>
+<p>(2) Normal monthly and annual means of temperature, pressure, wind, humidity, cloud, rainfall and number of rainy days of stations in India, etc., by Sir John Eliot, M.A., F.R-S.,</p>
+<p>K.C.LE., late Meteorological Reporter to the Government of India and Director-General of Indian Observatories.</p>
+<p>(3) A preliminary investigation of the more important features of the meteorology of Southern Asia, the Indian Ocean and neighbouring countries during the period 1892-1902, by Sir John Eliot, M.A., F’.R.S., K.C.LE.</p>
+<p>The printing of the meteorological and climatological atlas of India, which has been prepared by Sir John Eliot and is being published by Messrs, Bartholomew of Edinburgh, is nearly complete and the appearance of the work may shortly be expected.</p>
+<p>During the past five years pilot charts showing the normal pressure, winds and currents for the Indian Ocean north of latitude 12° S. have been published and issued month by month to subscribers : the pressure and winds were based on the data collected in this office from 1893 to 1900. It is believed that an atlas containing the twelve monthly charts will be more useful than separate sheets of paper, and arrangements have been made for its publication : the normals on which the atlas is based have been brought up to date and charts, giving additional information, are being inserted,</p>
+<p>TERRESTRIAL MAGNETISM,</p>
+<p>G. T. WALKER, M.A., Sc. D., F.R.S. Meteorological Reporter of the Government to India and Director-General of Indian</p>
+<p>Observatories.</p>
+<p>Magnetic Observatories.—Co/déba (Bombay) and Alibig—An observatory had been erected at Alibag in order to receive the magnetic instruments whose transfer from Colaba would shortly be rendered necessary by the institution at Bombay of electric tramways: happily the new building for the self-registering instruments has proved extremely successful in the fundamental requirement of preserving constancy of temperature. A set of three Watson magnetographs was brought into use at Alib4g in March 1904, and a comparison of the new and old sites, which is to last until 31st March 1906, was then begun: the magnet of the new horizontal force instrumeot showed at first some lack of constancy, but it has now settled down sufficiently and the records promise to be quite satisfactory, It appears from the traces made on quiet days that the diurnal oscillations are then precisely similar in amplitude and phase at the two places.</p>
+<p>A special staff of twocomputers was appointed in December 1904 to assist in the tabulation and discussion of the magnetic records of 59 years at Col4ba, and this work is still in hand.</p>
+<p>Dehra Dun, Kodaikénal, Barrackpore and Toungoo.—Of these observatories, which have been established as base stations in connection with the magnetic survey, the first two were started in 1902, the third in August 1903 and the last in December 1904 : they are all equipped with Watson autographic instruments for declination and horizontal intensity. A magnetograph for recording vertical force was erected at Dehra Dun in August 1905, and experiments for the elimination of the temperature co-efficient are now in progress: similar instruments will shortly be installed at the other three observatories.</p>
+<p>The magnetographs at Dehra Dun, Kodaikdnal and Barrackpore have behaved well throughout, apart from several interruptions at Kodaikanal due chiefly to fungoid growths which have appeared there several times, At Toungoo, asat Alibég, the magnet of the horizontal force magnetograph was found to be losing moment, and it was necessary to visit the observatory and “age ” the magnet.</p>
+<p>Magnetic Survey.—The preliminary survey of India for which sanction has been given is planned to involve :—</p>
+<p>(a) Observations for declination, intensity and dip at about 1,100 stations, whose distance apart will be comparable with</p>
+<p>35 or 40 miles, the “ density” being one station to 1,300</p>
+<p>; square miles, a Observations in successive years of the magnetic elements at ag.‘ repeat stations” in order to make possible the</p>
+<p>(c) Data from absolute and self-registering instruments at</p>
+<p>Coldba and the four special base stations already mentioned.</p>
+<p>A beginning was made with field work in November 1901 and the operations up to the end of the year 1g02-03 have been described in previous reports : by that time 370 stations had been visited and 9 repeat stations established.</p>
+<p>In the year 1903-04 observations were made by 5 detachments at 233 new stations, while 8 new repeat stations were instituted and comparative observations made at the g already in existence.</p>
+<p>Some discrepancies with previous determinations were found when the moments of inertia of the field magnets were re-compared, and the original values were provisionally adhered to pending an investigation of the cause.</p>
+<p>During the working season of the year 1904-05, four field detachments were employed and much marching had to be done. Observations were made at 206 new stationsand 4 old repeat stations. Five new repeat stations were also started, but the season’s work was considerably and unavoidably curtailed, and 13 repeat stations had to be omitted,</p>
+<p>Much of the remaining work of the preliminary survey is in difficult country, and progress will be slower than it has been; but it is confidently expected that the work will be completed by four detachments in two more years.</p>
+<p>The magnetometers used in the field have behaved uniformly well during the past year ; but some of the dip circles have given considerable trouble, in spite of having been put into thorough adjustment and working order at the beginning of the field season. In view of these difficulties and the approaching installation of vertical force magnetographs a small earth inductor, as made by Schulze of Potsdam, of which the average errors are much less than those of a dip circle, has been ordered for Dehra Dun and the purchase of three others is under consideration.</p>
+<p>Major H. A. D. Fraser, R.E., who had been in charge of the magnetic party, was ordered home in March 1905, and his place has been taken by Captain R. H. Thomas, R.E. The former conveyed the two Indian standard inertia bars to Kew, and it was found that both had lost weight : sanction has accordingly been asked for the purchase of a delicate balance in order that such changes may be detected and_ the need of a re-determination of the moment of inertia indicated.</p>
+<p>The computation of the season’s field work was tegun in May and is now approaching completion: good progress has also been made with the tabulation and reduction ‘of the results for 1904 of the base stations.</p>
+<p>GEOLOGY,</p>
+<p>T. H. HOLLAND., F.GS., F.R.S., A.R.C.S.</p>
+<p>Director of the Geological Survey of India.</p>
+<p>General Geology.—The work of extending the geological map over previously unsurveyed areas has been the main object of three parties—one in the Northern Shan States, another in Central India, and the third in the Central Provinces.</p>
+<p>In addition to these surveys, exploratory work was conducted in the Persian Gulf and in the Andamans and Nicobar Islands,</p>
+<p>The work in the Northern Shan States has been in progress for the past five years, operations being impeded seriously by the way in which the country is covered with thick jungle and a heavy crust of weathered products. Over considerable areas it has been impossible to map boundaries with any degree of certainty, but the collections of fossils that have been made show the existence of strata of Cambrian, Silurian, Devonian, Permo-Carboniferous, Jurassic and Cretaceous ages. The fossils are now being described by specialists in Europe, some of the results being already in the . press for publication ia the Paleontologia Indica.</p>
+<p>The discovery of Productus-limestone fossils in the Northern Shan States adds another locality to those previously reported, thus assisting in mapping the boundary of the old Gondwana continent .on which our most productive coal measures were formed. _ Productus-limestone fossils have long Been known in the Salt Range, the Central Himalayas, and Kashmir ; but during the past few years they have been discovered also in the Southern and Northern Shan States, in north-east Assam, and this year in Arabia.</p>
+<p>In addition to the stratigraphical work done in the Northern Shan States opportunity has occurred for the study of some interesting problems in physical geology. Two of these form the subjects of special papers published in the Records of the Geological Survey—the natural bridge of travertine, on which the railway viaduct at Gokteik is built, and the recent changes in the course of the Nam-tu river.</p>
+<p>In Central India, the past season’s work was mainly in Bhopal territory. The formations mapped consisted mainly of Vindhyan strata, Deccan Trap, and laterite patches. As allthree formations are nearly horizontal, and separated from one another by denudation-intervals which produced irregular surfaces, the work of mapping has been slow and tedious in comparison with the few results obtained of general scientific interest.</p>
+<p>In the Central Provinces the work of mapping was limited to the area covered by the eastern half of Atlas Sheet No, 72, the rock-formations studied being Archean granites and gneisses, interfolded bands of sub-metamorphics resembling the Dharwars, and outliers of Deccan Trap, with underlying Lameta beds.</p>
+<p>During the course of survey work on the Manganese-ore deposits in the Central Provinces, opportunity occurred for a detailed petrological study of the associated gneisses and schists in the Nagpur and Chhindwara districts. The chief groups of rocks had been surveyed some years before, and the observations then made have now been supplemented by microscopic work for two papers published in the Records of the Geological Survey. The petrological results cover the Deccan Trap flows and the associated Lameta beds, with the underlying Archean formations, which include various forms of granites, granulites, gneisses, schists, calciphyres and cipolins, as well as the manganese-ores. Amongst the results obtained the most interesting are(t) the data which support the theory first advanced by Professor Judd with regard to the origin of similar calciphyres in the Ruby Mines district from pyroxene. gneisses and granulites ; (2) the extensive silicification of the Lametas and the underlying Archean gneisses in the areas that were once covered by the Deccan lava-flows; (3) the mineralogical habits of the calcites and dolomites ; and (4} the great variety of new silicates in which manganese occurs asa prominent constituent, forming remarkably pleochroic forms of mica, pyroxene and amphibole.</p>
+<p>The formations examined in the Persian Gulf and adjoining parts of Arabia and Persia include a small area of Archean schists in Omdn, as well as beds in which siliceous limestones are prominent, including fossils ranging from Carboniferous to Triassic. From about Jurassic times onward a more complete geological history of the Gulf region is obtainable. At the close of Jurassic times, or early in the Cretaceous, there was a great outpouring of basic igneous rock, in the form of huge sillsand flows. At the beginning of the Cretaceous great folding and crushing movements took place, which folded-in these sills and flows among the older limestones, and produced the mountain ranges of Oman. Inthe ocean bed whose southern limit was defined by these upheaved older rocks were deposited the upper Cretaceous beds of Hippuritic limestone which cover such large areas in Persia and overlie the igneous rocks of Om4n. Following closely upon these and, perhaps, extending into the eocene period occurred a great series of volcanic flows accompanied by the formation of thick beds of salt and gypsum, This volcanic area extended approximately over the space now occupied by the eastern and larger basin of the Persian Gulfjproper. It seems likely that shallow water conditions prevailed here, and some of the lavas and tuffs of the Ormuz series were probably subaqueous. At the same time, or a little later, some of the Hippuritic limestone must have been undergoing denudation.</p>
+<p>Succeeding this period of volcanic activity, that is to say in middle eocene times, occurred a depression of most of southern Persia, within which the eocene rocks were deposited. This was accompanied by an upheaval of the volcanic area of the Ormuz rocks into dry land, which formed a barrier separating the eocene rocks of Persia from those of of Bahreyn. It seems not unlikely that this land barrier continued through the upper eocene, oligocene, and miocene into the pliocene,</p>
+<p>It is difficultto say what amount of unconformity there is between the latest of the Nummulitic limestones and the lowest beds of the Mekr4n series, but many case such movements as took place seem not to have tilted the Nummulitics appreciably. It is also certain that the rocks of Mekrd4n age must have been laid'down over much wider areas than they occupy at present, as outlying patches are found even in northern Persia, and very little of the Nummulitic area may have been dry landin miocene times. The southern limits of the Mekrdn sea, on the other hand, seem never to have stretched much beyond the present Persian coast. Minor movements undoubtedly disturbed the sea floor and perhaps elevated the Mekr4n coast and eastern Persia, before the deposition of the Bakhti4ri grits in the pliocene. But it was subsequently to this that the tremendous earth movements occurred which folded and faulted Cretaceous and Tertiary rocks alike, and elevated the pliocene sea bottom to 9,000 feet above the present sea level, forming the present mountain system of Persia. The actual Persian Gulf seems to have been Jess disturbed, as shown by the almost horizontal strata of the Mckra4ns in Henjam and the gently rolling eocene rocks of Oman and Bahreyn. Itis on the whole likely that denudation continued over this area, and the carving out of the topographical! features to which the floor of the Persian Gulf and the Gulf of Om4n owe their present contour twas concluded. The limit of this land was doubtless determined by the steep submarine cliff which runs along the Mekr4n coast and then, cutting across the Gulf of Oman, runs parallel to. the Arabian coast. Later, a widespread submergence took place, which buried fathoms deep the steep mountain valleys, river systems and sea cliffs that were being carved out for so many ages previously. To movements of this nature we owe the deeply-cut inlets of Massandim, and the islands dotting the Gulf, which are merely isolated peaks of the Ormuz volcanic series just rising above the surface of the water.</p>
+<p>In still more recent times an elevatory movement must have been proceeding throughout the Persian Gulf. The flat ledges cut by the sea around Muscat and now raised above sea level, the recent -littoral deposits of Om4n and Persia as well as in the various islands, the sea terraces of Bahreyn, are all evidence of a widespread recent elevation of this area,</p>
+<p>In the upper portion of the Gulf the deposits of the great rivers have contributed to this work of reclamation in an entirely different manner. The records of the past furnish us with abundant provfs of how continuous and rapid has been the process by which the cities of antiquity have one by one retired inland from the littoral, and have been replaced by others on sites where once there existed flooded marshes or navigable water.</p>
+<p>The principal result of interest obtained in the Andamans was the discovery of fossils in the Northern island in rocks whose age was previously unknown, The most important of these fossils are the foraminifera which indicate an eocene age. On Paget island the fossils included the characteristic Nummulites budensis of oligocene age.</p>
+<p>Paleontology.—The paleontogical work done on behalf of the Geological Department during the year includes descriptions of Himalayan Triassic and Jurassic fossils by Professers Uhlig and Diener of Vienna ; Cambrian, Silurian and Mesozoic fossils from the Northern Shan States by Miss M. Healey of Oxford and Mr. Cowper Reed of Cambridge; and the Nummulites of the Sind Tertiary formations by Mr. E. Vredenburg. The results in all cases are in the press for publication as new parts of the Paleontologia Indica. Mr. R. B, Newton of the British Museum has also published an account in the Geological Magasine of some pliocene fossils obtained from a number of concretionary boulders collected on the Mekr4n coast.</p>
+<p>Physical Geology.—The discovery of pleistocene vertebrate fossils in the aJluvium of the Upper Godavari valley, referred to in the Jast Annual Report, has led to a study of the distribution of these pleistocene gravels in the river-valleys of the Peninsula and consequently of the changes of level which they indicate. One of the most interesting of these results is the evidence of a warping of the Peninsular mass along an anticlinal axis running N.N.E.—S.S.Wthrough Buld4na in Berar and near Sehore in Bhopdl. The pleistocene deposits of the Upper Godévari, which flows eastwards, and the lower T4pti, which flows westwards, lie to the west of this axis, whilst those of the Purna, which joins the T4pti, and the extensive deposits in the Narbada lieto the east ofthe hypothetical axis, Whilst there is no proof that lakes were formed, the alteration in the slopes of the valleys, due to this bending of the crust, changed the erosive tracts of the rivers into areas of temporary deposition with the resulting accumulations of alluvium that have since been eroded but not entirely removed,</p>
+<p>Since the last report was issued the Government of India have sanctioned the organization of work for the determination of the silt carried down by the larger Indian rivers. A Geological Survey officer has commenced operations at two points on the Indus river for which careful gauge readings recorded for over 50 years give an accurate estimate of the water discharge, and it is proposed later to take up work on the Kistna, for which careful estimates have been made for the water discharge over the BezwAda anicut.</p>
+<p>Seismology.—The destructive earthquake which devastated a large area in the Punjab Himalayas on the 4th April 1905 has been made the subject of special study by the Geological Survey. Beginning at an early hour of the morning, when many people were still asleep, the more violent phases of the shock dealt summary destruction to life and property in the neighbourhood of the Kéngra valley and Dharmsala; accomplished very great damage and caused considerable loss of life in the hilly tracts of Mandi State and Kulu; did serious damage to Dehra Dun, Mussoorie, Chakréta and other towns in the vicinity; and slight damage to the large towns of Lahore, Amritsar, Jullundur, Saharanpur and others similarly placed with reference to the centre. Outside these points again, in ever widening closed curves, the effects of the earthquake were felt with continually diminishing intensity, until the limits of its appreciation by the unaided senses coincided roughly with part of an ellipse passing through the following localities—Quetta, Surat, Ellichpur, False Point and Lakhimpur. This curve, if continued, passes into the little-known and unreported-on regions of the higher Himalaya and Tibet; but it may be trusted to represent approximately the limit of sensible appreciability in that direction also, and to include a total area of about 1,625,000 square miles. Finally, outside these points (save for a few doubtful observations from isolated places ), the record of the now greatly reduced vibrations is instrumental alone, but at the same time very complete. Not only did the seismological stations of India and the Far East—including those of Bombay, Kodaik4nal, Cal cutta, Batavia, New Zealand and Japan- automatically register the earthquake, but so also did those of Europe and America, the records being unmistakably those of a very powerful shock. The earthquake must therefore be regarded as a notable one in the seismological history of the present and just concluded centuries, and, inasmuch as 20,000 human beings are estimated to have perished by it it must also be ranked as one of the most disastrous of modern times.</p>
+<p>Owing to the interruption of communications, it was not until the 6th of April that the full significance and magnitude of the shock became generally known in India, and steps could be taken for the proper scientific investigation of it. By that date, however, telegraphic warnings were issued by the Director of the Geological Survey to all District Engineers, Meteorological Observers, Telegraph Masters, Railway officials and others through their respective Departments, to record in writing the exact time and other details of the shock. These were followed by letters sent to the principal newspapers inviting volunteers all over India to answer a formulated set of questions, and to help.in other ways by furnishing exact data. Question-forms were also despatched to all the provinces, aswellas to Pvlitical Officers and Residents of Native States, For the personal gathering of detailed observations of the effects of the earthquake in the more seriously disturbed area four officers of the Geological Survey were specially deputed within ten days of the catastrophe. po nl gathered from places near the epicentre agree as to the d ess of the shock, and the absence of a noticeable crescendo. The silent testimony of the long death-roll is sufficiently convincing of the rapid development of the shock, and the absence of any reasonably _prolonged warnings conveyed by the preliminary tremors. That such preliminary tremors occurred is, however, clear from the accounts of survivors in the Kéngra valley and neighbourhood, as well as at more distant points, In some cases in Dharmséla these preliminary warnings are stated to have eoabled persons to leave their dwelliags just in time. Although 135 perished in the big Gurkha barracks, such tremors are _nevertheless implied by the fact that scarcely any of the victims were “found, killed in their beds, One account from McLeodganj bazar states -that these rst . effects were of the “ nature of tremulous vibrations and were likened to the rustling of leaves in the wind.” In Dehra Dun, also, minor preliminary vibrations are recorded which enabled those who were awake to reach the door, In Mussoorie, according to an eye witness, preliminary tremors lasted from'15 to 20 seconds; and the same were noticed in Landour by several people. In Lahore preliminary shocks with intervals appear to have lasted for about 11 seconds before the arrival of the main shock.</p>
+<p>A common description of the main destructive oscillatory movement applicable to the Kangra valley and Dharmséla shows that it consisted of a violent horizontal shock from north to south, followed by an equally violent counter-shock from the opposite direction. A few observers noticed a third shock like a “downward” sinking. There is a preponderance of evidence in favour of the second shock being slightly the more violent, or at least the more destructive, of the two. inasmuch as it was during it that “ everything collapsed.”</p>
+<p>The distribution of the isoseismal lines, which have been mapped on the evidence of an abundance of independent reports from evenly ‘ distributed localities within the affected area, show that there was a main focus aligned pera'lel to the folded Tertiary rocks with a steep pitch to the E. 5S, E. in the Kdngra area, and a subsidiary focus parallel to the first under the Tertiary mass in the Dehra Dun area. The depth of the Kangra focus was from about 18 to about jo miles, with a pitch to the E. S. E. of about 13°. In both areas the geological map shows a noteworthy inbaying of the Sub-Himdlayan Tertiary belt, and as the folding and fold-faulting of this tract, which has gone on since early Tertiary times, tends to straighten out the mountain foot into an uniform curve—the southerly convex curve of the Himalayan arc of folds—areas like those of Kangra and Dehra Dun, which show marked irregularities, are in a condition of strain, and are thus favourable to the development of faults, with the earthquakes that often accompany such rock-fractures.</p>
+<p>With regard to the surface effects of the earthquake the following points were noticed :—</p>
+<p>(1) All the surface valley deposits of alluvium, sand, gravel and boulders appear to have been proportionately more heterogeneously shaken than solid rock.</p>
+<p>(2) Of rock, the soft ‘lertiary sandstones have been thrown into more destructive vibrations than the older and more compacted strata.</p>
+<p>(3) Narrow ridges with free ends (spurs) have been very much more shaken than broad areas and the flat hollows between the spurs.</p>
+<p>(4) In the case of the more distant vibrations and tremors, the great alluvial tracts, the flat-lying Vindhyans and the</p>
+<p>Deccan trap areas with cotton soil, have rendered such weak vibrations apparent, whilst the ancient and steeply dipping Aravalis have resisted the shocks in a very noticeable way. As a consequence there occurs an isolated area round about Udaipur, Dungarpur, Purtabgarh, etc., from which no accounts of any shock have reached us.</p>
+<p>It is interesting to note that this area was similarly barren of results in the 1897 earthquake, although the shock was recorded both east and west’of it.</p>
+<p>From observations made with regard to the overturn of pillars near Kangra, the acceleration of the wave particle at that locality was near 13 feet per second, with an amplitude of about 9} inches. The time of occurrence of the main shock in the Kangra area was 6h. gm. (Madras time). The larger waves reached the seismographs at Coldba near Bombay and at Alipur near Calcutta in exactly the same time, namely, 480 seconds, and as both places are just g50 miles from the main epicentre, the rate of transmission in both directions was 1°98 miles per second. The record obtained at the Kodaikanal observatory in South India showed that the same waves took 768 seconds to travel 1,497 miles. Taken along the arc this indicates a speed of 1°95 miles per second. The instruments at Tokio and other places in Japan registered a time which indicated an arcual velocity of 2°05 miles (3°3 kilometres) per second.</p>
+<p>Steps have been taken to obtain a record of the numerous aftershocks which were felt and still continue in the meizoseismal area,</p>
+<p>Since the K4ngra earthquake occurred arrangements have been sanctioned by Government for the installation of seismological instruments in the Himdlayan region. The instruments previously maintained in India were three Milne seismographs at Alipur, Col4ba and Kodaikanal, besides.simple seismoscopes in Assam and Kashmir, An Omori-Ewing instrument, kindly lent by Professor F. Omori, was erected during June at Simla in the office of the Meteorological Reporter, for the registration of distant and small shocks, and the purchase of new instruments, for the registration at Simla of macroseismic as well as microseismic disturbances, has now been sanctioned by Government.</p>
+<p>Economic Mineralogy.—There has been satisfactory progress made during the past year in mineral developments inIndia. The local value of the minerals raised, for which trustworthy returns are available, rose from £ 4,981,677 in 1903 to £5,338,096 in 1904, whilst a still greater increase was shown in the activity in prospecting, for which the licenses granted increased by over 50 per cent, Amongst the minerals which have created new interests are the gold-bearingreefs of the southern Bombay Presidency and the alluvial deposits of the Burma rivers, for which encouraging prospecting results have been obtained; the chromite deposits in Baluchistan, where actual mining operations have commenced, and the iron-ore deposits of Raipur and Mayurbhanj, for the development of which a project is now being developed with a view to the erection of large iron and steel works at Sini on the Bengal-Nagpur Railway.</p>
+<p>The Records of the Geological Survey published early in the year included a Review of Mineral Production for the previous six years, being the first of a series of reviews which are to be issued in the future for quinquennial periods.</p>
+<p>During the past year, the survey of the known manganese-ore deposits was completed, and an account of the results is now in course of preparation for publication as a special memoir. The survey shows the existence of ore in quantities sufficient to meet the large export trade in the richest varieties for many years to come, and of practically unlimited quantities of lower grade which, at present prices, would not pay for the high transport charges to Europe and America, but would be available for the requirements of steel manufacturers in India. In the course of the survey, valuable data were obtained with regard to the geological relationships of the ore-bodies, and a number of new varieties of minerals were discovered.</p>
+<p>Several additions have been made tothe instances of aluminous laterites (bauxites) previously reported in Central India, Central Provinces and in the Dharwar district. An account of the occurrences that may be regarded as reasonable “ prospecting propositions ” was published in part 2 of the current volume (XXXII) of the Records of the Geological Survey, in which the economic possibilities and limitations of these bauxite deposits was briefly discussed for the assistance of those who wish to undertake the enterprise of their development. Several concessions have been already taken up in the Central Provinces under prospecting licenses with a view to testing the value of the deposits. Arrangements are also well advanced for the introduction of bye-product recovery ovens for coke-manufacture with a view to the production, in the first instance, of sulphate of ammonia and tar, which have hitherto been lost in the primitive methods followed of coking inopenovens. With the establishment of large iron and steel works, there will naturally be an increased demand for coke, and a consequent increase in the output of bye-products requiring sulphuric acid. Arrangements have consequently been made by the Geological Survey Department for a thorough examination by diamond-drilling of the copper-sulphide deposits, known to occur at intervals along a band stretching across the Sioghbhum district near Sini, where it is proposed to erect coking plant in connection with the projected iron and steel works.</p>
+<p>A survey has been made of two bands of Dharwar rocks in South India; in which gold prospecting and mining have recently been undertaken, One of these is the so-called Maski band in which the Hutti mines are now being worked with a rapidly increasing output of gold; the other is the Gadag band further west in the Gadag talak of the Dharwar district, where attempts are being made to open up and develop the ancient native workings which have honey-combed the auriferous quartz reefs to depths of at least 300 feet. Attention was directed by the Geological Survey to the promising characters of these occurrences in 1874, and though so long left neglected, the reports then published were adopted as the guide of the pioneer prospectors in 1900, whose work resulted subsequetitly'in the organization of systematic mining operations,</p>
+<p>The report, recently made of this area, is now in the press deo publication in ‘the Records of the Geological Survey, and. gives a detailed account of the country rocks and reefs, the: remains of ancient mining operations, the prospects in alluvial and reef-gold and the subsidiary conditions affecting their exploitation..</p>
+<p>In the Gadag band, the white auriferous quartz-veins occur in soft argillties, thus differing from the ocurrences in the Nizam’s Dominions and the better-known case of Kolar in Mysore, where the gold is obtained from the blue quartz-veins lying in hornblende-schists. The occurrence is thus different from what might be expected from the Kolar analogy ; but it adds weight to the conclusion that no general rules can ever be framed as a guide for the occurrences of gold in untested areas ; each field must be studied for the discovery of its special peculiarities, and the determination of the existence of payable gold is always a matter of simple observation from practical tests, not of deduction from general principles.</p>
+<p>In the course of surveying the previously known coal-fields of Namma and Lashio in the Northern Shan States, the Geological Survey party discovered two new fields, one near Mansang (lat. 22° 26’; long. 97° 57’), and the other near Manse-le (22° 40’; 98° 16’). All four fields form isolated basins lying on the plateau limestone of probably Paleozoic age, and consist of beds of sand, shale and coal of probably pliocene age.</p>
+<p>In the Lashio field, the so-called coal is lignitic in character with large quantities of moisture and sometimes with a considerable amount of ash, resulting in a fuel of low grade which can only be of local value on the railways after briquetting. The lignitic coal in the Namma field is slightly better in quality, but still unfit in its raw state for use in locomotives. The most important seam in the field lies east of Namma village, where, for a proved distance of 2,400 feet, it varies in thickness from 7 to 17 feet. In the Mansang field 44 feet was the greatest thickness observed in any seam, whilst in the Manse-le field the thickest seam was 4 feet in thickness, Full descriptions of these felds with a discussion of their possible economic value will be published in a forthcoming part of the Records of the Geological Survey.</p>
+<p><em>Scan pages 34–52 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663724">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="economic-and-agricultural-chemistry.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. ECONOMIC AND AGRICULTURAL CHEMISTRY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. ECONOMIC AND AGRICULTURAL CHEMISTRY
+</div>
+</div>
+</a>
+<a href="geodesy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. GEODESY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. GEODESY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

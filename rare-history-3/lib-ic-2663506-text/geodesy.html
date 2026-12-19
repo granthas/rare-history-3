@@ -1,0 +1,604 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663506-text/geodesy.html">
+<link rel="prev" href="geology.html">
+<link rel="next" href="botany.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. Geodesy - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-geodesy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Board of Scientific Advice for India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report of the Board of Scientific Advice for India, 1913-14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Applied Chemistry—Agricultural
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Applied Chemistry—Forest
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Meteorology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Terrestrial Magnetism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Geology
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="geodesy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Geodesy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Botany
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-botanyagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Economic Botany—Agricultural
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mycology.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Mycology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-bacteriology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Agricultural Bacteriology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forestry.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Forestry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="silviculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Silviculture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Economic Forest Products
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Zoology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. General Zoology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoologyeconomic.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Zoology—Economic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Veterinary Science
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Geodesy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-geodesy">Chapter 7: Geodesy<a class="headerlink" href="#chapter-7-geodesy" title="Permanent link">&para;</a></h1>
+<h2 id="71-geodesy">7.1 Geodesy<a class="headerlink" href="#71-geodesy" title="Permanent link">&para;</a></h2>
+<p>LIEUTENANT-COLONEL G. P. LENOX-CONYNGHAM, R.E.,</p>
+<p>Superintendent of the Trigonometrical Survey.</p>
+<p>TRIANGULATION.</p>
+<p>Kashmir. Indo-Russian Connection.—The year 1918 was notable in seeing the conclusion of the Indian portion of the connection between the triangulations of India and Russia. It is hoped that the connection between the Russian work in Asia and in Europe will be completed before very long, and when this has been done the first direct connection of the triangulation of India with that of Europe will have been accomplished. The inception of this work was in great measure due to the action taken at the International Geodetic Conference of 1909, when a resolution was passed calling attention to the great desirability of a connection between the Indian and Russian systems and expressing the hope that the Governments concerned would look favourably on the idea.</p>
+<p>The link now completed has been made in the face of such very great difficulties that it has not been possible to adhere to the rigorous methods of Principal Triangulation, nevertheless a very fair degree of precision has been attained and a result of great value secured,</p>
+<p>The Indian link, which extends from near Gilgit in latitude 36° to the two Russian stations of Kukhtek and Sarblock in latitude 37° 18’, has had stupendous obstacles to surmount, and three years of effort, first in the reconnaissance and then in the execution of the work, have been required for its completion. Two or three officers have been employed on it in each of the years 1911, 1912 and 1913, during the only possible working months, namely, June, July and August, exclusive of the time taken in going and returning. Several different routes were successively reconnoitred before a feasible one was discovered, and even on the one which was eventually selected many of the stations were very difficult of access. The length of the link is about 140 miles, though the direct distance from the station of origin near Gilgit to the Russian station of Sarblock is less than 120: this increased length is due to the triangulation having to follow a tortuous course in order to avoid the insurmountable barriers that many parts of the ranges present. The average length of the sides of the triangles is 8°6 miles and the average height of the stations 16,200 feet. The highest station was over 19,000 feet, and the lowest over 13,000, The whole work was one of considerable danger and cost us the lives of Lieutenant Bell, R.E., and three Khalasis. Difficulties of transport prevented the use of anything larger than 6-inch theodolites. The mean triangular error for most of the work was below 3”, but it rose to over 7” for 6 triangles where opaque signals had to be used, and where conditions were particularly difficult, their stations averaging nearly 18,000 feet in height. The link. series consists of seven quadrilaterals with observed diagonals, two tetragons with central points, and eleven single triangles.</p>
+<p>Orissa and Madras.</p>
+<p>The Sambalpur Principal Series—During the season 1913-14 this series was extended, still following the meridian of 84°, through parts of the districts of Ganjam and Vizagapatam, till connection was made with the stations Deodongar and Himagiri of the East Coast Series, which are situated in latitude 18° 52’, on two of the higher peaks of the Eastern Ghats, 33 miles from the sea. Observing was commenced on the 12th November, but on account of bad weather little progress was made till the 24th. After this, work continued with little interruption till the last station was completed on the 7th January. An astronomical azimuth was observed at Deodongar H. S. in latitude 18° 55’. The observations were made with Messrs. Troughton and Simms’ three-microscope, 12-inch, micrometer theodolite No. V. The average triangular error of the season’s work is 0" *119, the maximum being 0" *316. The total length of the Sambalpur Series, which runs along meridian 84°, and extends from the Caleutta longitudinal to the East Coast Series, is 31 miles; it consists of 12 figures covering an area of 9,028 sq. miles. The average triangular error of the 51 triangles is 0” -293, three errors only being above 1", the largest of which is 1” 626. The whole work took one observer 11 months. to complete. A comparison of the old and new values of the junction stations of the Sambalpur and East Coast Series are given below :—</p>
+<p>East Coast Series Sambalpor Series</p>
+<p>\~ — (1857-58). (isis-14), Difference.</p>
+<p>{| Latitade ‘ «| 18° 54! 8237 18° 54 32"-51 +0"14</p>
+<p>Longitude . .| 84° 9735" 84° 3/35"80 -O"04 Deodongar HS, .4jAzimuth . 72° 8 38™76 72° 636" +8"18</p>
+<p>Height . 4,534 feet 4,584 feet |. Nil.</p>
+<p>Side in feet . . 99,839'4 foot 99,888'8 feet —O"'6 ft</p>
+<p>— — ‘Bast Coast Series Sanbalpur Series ,.</p>
+<p>(1857-38). (1913-14), Difference.</p>
+<p>Latitude oe, 1849 Br29 4) BN? 49 Tes «| 4OTOT</p>
+<p>Longitnle =, . 88° 47° 06"69 88 47 ORTH -—OrO4 Himagiri H, S,</p>
+<p>; Azimuth ° . 253° 00° 13"-90</p>
+<p>252° OO 17-09 +3"19</p>
+<p>Height P a! 4,700 feet</p>
+<p>3,704 feet —5 ft,</p>
+<p>Central Provinces and Bombay.</p>
+<p>The Buldana Secondary Series.—Vhe uilding of stations for this series was commenced, and referred to in last year’s report, under the name of the Akola Series, its object being to meet current topographical needs, Observations were commenced during the past season by the principal detachment, after completion of the Sambalpur Series, and were carried southwards through a distance of 104 miles, along the meridian 76° 30’, between latitudes 20° 12’ and 21° 43/, This constitutes a little more than the Northern half of the series, und the observations included 18 single triangles covering an urea of 1,441 square miles. The country passed through in Berar is flat, without any prominent peaks. The sides of the triangles are consequently small, and the work of laying out the series was slow and difficult, The observations were made with an 8-inch micrometer theodolite by Troughion and Simms, The average triangular error of the 18 triangles is 0” “487, the maximum error obtained being 0” “98,</p>
+<p>Central Provinces and Central India Agency.</p>
+<p>The Ashta Secondary Scries.—Viis sevies is to connect the Khandwa Series, completed last year, with the Karachi Longitudinal, along the meridian 76° 30! and between latitudes 22°—-24°, to supply framework for current topography.</p>
+<p>The work was done in the latter half of the season by the detachment which had been employed in completing the Bombay Island traverse. Of the total length of 136 miles, nearly 100 miles were completed, including 16 stations comprising 14 triangles. The remaining stations were built and will be observed at next season, The instrument used was an 8-inch micrometer theodolite by Troughton and Simms; the average triangular error was 1” “07, the largest being 3" °07.</p>
+<p>Hyderabad State, Bombay and Madras.</p>
+<p>The Naldrug Secondary Series—This series is to afford points for topography along meridian 76° 30’, between latitudes 15° 30! and 189. It was carried due south from the Bombay Longitudinal Series down to latitude 15° 30/, where it turns East to connect with the Great Are Series. The length was 265 miles covering an area of 4,429 square miles. The number of stations observed at was 32, comprising 32 triangles. An 8-inch theodolite by Troughton and Simms was used; the average triangular error was 2" "16, the largest error being 4" ‘94. The discrepancies found on closing with the Great Arc Series were, 2 feet in length of side, 10 feet in height, nearly 18” in azimuth, and an average of 0” -22 in the co-ordinates of the two stations.</p>
+<p>Assam.</p>
+<p>Naga Hills and Jaintia Hills Series —The Naga Hills Series is that referred to in last year’s report as the Manipur Series, and the connection with the old Manipur Series, consisting of 9 triangles, has been completed. After this the detachment worked westwards from the Naga Hills Series along the parallel 25° 30’ to make connection with the Jaintia Hills Series, of which this new work thus forms a continuation.</p>
+<p>It was found impossible to complete this latter connection during the past season owing to haze, and after waiting some weeks for clearer weather the attempt was abandoned.</p>
+<p>Altogether 20 triangles were observed, including 17 stations, and an area of 2,570 square miles, in both these series. The average triangular error was 1" -23, the largest being 4" 26. The instrument was a 12-inch micrometer theodolite by Troughton and Simms.</p>
+<p>It is hoped that these Assam connections, together with the result of the Khasi Garo Fills Series, reported last year, will afford the basis for some definite conclusion as to how far the trigonometrical stations were disturbed by the great Assam earthquake of 1897.</p>
+<p>Bombay.</p>
+<p>Bombay City Traverse. The main traverse network has been completed. This, together with the triangulation reported upon last year, is to form a basis for the detail traverses which are now being carried out by the Superintendent of the Bombay City Survey. The season’s work occupied 2 observers and staff for 3 months, during which time 5 triangulation and 32 permanent traverse stations were fixed. The traverse work involved 307 theodolite stations and 82 linear miles of measurement. Where the roads were open and free from traffic an outturn of nearly a mile a day was found possible, but the average, including congested areas, was under } mile per working day. Twenty readings were taken for each horizontal angle with an 8-inch micrometer theodolite, and linear measurements were made with steel tapes laid along the ground under a uniform strain of twenty pounds, Daily comparisons of tapes with standard were made, and the temperature of each third tape recorded at the time of measurement. Corrections for daily variations in Jength and for temperature were thus applied to each measurement.</p>
+<p>ASTRONOMICAL LATITUDES.</p>
+<p>During the field season of 1913-14 astronomical latitudes were observed by Taleott’s method at 10 stations on the Malabar coast and along the Western Ghats; the most northerly station being Parnera IL. S. in Surat District, and the most southerly Kumbhari H. §. in North Kanara, Observations were also made at 4 stations in the neighbourhood of latitude 30°, in the Saharanpur, Bijuor, Najibubad and Garliwal Districts, in order to obtain extra data in a locality which is much under discussion in connection with the deficiency of gravity at the foot of the Himalayas. The results of the observations have not yet been computed and must be held over for discussion in next year’s report.</p>
+<p>PENDULUM OPERATIONS. During the season 1915-14 measurements of gravity were made at 10 stations along a line extending from Alibag to Pali (Marwar). Observations were made at Colaba, which lies between the two first stations of Alibag and Daman, in 1904, and therefore this station has been included for the sake of comparison in the summary of results of the season’s work. Since last year’s report certain alterations have been made in the computations. Previously it has been the practice to apply the corrections for height of station and for surface masses to the observed value of gravity g, thus obtaining a value of gravity at sea-level, g .” which can be compared with the theoretical value y, at sea level in the latitude of the station. Now and in future these corrections will be applied to the theoretical value ,, so that the observed value can be compared directly with that obtained by caleulation. Of course whichever method is adopted the residuals, g—y, (with the appropriate suffixes), remain the same. Necessarily the suffixes employed have required alteration and the tabular summary requires some explanation. Column 5 *‘ Correction for height ” shows the correction for height alone, neglecting all masses above sea level. Column 6 allows for all masses above sea level according to Bouguer’s method, and includes an orographical correction where necessary to allow for the departure of the actual land surface from an indefinite plain at the height of the station. Column 7 allows for all surface masses and their compensation according to Hayford's theory of isostasy. , shows » with the height correction applied: y» shows it with the height and Bouguer corrections applied, while ye Shows it with the height and Hayford corrections applied. The three last columns give the residuals showing whether gravity as observed is in excess or defect of the value obtained by each of the three methods. It should also be noted that the mean surface density of the earth is now being taken as 2°67 instead of 2°8 and the mean density of the earth as 5°576 instead of 5°6. This change reduces all former values of the Bouguer corrections by about yyrd part.</p>
+<p>Further the formula for y, has been altered. While formerly Helmert’s old formula y, =978'0 (1+-°005310 sin*o) was used, now Helmert’s 1901 formula y, =978'030 (1+-005302 sin*g —0-000007 sin’) is being used. This change increases the value of y, by amounts varying in India from 0°029 to 0021 dyne.</p>
+<p>The chief feature of note in the season’s results is the large change in gravity between Colaba and Alibag, viz., over 0°060 dyne within a distance of some 15 miles. These stations are both on the coast and there is nothing in the topography to account for so great a change. It has therefore been decided to extend the investigation by measuring the gravity at a group of stations in that vicinity in the course of the next field season.</p>
+<p>The investigation of the isostatic correction to gravity results on the Hayford hypothesis has now been extended to some 80 stations and is being continued. A professional paper by Captain H. J. Couchman, R.E., dealing with the pendulum observations from 1907 to 1913 and discussing the results of the application of Hayford’s theory to the observed value of gravity in India is now in the press. 04—6 tL—5 VA— 6 "Coggrel) (wesoa) “(aie doa 9) °h i ange 9PAgSuoy! “opnyyey = “MONE</p>
+<p>200+ 800+ e904 |g. gag. ove. 89a. ug. a Ce oY AF GF 5A apes sr * Pir</p>
+<p>£00.— ©00.— — isser6 929 944.846 8 3.</p>
+<p>8i0.-+ sto 910.4 ogg. g28. 08. one. £8. 00= ext BD a3 ee wor et fero+ foo oo. om) aw. 8i0. = TH+ WO ; a y 02 Bt oF 16 05 meet a ee oe on ove. 10. me. en. 200 10.4 BW, 8 2 oe f OL Ts + yeang</p>
+<p>M10-+ 0+ ooo. om. Stk bee Ite. a ‘oom Ce ae ee</p>
+<p>800 BIO— gro— [or 49 80 FOL pt. £0. HOF OW Gat 9 mee oe St Ge * wpoumy,</p>
+<p>SF LO cet fees. gO O18. a9. 068. O0.- 00 I gat S29 OFT &amp; pempenny aan oki ae a £93. Ws. 100.-— 91. HO a Ue was © 5 BH w , 5 z H x 200.84 — WW. t OL eo ss 08 8E BI aqy</p>
+<p>00+ FIO.— Ota+ 06.825 0O8.8L8 HOGSIE NERLG — AOE OW HD LW OE SE OL St 06 ZF 8R awe “1d</p>
+<p>C+ COO FI Ot. oso. 899. ome. es. ee 2 ee a wourg “souig “ga ‘woatg musa SOUR sens 7d wont a rouse “wot oad wre} mre qv wo «en eo } ay OD ge) () w o @ (*) ® a w y F ’ — “sousuog he ~ i 138'K</p>
+<p>H j ) 3 { i H</p>
+<p>“EWOTPEAALE FQIYF OF JORQUS duojosayy saw Paw "wag you ase eypoads ae L—"gT LW ! sNOLLI9NKOD i a Vi MIP “PI-EIGT ‘sinuses fo Favmung</p>
+<p>“POST Ul OPI saMTwALIEgD nm</p>
+<p>LEVELLING OPERATIONS.</p>
+<p>During the year 1913-14, the following lines of precise levels were run:—</p>
+<p>(a) In the Punjab.</p>
+<p>Solon to Simla with branch lines to “‘ Prospect Hill”? and</p>
+<p>** Jakko.”</p>
+<p>Jagadhri vid Ambala to Ludhiana (Revision). The line was originally levelled in 1860-62.</p>
+<p>Ferozepore to Lahore (Revision). This line was first levelled in</p>
+<p>1866-67.</p>
+<p>(5) Zn Sind and Baluchistan,</p>
+<p>Jacobabad (Sind) vid Sibi and the Bolan Pass to Quetta.</p>
+<p>(c) In Bengal.</p>
+<p>Mymensingh to Dacca.</p>
+<p>Panchuria to Poradaha (Revision). This line was originally done by single levelling in 1899-1900.</p>
+<p>Howrah to Champdani Police out-post. This forms part of the line which will next season be carried on to Benares</p>
+<p>Tindharia to Darjeeling with branch lines to Lebong and Tukdah.</p>
+<p>In addition to the above, the crossings of the Brahmaputra at Dhubri, and of the Meghna, Lakhya, Dhaleswari and Padma rivers were repeated: for the first four crossings, vertical angles were observed, and for the last the “‘target’’ method was adopted. The distances across being respectively 4,530, 900, 440, 900 and 2,400 yards.</p>
+<p>(2) In Burma.</p>
+<p>Magwe vid Natmauk to Taungdwingyi. This completes the line from Prome to Magwe, and closes the first circuit in</p>
+<p>Burma.</p>
+<p>Taunggyi vid Thamakan and Kalaw to Thazi.</p>
+<p>Mokpalin to Amherst, vid Martaban and Moulmein, crossing the</p>
+<p>Salween river at Amherst by vertical angle observations, the distance across this river being 3,080 yards. Of these lines of levelling two have been run from the plains to the hills, viz.: Thazi to Taunggyi in Burma and Jacobabad to Quetta in the Central Brahui Range, Baluchistan; and two are extensions further into the hills of lines emanating from the plains, riz. :—Solon to Simla, and Tindharia to Darjeeling, both in the Himalayas.</p>
+<p>The present system of levelling of precision in India is that initiated by General Walker in 1858. It is ‘ Simultaneous double levelling.” In this system each line is observed by two levellers working independently under practically identical conditions. The progress of work on such lines is not continuously in the same direction. Each line is divided into sections of 1 to 4 miles in length, as is convenient for each day’s work, and the total length of the sections levelled in one direction is made equal to the total length of the scctious levelled in the opposite direction.</p>
+<p>On the whole this system has stood the test of time and has given very satisfactory results.</p>
+<p>At the International Geodelie Conference of 1912, a resolution wis passed that in future there will be a uew category of levelling to be called “‘ Levelling of high precision,’’ and that to qualify for this category each section of a line of levels must be levelled twice, in opposite directions, on dates us widely different as possible, and that the errors, calculated according to certain formulw, must not erceed certain limits.</p>
+<p>The main object of this new system is to evaluate the systematic or cumulative error dependent ou the direction in which the levelling proceeds. In “ Simultaneous double levelling *’ this error cannot be evaluated, becxuse each section is worked in the same direction, and not fore and back, by both the levellers. It is, however, eliminated from the final result by the system of levelling alternate sections in opposite directions. During the past season two lines were worked on the new system of ** fore and back double levelling,”</p>
+<p>viz.</p>
+<p>Ferozepore to Lahore; and Jacobubad to Quetta. Each section was, however, levelled on the same day, a plan which though not in accordance with the above resolutions has several points in its favour. Henceforward the system of “ fore- and back- double levelling’? will always be employed and it is hoped that the work will attain the accuracy required for its inclusion in the new category.</p>
+<p>TIDAL OPERATIONS. During the year tidal registrations by uutomatic gauges have been continued at the following ports :—</p>
+<p>Aden, Karachi, Apollo Bandar (Bombay). Prince’s Dock</p>
+<p>(Bombay), Madras, Kidderpore, Rangoon, Moulmein and</p>
+<p>Port Blair. There were no serious interruptions in the working of the tide-gauges, except at Madras, where the tidal registration came to a standstill at the end of July 1913 owing to the passage between the sea and the observatory well having become blocked with sand. It was found practically impossible to clear the passage. It was therefore decided, in consultation with the Chief Engineer of the Port, to remove the tidal observatory to a more suitable site. The new Observatory was built in February 1914 and in it the tide-gauge has since been working satisfactorily. Comparing the discrepancies between the actual registrations of the times and heights of high and low water and the predicted values for the same in 1913, with those of 1912, it is found that the accuracy of the predictions for 1913 has been practically of the same standard as that for 1912. The predictions for times in 1913 have slightly improved at Karachi and Rangoon, but have become slightly worse at Moulmein and Port Blair. In addition to the automatic tidal registrations, observations of high and low water were taken on tide poles during daylight at Bhaunagar, Chittagong and Akyab, where tidal registrations by automatic tide-gauges were stopped some yearsago. The object of these tide pole observations is to test the accuracy of the predictions which are still being based on the automatic tidal registrations taken before the dismantling of the gauges.</p>
+<p>OPERATIONS AT DEHRA DUN.</p>
+<p>During the last two years opportunities have occurred for studying the irregularities of the geoid in the neighbourhood of Dehra Dun. The height of Mussoorie above Dehra deduced by the ordinary formule from numerous observed vertical angles is in excess of that found by spirit levelling by somewhat more than 3 feet (see Prof. Paper No. 11, p. 7). When proper attention was paid to the deflection of the plumb line and the refraction was computed in accordance with the conditions imposed by the known decrease of refraction with height, the value obtained from the vertical angles agreed more closely with the height found from spirit levelling corrected for the rise of the geoid relative to the spheroid and the resulting discrepancy then amounted to 1°94 feet (see Prof. Paper No. 14, p. 22). To calculate the rise of the geoid relative to the spheroid a detailed knowledge of plumb line deflections is necessary—more than was available at the time referred to. The discrepancy of 1°94 feet could be explained by an additional rise of the geoid of that amount; and this suggested that the deflections of the plumb line at points intermediate between Dehra, Rajpur and Mussoorie, which are the only places where observations had been made, might well be expected to exceed the values which might be found by interpolation. With this in view a series of stations was fixed between Dehra, Rajpur and Mussoorie and latitude was observed at each. In addition, the latitude of Nag Tiba was observed. This was of importance as it is the nearest point from which the snow-peaks of this portion of the Himalayas have been observed. All these observations were made in season 1912-13.</p>
+<p>In the following season a series of azimuth observations was made with a view to finding the other component of the deflections. In selecting stations it was possible to take advantage of the new latitudes which indicated where the deflection was likely to be irregular. The results of the two seasons’ observations are now shown in tabular form. The table includes also the old values of deflection for convenience of reference, but the new work is shown in italics.</p>
+<p>DxrnecrTion OF PLUMB LINE. Station. Latitude. Longitude, In Meri- In Prime —_ i irection.</p>
+<p>dian to- vertical wards towards i Resultant. ae</p>
+<p>North. East, af Dehra Din . 30 19 28°73 78 3 2212 37-6 227 438 312 ur soa age 78 4 730 ato</p>
+<p>IV 9022 893 78 4 8087 422 v 30 22 5183 78 G 21°38 444</p>
+<p>VI 3023 3079 78 6 200 459 Rajpar =. 30 23. 55°83 7S GO ar7 ag) 6 BHI VUl 20 24 37-72 8 5 3504 ba2 Bre (i) Goa 205</p>
+<p>IX 30251005 7S Sains 525 886 «623 886 (Jharipani) Mussoorie . 90274038 78 41706 365 282 461 77 Nig Tika . 30 35 1157 739 900 805 235 88% 376</p>
+<p>{ 1 Mean ¢ 0 The direction of the resultant deflection does not vary very much and its mean value is 34°0 East of North. The latitude stations Dehra Dun, III, [V, V, VI show deflections which could have been derived by simple interpolation between Dehra Dun and VI. A convenient way of exhibiting this is to plot the stations and to draw a line making 34° with North and to draw perpendiculars from the several latitude stations so as to find the component of distance apart along this line, which we have just found to coincide with the mean direction of the deflections. As the latitude stations between Dehra and Lajpur showed only small irregularities it was not thought necessary to observe azimuths at the intermediate stations. As regards the latitude stations VIII and IX it is at once apparent that the values obtained by observation are much greater than would have been deduced by interpolation between the Rajpur and Mussoorie values; the actual amounts of excess being 7/5 and 9" respectively. This is in agreement with what had been anticipated. We have perhaps not even yet found the place of maximum deflection, but the deflection 62"3 at Jharipani is the greatest ever observed at any place in the world. The excess of actual over previously estimated values of deflection in the meridian may be taken provisionally as on an average 4" between Rajpur and Mussoorie, and it reduces the above-mentioned discrepancy in the height of Mussoorie from 1°94 to 1°58 feet. ‘The effect of the observed azimuths is in the opposite direction but is of much smaller amount. In this case the excess of the observed over the interpolated values of the deflection is only 1" and the effect of this is to increase the 1°58 feet found above to 1°61 feet. The net result of the enquiry is accordingly to reduce the original discrepancy of over 3 feet to one of 1°6 feet. This residual is presumably of the nature of an error and is to be accounted for by uncertainties of refraction and instrumental error of graduation which have affected the vertical angles; and by errors in the length of the levelling staves, and changes of length therein with temperature and humidity, which have produced an error in the observed difference of height. To account entirely for the discrepancy of 16 feet an error of 6"°6 in the vertical wugle, or one of 1/2920 (i.c., 1 mm. in 10 feet) in the levelling staves, must be postulated.</p>
+<p>As regards the latitude of Nag Tiba it is of interest to note that the observed value differs only by 0/8 from a value computed from the actual vertical angles observed there and at Mussoorie to the snow-peaks, after correction, as fully as is possible at present, for refraction. The agreement in the directions of deflection at Mussoorie and Nag iba, namely, 37°7 and 376, is also noteworthy.</p>
+<p>Longitudes by Wireless Telegraphy.</p>
+<p>In August 1913, Commander Alessio and Professor Abetti of the de Filippi Expedition visited Dehra. It was then arranged to reciprocate with the Expedition in the determination of longitudes by means of wireless telegraphy. The arrangement decided on was that the Radio Office, Lahore, should send out time signals accordingly to a definite programme on such dates as might be found necessary, and that these signals should be received by the Expedition and Dehra Dun simultaneously, the local time of the signals heing determined with as much accuracy as possible. Practice observations were begun when the members of the Expedition were in winter quarters at Skardu. The first set of observations were only partially successful owing to the novelty of the work, and unfavourable weather. Later on with further practice and better equipment the signals were in most cases duly received. The form of aerial used at Dehra Dun was of the umbrella type with six wires emanating from a mast 98 feet high and spreading out radially between 300 and 500 feet. This was found to give stronger signals than the horizontal aerial originally tried. Both aerials set ap in the compound of the Trigonometrical Survey Office in which there are many large trees, and these were possibly unfavourable to the horizontal aerial which was only some 8 feet above the ground.</p>
+<p>Up to July 1914 the longitudes of five stations, Skardu, Kargil, Lamayuru, Leh, Depsung Plains, have been observed and one more, Shahidulla, is to be attempted in August. The Jatier will be an interesting station as it is situated north of the main Karakoram Range.</p>
+<p>In addition to the longitude work, the wireless signals have been observed for some months twice a week and simultaneously the local time has been determined. ‘his lias been done with the object of assisting the Expedition with the rating of its clocks and chronometers for purposes of pendulum and magnetic observations. It is hoped that in this way observations which have been spoiled by failure of the Expedition to observe time, owing to bad weather, may become available.</p>
+<p>It was anticipated that ‘* atmospherics’? would be very troublesome from May onwards. This has not proved to be generally true and in a good many cases wireless time signals have been recorded and time observations made in spite of the uncertain weather of the monsoon months.</p>
+<p><em>Scan pages 70–82 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663506">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. Geology">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. Geology
+</div>
+</div>
+</a>
+<a href="botany.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. Botany">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. Botany
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

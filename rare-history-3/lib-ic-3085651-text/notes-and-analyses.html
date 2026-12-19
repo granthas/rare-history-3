@@ -1,0 +1,533 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-3085651-text/notes-and-analyses.html">
+<link rel="prev" href="chapter-xxx.html">
+<link rel="next" href="appendix-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES AND ANALYSES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-and-analyses_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES AND ANALYSES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Mohenjo-Daro and the Indus Civilization (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mohenjo-daro-and-the-indus-civilization.html" class="md-nav__link">
+<span class="md-ellipsis">
+MOHENJO-DARO AND THE INDUS CIVILIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES AND ANALYSES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-and-analyses.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES AND ANALYSES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-analyses_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ANALYSES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-analyses_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND ANALYSES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-and-analyses">NOTES AND ANALYSES<a class="headerlink" href="#notes-and-analyses" title="Permanent link">&para;</a></h1>
+<h2 id="notes-and-analyses_1">NOTES AND ANALYSES<a class="headerlink" href="#notes-and-analyses_1" title="Permanent link">&para;</a></h2>
+<p>been employed for this purpose are untenable, as the material is free from clay ; while gum, or any other organic matter, would be consumed in the course of firing long before the flux underwent fusion. Possibly, silicate of soda, which forms a highly viscous solution with water, was employed as a constituent of the paste and served to impart the desired property to the wet paste. It may be added here that the preparation of an alkaline silicate by the fusion of soda with sand, was well known to the ancient nations who practised the art of claziny.!</p>
+<p>The hollow objects were moulded on cores of sand, which was tied up in some fabric and raked out after firing. Impressions of the fabric, as well as remains of the sandy core, have been found in several specimens.</p>
+<p>The white body is free from any metallic colouring matter and forms the basis for the coloured varieties. [he blue and green shades were produced by the addition of copper oxide to the paste, probably in the form of a natural ore of this metal ; and the chocolate colour is due to cuprous oxide, which was the result of a reducing atmosphere in the kiln, The light red variety was prepared by the addition of red ochre to the raw paste.</p>
+<p>To form some idea of the brilliant effeét of these objects, due allowance should be made for the changes produced on them by the corrosive action of the alkaline soil in which they were so long buried. As a fact, the original glaze has survived on very few specimens, although the body material is generally well preserved. In some cases the decomposition has penetrated deeper, changing the blue or green colour into dull white or brown, which have resulted from the bleaching out of copper oxide and the precipitation of basic carbonate of iron, respectively.</p>
+<p>Steatite</p>
+<p>The body material of this peculiar class of ware is powdered steatite, which is bound</p>
+<p>Faience. together with a flux. Originally objeéts of this material must have been glazed, but they have , . vestige of the glaze has been left on them. The undergone much decomposition, and not a presence of a little copper oxide in it, revealed by material is soft and cream white ; but the chemical analysis (Table I, p. 689), leaves no doubt that they were originally coloured blue or green, like ordinary faience. In fact, it is highly probable that their whole technique was identical with that of the faience described above, and that Steatite was introduced to replace quartz, in order perhaps to get over the difficulty experienced in crushing this very hard mineral.</p>
+<p>Glaze.</p>
+<p>Faience objects are covered with a distinct layer of glaze which must have been applied separately, as in the case of the Steatite objects. It is highly probable that the glazing process</p>
+<p>\: . : rail £ ae ne was carried out in the second firing, as at present. The prevailing colours oi the faience g we are bluish-ereen or greenish-blue, although indigo blue, apple green, maroon, black, colourless examples have also been found. The blue shades owe their colour to copper oxide, while the green contains iron oxide, in addition. The black or dark maroon ghe contains an excess of manganese oxide. It has been remarked already that the glaze as pers i mostly through decomposition, and the material available is scanty for ‘ complete Chemica analysis. However, judging from its transparency, the nature of the co owning ma em ay the iridescent films on these objects, one can safely conclude that it 1s of t e mature 9 lass. Ancient specimens of glass consist of silicates of soda and lime and a metallic oxi ‘ or the colour besides certain impurities derived from the raw materials. They were prepare by the sion of an alkali, sand, saltpetre, and chalk, with a metallic oxide for the coloured va ao</p>
+<p>Ancient Assyrians,<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">1</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">2</a></sup> these ingredients were easily available to the Indus people, and were doubtless utilized) tor the art of glazing. For instance, alkaline efflorescences, which cover Wide areas or ser} in Upper India, could have been employed for this purpose. We shall see. too, thar there i some possibility of silicate of soda (a water-soluble glass which 1s formed by the fusion of soda and quartz powder) having been used as a medium to produce the white slip on steatire seals. Taking all these facts into consideration, we are led to the conclusion that the claze Was produced by the simple methods indicated above, which were followed by the .ssyrtins down to the seventh century B.c.</p>
+<p>Steatite is an impure massive variety of talc, containing 4-8 per cent of combined water. Steatite. It is one of the softest minerals with a soapy feel; but at red heat it loses the water and is transformed into a very hard, white substance which can be polished.</p>
+<p>The Indus Valley people were well acquainted with this property of steatite and made good use of it. The stone lent itself readily to carving with the aid of their bronze tools, and the finished product could be rendered hard and durable by careful ignition. The results of the chemical analyses (Table I, p. 689) leave no doubt that the material is steatite, which has been deprived of most of its combined water at a high temperature. Beads of various shapes were fashioned in large numbers out of steatite ; but the largest piece of carved steatite +5 the statue illustrated in Plate XCVIII. The most important objects in this class, however, are the numerous inscribed seals which are finished with an exquisite white enamel-like surface.</p>
+<p>Generally these seals bear evidence of strong ignition, containing only 1-3 per cent ot water ; but some have the characteristic soapy teel of ordinary unburnt steatite, with over 4 per cent of water. This fact has an important bearing on the problem of the technique of the white coating, as it leads to the definite conclusion that a high temperature was not essential for this process. Therefore, it is not in the nature of a glaze or enamel formed by fusion above red heat. It is curious that its composition (Table I, p. 689) conforms also to that of steatite, which is clearly its principal constituent. From these facts it may be inferred that this coating is a slip which was prepared by levigating steatite in water, with a suitable medium to serve as a cement. Regarding the nature of this medium, it must be borne in mind that the coating or slip, on these seals, is generally very well preserved, which should preclude the possibility of a gum or any other perishable organic substance. The writer has carried out various experiments in order to arrive at a solution of this interesting problem, and has found that durable coatings, similar to those on the seals, can be produced with a slip prepared by levigating ignited steatite in water with silicate of soda as the medium. After the application of the slip the object was dried in the oven at 100° C. and polished with agate. It is highly probable that a similar method was followed by the Indus people. ; bene Oude wiih sel preserved glaze are rare ; buta careful search with the aid of sbicéts (eg, round and oblong sends) were slave. ; t ‘ evident, therefore, that some of the objects consists of ferric oxide ; for this vellc a re . ‘The red paint on some of thes which acquires a fine red colour after ignition at ‘od re appears to have been employed,</p>
+<p>Analyses of the specimens of mortar found : Mohenio pest i clear that pure gypsum and lime mortars as W i ‘ h enone (Table II, p. 689) make Mortar.</p>
+<p>The nigments band on wolvehrome swe as their mixtures, were employed. and ereen,. The black is carbon, which indicates lam . neck oe are Blacks waite, red, yellow, Pigments. a mixture of calcium sulphate and carbonate hich an or ground charcoal. The white 1s yellow are the well-known ochres, which are widely Hic anata and lime. The red and \: » Wal idely distributed in Upper India. Specimens ci the refined piements have b - len ty .,</p>
+<p>¢ plemen ive been found also in the form of small tablets and in tiny capsules.</p>
+<p>NOTES AND ANALYSES 689 Lhe crecn is tree from copper, owing its colour to an iron silicate, indicating serre verte. Fuumps of a creen earth which occurs in cavities in the Deccan Trap, have been found at Mohenjo-daro, and it is very probable that this material was employed as pigment, after necessary purification.,</p>
+<p>Narre E—Cueicar ANnatyses or Crramic Materiats rounp at MonEenjo-Daro</p>
+<p>Manga-</p>
+<p>Ferric Ferrous nese Mag- Copper</p>
+<p>Spesmen, Sihea. Alumina. oxide. oxide. oxide. Lime. nevia. — Alkaltes. oxide. Water, Anaiy~. y. Pick bangle - » 5428 19°63 _— S-7o O13 9°63 4°39 3°43 —_ — Mohd. Sina Ciah 2 Creenush pottery 6 §2°39 1703 §°30 2729 _ 15°78 445 re7i —_ 105 do, 3. Fatence vase (blursh- 89°76 336 = 0°93 _ ~_ o-88 tr. 4°07 O50 ~ do. green’, 4. Faience bangle S812 yor 182 _ —_— 126 — Na,O, 4°50 0-46 _— do. (tluish-green). K,0, 0°65 5. re robo Lead g1'07 244 rns —_ tr. 1:28 tr. 2:08 Cu,0, 198 do chocolate). 6. Steatite Dise. . 57°99 4°85 _ —_ £31 27°20 354 1-09 zor Dr. M. A. Hamid 7. Faience Statuette . §7°23 3°69 ~ —_— 639 ©2899 1°88 0°46 1°36 do. 8. Slip from ~teatite seal 61-2 a4 — — — 346 _— — 8 Mohd. Sana UUah g. Steatite fat beads . 63°65 _ _ _ _— — 33°80 ~—_ _ 10g do.</p>
+<p>Taste I].—Morrars</p>
+<p>- Carbonate , Alkaline</p>
+<p>Locality. Gypsum. of lime. Sand. © salts. Moisture. Analyst.</p>
+<p>Wall 7412 2°50 20°41 118 “79 Mohd. Sana Uliah</p>
+<p>. : S ‘Miah (HR Site) : to do, 63°25 066 , 3r6r 3°47 ror do.</p>
+<p>Tank 43°75 13°78 , 38-04 2-47 19 0. (SD Site) ;;</p>
+<p>Drain 56°73, 87 16-64 _— 1°76 do. (DM Site);</p>
+<p>Vat nil 69°58 = 217k 544 3°27 Dr. M. A. Hamid (HR Site) aes \: : F oo 7 ad Mohd. Sana Ullth Drain and Cesspit nil / 39°96 40°74 ort 37+ (DK Site) ; Magnesium</p>
+<p>‘Carbonate i 882,</p>
+<p>; Wac &gt; Vdeatifed ~ orhe wrirer ay =e</p>
+<p>A black coal-like substance found at Mohenjo-daro has been ideatified by the serie Silajit. as Sildjit or shilajaiu, an ancient Indian medicine. [t occurs as . ree - - Me Himilayas, and is popular with the physicians following the 0! sc ool. een ch hd oe</p>
+<p>. ' 71 s f, 4 a &gt; aqraka cays TAA</p>
+<p>° : “by ~ sled or cured with the and ot 16 : . . » disease which cannot be controlled or cu there is hardly any curable disease sn jatu’’. The composition of the Mohenjo-daro specimen OM ois shown ausunst those f four specimens analysed by Hooper (FASB. 72 (1403). GS—ts 3, in the tab le below</p>
+<p>Analsels or Siti t</p>
+<p>M. I I. Il. IV.</p>
+<p>Water 15°99 g85 15°goO TIehs 12-99</p>
+<p>Organic matter 55°24 55722 &#36;0786 Stes Stes</p>
+<p>Ash 28°77 34°95 t4o24 37a 3215</p>
+<p>ICC"00 100 CO LOCOS Loses poo</p>
+<p>Ash -—</p>
+<p>Silica . 8°23 135 1-62 B10 ro13</p>
+<p>Alumina. 2°43 ar - 2-2 108 6-09 6</p>
+<p>Ferric oxide . I-44 + FOF</p>
+<p>Lime . . 731 4°36 3°96 3786 3°88</p>
+<p>Magnesia . . 0°32 150 O52 OTs 1°34</p>
+<p>Alkalies . got 13°18 14°32 4:78 6-91</p>
+<p>Carbonicacid, etc. not TI‘ST 12-713 3°69 4°33 determined</p>
+<p>(Analysis of M. by Dr. Hamid.)</p>
+<p>Specimens of ldllingite or leucopyrite also deserve special mention as they bear evidence Lollingite. of having undergone ignition. Under the action of strong heat, these minerals give off arsenic; or its white oxide, when roasted in air. It is, therefore, highly probable that these minerals were employed for making arsenious preparations, either for medicinal purposes or for destroying life. The fatal properties of arsenic compounds evidently attracted attention very early, The red and yellow sulphides of arsenic have been mentioned by Aristotle, T heophrastos, Dioscorides, and Pliny, as well as in ancient Sanskrit medical works. Bergman in his De rsenico said: “It is probable that arsenic was first discovered by those who wrought in the roasting and fusing of ores, for it would betray itself by its white smoke, its garlic smell, and its pernicious effects in depraving metals and destroying life.”” It has been shown by the writer in another section of this work that the Indus people were metallurgists of considerable experience and ability and were using also an alloy of copper and arsenic for their tools. It is obvious that they were well-acquainted with the working of arsenical ores of copper which would give off fumes of white oxide of arsenic on roasting. It is, therefore, quite conceivable that they had become acquainted with certain arsenical preparations and their properties, and utilized lollingite or leucopyrite tor the extraction of arsenic.!</p>
+<p>The composition of a natural lollingite specimen (B) is given in the table below along with those from the Indus Valley sites. It is obvious that the latter are very poor in arsenic, which is due to the effeét of the heat to which they have been subjected. It is difficult to suggest whether léllingite, FeAs,, or leucopyrite, Fe,As,, was employed. -</p>
+<p>Analyses of Léilingite</p>
+<p>B. I, Il. II, Iv. Vv.</p>
+<p>Tron. sa 54°55 49°3 45°03 507 48-1</p>
+<p>Arsenic. FLAT 34°02 43°6 47°12 43-9 48-6</p>
+<p>Copper. — 0-92 o7 — — —</p>
+<p>Sulphur O37 1°38 O16 — — —</p>
+<p>Water _— 7-68 47 — — —</p>
+<p>Insol, ~— Ts 08 _ — 19</p>
+<p>Sp. gr. —_— 4c 5°6 — — —</p>
+<p>(Analysis of the natural specimen (B.) is by Brevik and those of the Indus specimens by the writer.)<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">3</a></sup></p>
+<p>NOTES AND ANALYSES 691</p>
+<p>The use of cerussite (a natural carbonate of lead) and cinnabar (sulphide of mercury);</p>
+<p>Cerussite and</p>
+<p>Cinnabar. wich have also been discovered at Mohenjo-daro, is difficult to understand. It is doubtrul if they were employed as pigments, as the analyses of the colours on polychrome pottery do net support this view. Possibly they were utilized for cosmetics or medicinal purposes.! In this connection it may be mentioned that white lead was employed for plasters, eve salves, and hair washes in early times. Cinnabar may also have served as a medicine, but it is more probable that it was employed for the extraction of mercury. This metal was known to the ancient Ievptians, and a small vessel full of it was discovered by Schliemann in a grave at Kurna, beloncing to the sixteenth or fifteenth century B.c.<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">4</a></sup><sup id="fnref:p343-2"><a class="footnote-ref" href="#fn:p343-2">5</a></sup> Appenpix II</p>
+<p><em>Scan pages 339–343 of the <a href="https://www.indianculture.gov.in/rare-books/title=Mohenjo-Daro_and_the_Indus_Civilization:_Being_.../nid=3085651">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p339-1">
+<p>Campbell Thompson, THe Chemistry of the&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>bid.&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>Por the possible source Hing Puc ite, [Skt.] E Fr possible sources of lollingite and leucopyrite, see pp. 684-5 supra.—f[Ep.] Galena was very probably used tor the preparation of eye salves or paints.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>A small faience flesh containing cerussite powder has been found at Harappa.&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-2">
+<p>For the confusion in Roman times between red sulphide of mercury and the other cinnabar which was the exudation of a dracena, see Schoff, The Periplus of the Erythrean Sea, pp. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p343-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xxx.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. CHAPTER XXX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XXX
+</div>
+</div>
+</a>
+<a href="appendix-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

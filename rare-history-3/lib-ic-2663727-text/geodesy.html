@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663727-text/geodesy.html">
+<link rel="prev" href="geology.html">
+<link rel="next" href="botanical-survey.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. Geodesy - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-geodesy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="members-of-the-board-of-scientific-advice.html" class="md-nav__link">
+<span class="md-ellipsis">
+Members of the Board of Scientific Advice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-sub-committees.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Sub-Committees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-for-1914-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report for 1914-15
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report of the Board of Scientific Advice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Applied Chemistry—Agricultural
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Applied Chemistry—Forest
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Meteorology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Terrestrial Magnetism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Geology
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="geodesy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. Geodesy
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Geodesy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="botanical-survey.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Botanical Survey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-botanyagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Economic Botany—Agricultural
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-botanyforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Economic Botany—Forest
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mycology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Mycology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-bacteriology.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Agricultural Bacteriology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forestry.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Forestry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="silviculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Silviculture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Economic Forest Products
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. General Zoology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoologyeconomic.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Zoology—Economic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Veterinary Science
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Medical Research
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departmental-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+Departmental Publications
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Geodesy
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-geodesy">Chapter 7: Geodesy<a class="headerlink" href="#chapter-7-geodesy" title="Permanent link">&para;</a></h1>
+<h2 id="71-geodesy">7.1 Geodesy<a class="headerlink" href="#71-geodesy" title="Permanent link">&para;</a></h2>
+<p>LIEUTENANT-COLONEL G. P. LENOX-CONYNGHAM R.E.,</p>
+<p>Superintendent of the Trigonometrical Survey,</p>
+<p>TRIANGULATION.</p>
+<p>Note-——The Sambalpur series having just been completed it was decided to postpone further principal triangulation until after the War, and to confine secondary triangulation to the completion of work in hand and to those series which may soon be wanted for the support of the topographical programme. Under this arrangement it was found that one officer would only be required for a small part of the season in Assam, so he utilised the remainder of the season in reconnoitring the proposed Chittagong Series of principal triangulation which is to connect the Burma Coast series with the Manipur meridional. The programme carried through was therefore as follows :—</p>
+<p>PRINCIPAL TRIANGULATION—BENGAL, ASSAM AND BURMA.</p>
+<p>Chittagong Hill Tracts, Lushai and Chin Hills.</p>
+<p>T'he Chittagong Series —This series was reconnoitred and all stations built, from a base on the Burma Coast series about 30 miles east-north-east of Chittagong, along a line keeping near the main road to Lungleh in the Lushai Hills, and thence due eastwards almost up to a base on the Manipur Meridional, east of Falam and Haka in the Chin Hills. The series has been very satisfactorily laid out and forms a connection across 115 miles of difficult country by means of 5 strong figures all giving double values. The final connection with the Manipur Meridional was not quite completed owing to unfavourable weather, and it seems that we shalf have to connect with the Eastern side of the Manipur Meridional by means of an extra quadrilateral. This matter can very easily be settled, and will involve the building of one extra station, when observing work is commenced from the Burma end. The 10 new stations bringing the series to this doubtful junction have all been built, and very full notes have been recorded for the assistance of the principal detachment which will ultimately have to observe the series. In addition to the new series laid out, it has been found that the whole hexagon of the Burma Coast series, at the western end of the work, will probably have to be reobserved, owing to a number of the old markstones having been destroyed,</p>
+<p>SECONDARY TRIANGULATION—CENTRAL INDIA AGENCY.™</p>
+<p>Gwalior and Narsinghgarh States. The Ashita Series—The rewaining eight stations of this series, completing its junction with the Karachi Longitudinal, were observed. The work commenced at the side just north of the railway and west of Shujalpur station, and closed on the stations Dawa and Rangaon of the Karachi Longitudinal series.; An &amp; inch micrometer theodolite was used, and the average triangular error was 2°"18, the maximum being 3-30. The closing errors were 0°0000246 in log side, 0-’28 and 0°25 in latitude and longitude, and 2 feet in height, which is quite satisfactory. After the completion of this small remnant of work the detachment carried out the observations of the Middle Godavari Series.</p>
+<p>HYDERABAD STATE.</p>
+<p>Districts Nander, Nizamabad, Adilabad and Karimnagar. Middle Godavari Series —This series had been Jaid out in 1911-12 under the title of the Bhir Series. The series connects the Great Arc and the Jabalpur Meridional Series along the line of the Godavari valley. The length of the series is 137 miles, and it involves observations at 18 stations. An &amp;-inch micrometer theodolite was used, the average triangular error was 1°25 the maximum being 3-"67. The closing errors were 0°0000047 in log side, 0-07 and 0-709 in latitude and longitude, and under 2 feet in height. This is very satisfactory.</p>
+<p>Thirty additional points were fixed by intersection, for the assistance of topographers.</p>
+<p>ASSAM. '</p>
+<p>Districts Kohima, Cachar, and Nowgong.</p>
+<p>The Cachar Meridional Series —This is a meridional series connecting the Aecem valley series at a base east of Nowgong with the end of the Cachiar Branch or Manipur Longitudinal series. Its chief object was to obtain supplementary evidence in regard to the rather unsatisfactory connection between these two old series given by the Naga Hills series in the previous year. Unfortunately various difficulties prevented the final figure to the north, making connection with the Assam Valley series, from being observed before the weather broke. It moreover seems possible that to complete this connection about 2 triangles of the old Assam Valley series may have to be reobserved, owing to markstones having been disturbed. The remaining portion of the work is however in easier country and should be less subject to unforeseen delays than that which has been put through,</p>
+<p>Ten new stations were built, and twelve observed at during the season. A 12-inch micrometer theodolite was used, and the average triangular error was 1-5, the maximum being 2°"8.</p>
+<p>The Kohimd Series—This is a longitudinal series connecting the Naga Hills series with the Cachir Meridional in continuation of the old Khasia and Jaintia Hills series which lies to the west of the Cachar Meridional. The whole of the stations were built, and the eastern portion observed last year. During the current season the work was completed, involving observations at 8 stations.</p>
+<p>An 8-inch micrometer theodolite was used and the average triangular error was 1-6, the maximum being 3"7.</p>
+<p>ASTRONOMICAL LATITUDES.</p>
+<p>The report of last year mentioned the regions in which observations for latitude were made in the cold weather of 1913-14 but as the computations were not completed in time for that report the results could not be given.</p>
+<p>The following table gives the co-ordinates of the stations in the Bombay Coast area together with the observed deflections of the plumb line, that is the difference between the Astronomical and the Geodetic Latitudes, (A-G); a negative sign denotes that the plumb line is deflected to the North and a positive sign that it is deflected to the South.</p>
+<p>The table includes all the latitude stations in the area whether observed at in 1913-14 or previously,</p>
+<p>Table.</p>
+<p>Deflection ae Latitude, |Longitude.| Height. of Plumb Situation.</p>
+<p>line, A-G Pamora . . 20 33 72 57 614 —702 4 miles from coast. Kalsubai. . 1936 7343 5,400 —3.87 Summit of Ghats, 70 miles from coast. Colaba . «| 1854 7251 75 —10°33 Const. Karanja . 6 18 51 72 56 997 —11-20 2 miles from consi. Kankeshvar ./ 1844 7256 1,260 —10-27 3 milos from coast.</p>
+<p>7310 1,803 —5-71 Isolated hill 20 miles from Mira Dongar . 18 41 coast. Alibag .| 1839 7252 10 —1034 Coast.</p>
+<p>Table—contd. Name of , . ; ? Deflection -</p>
+<p>\: ’ Latitude. 'Longitude.| Height. of Plumb Situation.</p>
+<p>a : line, A-G. Mandy) . 18 38 73 36 4,121 —3-17 Summit of Ghats, 40 miles from DBhouleshvar ., 18 26 74 12 2,939 +1:20 Onan easterly spur of the</p>
+<p>Ghats, 80 miles from coast. Mahableshvar . 17 55 73 40 4,719 —5-64 Summit of Ghats, 40 miles from coast. Mirya ' * 17 2 73 «16 473 —6-27 Coast. Moajala . ° 16 47 74 29 2,613 —137 On casterly spur, 75 miles from const. Mavinhunda .| 16 25 74 50 2,582 +028 On easterly spur 90 miles from coast. Chaukola . « 15 56 73 59 2,794 —6-50 Summit of Ghats, 25 miles from coast. Kundgol . «| 1515 15 17 2,147 —0-82 85 miles from coast. Kumbheri. .{ 15 9 7418 2898 +251 Summit of Ghats, 25 miles</p>
+<p>I from coast. Honnavalli .| 1417 75 13 2,775 —1-10 Deccan plain, 50 miles from const. Koramur . 5 14 8 7% 1 2,527 —488 Easterly spur of Ghats, 30</p>
+<p>, * miles from coast.</p>
+<p>The stations all lie in a strip of country about 400 miles long and less than 100 miles wide, the western edge of which is the Bombay Coast.</p>
+<p>This coast runs nearly north and south and one would not have expected to find any relation between the deflection of the plumb line and the distance from the coast but the observations show a distinct connection.</p>
+<p>The stations may be divided into 4 classes, viz. :—</p>
+<p>(a) Coast stations.</p>
+<p>(b) Stations lying inland between the coast and the foot of the Ghats,</p>
+<p>(c) Stations on the ridge of the Ghats.</p>
+<p>(d) Stations lying east of the ridge, where the Ghats drop down into the Deccan plateau.</p>
+<p>The stations of class (a) with their deflections are :—</p>
+<p>Parnera . . . . “ : . r —7-02</p>
+<p>Karanja os . 8 8 . . . - —11-20</p>
+<p>Kankeshvar . : P . “ : : : : + —10-27</p>
+<p>Alibg. . eke eek OBE</p>
+<p>Mirya . . i 7 - . . —6-27</p>
+<p>Of class (6) there is only one :~</p>
+<p>Mira Dongar . w - . s « a . ; 2 —571</p>
+<p>Those of class (c) are :—</p>
+<p>Kalsabsi . - ‘ _ 4a . . - 7 - —3-87</p>
+<p>Mandvi . . . . +s . . ; P : —317</p>
+<p>Chaukola . . e ° . . ° = » . —6-50</p>
+<p>Kumbhari. ° . ° ° ° ° ° ® 7 +251</p>
+<p>Those of class (d) are :—</p>
+<p>Dhauleshvar . . ° ° . . ° ° . ‘ +120</p>
+<p>Mavinhunda . . ° “ " e . . ° . +028</p>
+<p>Knndgol , . . . . . . . . . —0-82</p>
+<p>Honnavalli . ° . - j . : . e : —1-70</p>
+<p>Koramur A —4-88 The largeness of the deflections at the stations of class (a) and the smallness of those at the stations of class (d), with the exception of Koramurare very noticeable. Another remarkable feature is the existence of an area of maximum northerly deflection near Bombay, where there are 4 stations with deflections of over 10”. The magnitude of the deflection falls off whether we move north towards Parnera (—7"), south towards Mirya (—6”) or inland towards Mira Dongar (—6") and Mandvi (—3”). At Colaba, Karanja, Mandvi and Dhauleshvar Astronomical Azimuths are available, whence the deflections in the Prime vertical can be deduced. The results are very remarkable: they are :—</p>
+<p>Colaba, deflection in Prime Vertical . - . ; - 73 West</p>
+<p>Karanja ” 9 ° . * e - 15-2 West</p>
+<p>Mandvi » - . . ° : - 15-4 East</p>
+<p>Dhauleshvar ” ” . Py . 9-3 East The change of 8” in 8 miles between Colaba and Karanja; and that of 30” in 40 miles between Karanja and Mandvi are very surprising. The former especially so, as the two stations lie on opposite sides of Bombay harbour and all the visible conditions point to a change, if any, in the opposite direction. Calculations of the deflection in the Prime Vertical based on the theory of Isostatic Compensation by Hayford’s methods, have only been made for Colaba, but it can be safely predicted that these sudden changes are not susceptible of explanation on any general hypothesis ; they must be due to some local peculiarity of structure. In the report of 1913-14 the results of some pendulum observations in this region were given. They indicated the presence of something abnormal, for at Colaba gravity was in considerable excess and at Alibag.it was in defect. The figures obtained were :—</p>
+<p>_ Without compensation, With compensation.</p>
+<p>g—Yp g~—Te</p>
+<p>Colaba . 7 = " : +0-062 +-0-063</p>
+<p>Alibagh . ° * ° . —0°005 0-003 This seems rather to indicate a belt of low density, and therefore of low attractive power, running from some point to the south of Alibag in a north-east direction so as to pass to the East of and not far from Karanja. The additional pendulum observations which had been planned for the field season of 1914-15, but which had to be abandoned owing to the War would have thrown valuable light on the state of things. These observations will be undertaken as soon as normal conditions are re-established. Besides those that have been under discussion, Latitude observations were made at one station in the outer Himalayas and at three in the plains at the foot of the hills. The results are given below.</p>
+<p>Station. Latitude. Longitude.| Height. Deflection Situation. Godhna . = 29 37 77 54 846 —9-73 —~4 30 miles from foot of Mehesari. .| 2930 789 &#36;11 —1003 Plains, 26 miles from foot of Horpalsid*® .| 2940 78 33 1,000 28-80 Close to the foot of the Ranigarh . . 30 4 78 43 7,005 —29-67 — hills, 25 miles from<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">1</a></sup></p>
+<p>The deflections are similar to those obtained at similarly situated stations elsewhere.</p>
+<p>They confirm the views already formed as to the presence of an area of low density along the foot of the hills and add to the detailed information that is by degrees being accumulated.</p>
+<p>PENDULUM OPERATIONS. Owing to the war no fresh gravity observations have been made, Professional Paper No. 15, which will shortly appear, will bring the pendulum operations to a definite stage which may now be conveniently reviewed. In addition to the annually published reports of the pendulum observers, the work as a whole has been summarised and discussed almost up to date in the two Professional Papers Nos. 10 and 15. Professional Paper No. 10 gives the results of the first 39 pendulum stations observed at in India during the 4 seasons from the spring of 1904 to the spring of 1907, together with a full discussion of the preliminary observations taken at Kew and Greenwich in 1903 before the pendulums were brought to India. The paper contains full details of the observations with a discussion of probable errors, and closes with a comparison showing the difference between the observed results and those computed on the assumption of a homogeneous condition of the earth’s crust. After the publication of this Professional Paper Mr. Hayford of the United States Coast and Geodetic Survey brought forward his new method of investigating gravity results in reference to various assumptions regarding crustal compensation. The work of applying this method to Indian"results was commenced in 1910, and has been steadily carried on since in conjunction with the collection of further data by pendulum observations. The new Professional Paper, No. 15 gives full details of the gravity results obtained at the 70 stations visited during the 6 years 1907-1913. The gravity results available to date, are :—</p>
+<p>Stations,</p>
+<p>1904-1907 ‘ . . - . . . . 30</p>
+<p>1907-1913 s . e e . ° . . 70</p>
+<p>1913-1914 e ° ° e ° e . ° 10</p>
+<p>Toran. “ie</p>
+<p>These stations are well distributed in India and Burma, so as to give a good idea of the general state of affairs in most parts of the country. Professional Paper No. 15 gives “Hayford” and “ Bouguer” corrections as computed for 73 selected stations, discussing the methods and principles involved, and the relative accordance of the observed results with various hypothetical conditions of compensation in the earth’s crust. The paper also contains a full discussion of instrumental difficulties and improvements, together with a summary of the results of Paper No. 10 and a brief comparison of modern gravity results with those obtained 40 years ago and described in Volume No. 5, of the Account of the Operations of the Great Trigonometrical Survey. Since the pendulums were brought to India in 1903 there have been 3 opportunities of comparing them with other sets of first class pendulums, as follows :— In 1905 Dr. Hecker swung the pendulums of the Prussian Geodetic Institute alongside of ours at Jalpaiguri, as described in Professional Paper No. 10. In*1906 Commander Alessio made observations at Colaba in the same room as had been used by us in 1904; and in 1913 the same officer with Signor Abetti swung the Italian pendulums alongside of ours at Dehra Dun, in connection with Cavaliere de Filippi’s expedition to the Pamirs, as described in Records of the Survey of India, Volume V. The results of this last comparison together with {the other gravimetric data subsequently obtained by the Italian expedition are not yet available. The results of the first two comparisons were however most satisfactory. Our adopted value of g at Dehra Dun, from our connection with Kew, which had previously been connected with Potsdam, is 979'063 cm sec*, The results of the Prussian pendulums, based directly on Potsdam, differed from ours at Jalpaiguri by only +0-002 while the Italian pendulums based on Potsdam vid Genoa gave a value at Colaba differing from ours by —0-000004. We have therefore every reason to hope that the results of the recent direct comparison at Dehra Dun may prove equally confirmatory of our adopted value. Since the preparation of Paper No. 15, Hayford corrections have been computed for some 19 of the 46 stations not yet treated. This work will be carried on as opportunity offers pending the resumption of operations with a full staff.</p>
+<p>LEVELLING OPERATIONS. During the year 1914-15 the following lines of precise blevels on the new system of “fore and back double levelling” were run :—</p>
+<p>(a) In the Punjab. From Multan vid Lodhran to Bahawalpur.</p>
+<p>(b) In the United Provinces. Revision of the line from Meerut vid Moradabad to Bareilly. This line was originally levelled in 1867-68-69. From Bareilly vid Budaon to Hathras.</p>
+<p>From Benares to Karamnasa along the Grand Trunk Road. This forms part of the line which will probably be carried on to Howrah next season,</p>
+<p>(c) In Bihar and Orissa. From Karamnasa to Barakar. This is part of the Howrah-Benares line. Branch lines were also run along the Patna Canal from Barun to Belsar and from Bankipore to Bihta.</p>
+<p>(d) In the Bombay Presidency. From Bagalkot v ¢ Hungund to Nagarhal. This is part of the line which starts from Raicbur. From Bagalkot vid Kolhar and Mulvad to Bijapur. In addition to the above about 50 miles of single levelling were carried out in the City and Island of Bombay, in order to supply a sufficient number of heights of points for Municipal purposes and for incorporation in the Bombay City Survey Maps.</p>
+<p>(e) In the Nizam’s Dominions. From Raichur to Nagarhal. This is part of the line which was carried on to Bagalkot.</p>
+<p>(f) In the Madras Presidency. Revision of the line from Bellary via Guntakal to Gooty. This line was originally levelled in 1873-74. Each section of the lines of levels in the Punjab and in the United Provinces, except the portion between Benares and Karamnasa was levelled twice over in opposite directions on widely different dates, whereas for the remaining lines each section was also levelled twice over in opposite directions but on the same day. ! The total outturn of levelling amounted to about 945 miles, out of which it was found necessary to relevel 145 miles in both directions owing to the differences between the results of the two levellings exceeding the prescribed limits as laid down in the resolution passed at the International Geodetic Conference of 1912.</p>
+<p>TIDAL OPERATIONS.;</p>
+<p>During the year tidal registrations by automatic gauges have been continued at the following ports :—</p>
+<p>Aden, Karachi, Apollo Bandar (Bombay), Prince’s Dock (Bombay),</p>
+<p>Madras, Kidderpore, Rangoon, Moulmein and Port Blair.</p>
+<p>The tide-gauges at all the above observatories have, on the whole, worked satisfactorily, no serious interruptions having occurred anywhere, The tidal observatory at Port Blair was shifted to a new site about 30 yards to the south of the old one at the request of the Chief Commissioner of Port Blair in consideration of local requirements. The new observatory was constructed in advance and when the Tidal Inspecting Officer reached Port Blair for his annual inspection, the instruments were removed from the old building and installed in the new one on Ist March 1915, so that no break occurred in the continuity of the tidal registrations. The predictions of the times and heights of high and low water for the year 1914 were found to have been practically of the same standard of accuracy as those for the year 1913 at all the nine stations named above. At Bhavnagar, Chittagong and Akyab observations of high and low water were taken on tide-poles during daylight, with the object of testing the accuracy of the predictions which are based on the automatic tidal registrations taken at these ports many years ago.</p>
+<p>OPERATIONS AT DEHRA DUN.</p>
+<p>Mr. J. DE GRAFF HUNTER.</p>
+<p>During the last year owing to the reversion of many officers to military duty the continued study in the field of the form of the geoid in the neighbourhood of Dehra has not been possible. A considerable amount of time has been devoted to the problem of finding the changes to the co-ordinates,—latitude, longitude and azimuth,—of triangulated points which will arise if the spheroid of reference is changed. This problem has been solved satisfactorily and the results are now passing through the press (Professional Paper No. 16). The problem occurs in any question of plumb line deflections, which clearly depend on the spheroid to which they are referred. Four quantities are available for choice of values best suited to the observed deflections, namely the changes in the semi-major and semi-minor axes of the spheroid of reference, in the latitude of the origin of the survey and in the azimuth of the initial ray through the origin. The case of change of longitude of the origin need not be considered as it merely affects all longitudes by a constant amount. Denote these four changes by 8a, 5b, u,, w,, the change in longitude being v,. The effect of any one of these four changes can be computed separately and independently of the others. Thisis a great advantage, as if this is done, say for Sa=1 km. the effect of making 8a, any other amount, say 830 metres, is obtained by simple multiplication by 0-830. Moreover with this may be combined the three other changes in any desired proportions. This makes the solution perfectly general and does not restrict it to any proposed change of axes.</p>
+<p>The solution is actually put in the form of tables which give the coefficients, appropriate to any latitude and longitude, in the following equations for changes of co-ordinates :—</p>
+<p>Latitude change=w=A 8a+B 8b+Cu,+D w.</p>
+<p>Longitude change=v=v,+ A’6a+B’8b+C'u,+D'w,.</p>
+<p>Azimuth change=w=A"&#36;a+-B"8+-C"u,+D"w,.</p>
+<p>8a, &amp;b being expressed in kilometres and u, w in seconds.</p>
+<p>The coefficients are tabulated for the corners of each degree square.</p>
+<p>If then any change of axes and origin is proposed these equations enable the effect at any point to be written down. Or it would be possible to select any or all of the latitude, longitude and azimuth stations and in each case to form equations as above. The solutions of these equations by minimum squares will give values of the deflection of the vertical at Kalianpur in both meridian and prime vertical, as well as values of the most probable changes of the axes from those used in the computation of the Indian triangulation (Everest’s axes). This is merely stated in illustration of the possibilities opened out by the solution of the original problem : it is not suggested that the above method would necessarily give an accurate value of the spheroid which best fits India, This would depend largely on the discretion used in selecting undisturbed stations. Thus it would be useless to try to explain the irregularities in Himalayan Districts entirely by changes of axes and origin. None the less in considering these irregularities the effect of the spheroid must be given due weight ; and, in addition, the effect of the attraction of visible masses and of suspected defects or excesses of density in the Earth must be estimated. The difficulties of a general explanation of all observed deflections are considerable. In attempting to treat these deflections mathematically the calculation of the attractive effect of visible topogtaphy is very troublesome. Compensation of a sort is known to exist: but there is much uncertainty as to its nature and degree of completeness. Allowance should also be made for local deviations in density from the assumed average value for the crust. Any new theory of compensation makes necessary a whole series of very troublesome computations to test its validity. The simplest of the above processes of calculation is that for visible topography : for there, at least, the existence of the masses dealt with is not hypothetical. The general plan has been to calculate the effect at each station by dividing up the Earth’s surface by great circles through the station and small circles around it as pole. In this way the surface is divided into a set of compartments of geometrical form. The average height of each compartment is estimated, and this quantity after some minor corrections have been applied, is multiplied by a suitable factor, and the product combined with corresponding expressions for all compartments gives the total effect. The minor corrections are for height of station above sea level and for the effect of the curvature of the Earth’s surface. In this process it is difficult even to separate the land effect from the water effect, and a more detailed separation is out of the question. An instrument has been designed and is now under construction to perform the integration of the attraction of any mass on the Earth by simply running its pointer round the several contours shown on the map. This, if satisfactory, will certainly make it possible to treat the features of the Earth separately. The advantage of this process is that these effects can afterwards be combined according to any new theory without the labour of recomputation. The instrument automatically takes full account of curvature of the Earth and height of station. It is hoped that with the help of this instrument it will be feasible to find the effect on deflections of the various main features separately. The effects can be reduced to tables in the same way as has been done for the axes changes. As an example the following sub-divisions might be made for India.</p>
+<p>(1) The ocean,</p>
+<p>(2) The Indian Continent,</p>
+<p>(3) ‘The Indo-Gangetic plain,</p>
+<p>(4) The Himalayas,</p>
+<p>(5) The Tibetan plateau,</p>
+<p>(6) Surrounding countries. The effect of the visible topography of each of these features on the assumption of normal density may be found and expressed in tabular form. It would then be possible to write down at once the effect of any one feature—say the Himalayas—on the latitude at any station. If there was any reason to suppose that the density of the Himalayas was so many per cent. different from normal, this would be represented by multiplying the result by a percentage factor. Next consider compensation. Isostatic compensation complete at a certain depth and uniformiy distributed through that depth has been assumed by Hayford in order to make an approximation in calculation to what is probably a more complex distribution. But there is reason to believe that the compensation of the Himalayas is not of precisely the same nature as that of the Indian continent : and that both differ in this respect from the ocean. It is accordingly proposed to find by means of the instrument the effect of a defect of mass equal to that of the topography occurring in successive depths of say 0-5, 5-10, ]0-20 etc., miles, each of these effects being multiplied by a percentage factor. Thus if C, C,,..--are these compensation effects the total actual compensation effect will cm f O4fC,,+.. ...where f fare unknown factors. In this way it is hoped to "take account of compensation being incomplete, of its extending to different depths, and of its distribution in depth being other than uniform. The Hayford hypothesis does not admit of a variation in the depth at which compensation is complete, nor do the methods of computation hitherto in use make it possible to take account of different distributions of density underlying different parts of the earth’s surface.</p>
+<p>The total effect of a feature and its compensation will then be: a(Feature Effect)+f£ C, +fC,+.......... =F, say, where a is a factor to represent abnormal density. Combining the several features and forming equations to satisfy observed deflections an equation of the following form will be derivable from each latitude or azimuth station,</p>
+<p>=observed deflection.</p>
+<p>Observation data for some 400 such equations are available. Their solution by minimum squares may throw a good deal of light on many theories in need of decision. Much work however will be necessary to carry this out..</p>
+<p>Wireless Longitudes.—Reference was made last year to the wireless longitude ares observed in collaboration with the de Filippi Expedition. Subsequently to last year’s report, observations at three more stations, Suget Karaul, Yarkand and Kashgar, were successfully carried out. These three stations are situated beyond the great Karakoram Range, and it was an open question to what extent the mountains would interfere with the signals. The results have shown that the mountains did not form a serious obstacle. The triangulation data obtained by the Expedition are not yet available, so that in no case can plumb line deflections be given at present. The fixing of the longitude of Yarkand and Kashgar in Greenwich terms through the connection with India is of considerable geographical importance. Indo-Russian Connexion.—The results of the Russian observations have now been received. The Russian triangulation starts from a station whose observed latitude and longitude are 40° 37’ and 72° 56’ respectively. The semi-axes of the Bessel spheroid on which the Russian triangulation is computed exceed those of the Everest spheroid by 121 and 6 metres respectively. If the Russian triangulation is applied to the Indian triangulation taking account of this fact, and making the position of Kukhteh and also the azimuth of Sarbloc agree, the resulting value of the latitude of the first Russian station 40° 37’, 72° 56’, exhibits a Southerly deflection of about 9” on the Everest spheroid. On the Clarke-Bessel spheroid this deflection is increased to, 16” Southerly. This is of interest, since it is the first latitude observation in the Himalayas showing a Southerly deflection, and indicating that what may roughly be called the line of Himalayan attraction has been crossed.</p>
+<p>BOTANIOAL SURVEY. 11</p>
+<p>1—BOTANICAL SURVEY MAJOR A. T. GAGE, I.M5., M.A., M.B., B.8c., F.L.S., F.A.8.B.</p>
+<p>Director, Botunicul Survey of India.</p>
+<p><em>Scan pages 71–83 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663727">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p76-1">
+<p>The observations were not made at the Triangulation station but in the plains at the foot of the hills about 2 miles from the station.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. Geology">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. Geology
+</div>
+</div>
+</a>
+<a href="botanical-survey.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. Botanical Survey">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. Botanical Survey
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

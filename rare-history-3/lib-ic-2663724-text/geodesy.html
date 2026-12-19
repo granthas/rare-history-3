@@ -1,0 +1,583 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663724-text/geodesy.html">
+<link rel="prev" href="astronomy.html">
+<link rel="next" href="on-the-geography-of-tibet.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. GEODESY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-geodesy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. GEODESY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-archeological-survey-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / ARCHEOLOGICAL SURVEY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT / BOARD OF SCIENTIFIC ADVICE FOR INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ANNUAL REPORT / OF THE / BOARD OF SCIENTIFIC ADVICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-and-agricultural-chemistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ECONOMIC AND AGRICULTURAL CHEMISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. GEODESY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="geodesy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. GEODESY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 GEODESY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-the-geography-of-tibet.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON THE GEOGRAPHY OF TIBET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Southern India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FOREST PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progress-of-zoology-in-india-during-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE PROGRESS OF ZOOLOGY IN INDIA DURING THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-entomology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AGRICULTURAL ENTOMOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="programme-of-work-of-the-various-scientific-depart.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PROGRAMME OF WORK OF THE VARIOUS SCIENTIFIC DEPART.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departmental-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+Departmental Publications
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 GEODESY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-geodesy">Chapter 4: GEODESY<a class="headerlink" href="#chapter-4-geodesy" title="Permanent link">&para;</a></h1>
+<h2 id="41-geodesy">4.1 GEODESY<a class="headerlink" href="#41-geodesy" title="Permanent link">&para;</a></h2>
+<p>Superintendent of Trigonometrical Surveys.</p>
+<p>The geodetic operations, which are now in progress in India, may be classified as follows :-—</p>
+<p>(i) Principal Triangulation.</p>
+<p>(ii) Levelling Operations.</p>
+<p>(iii) Astronomical Operations.</p>
+<p>(iv) Pendulum Operations.</p>
+<p>(v) Tidal Operations,</p>
+<p>Though these several operations can best be described separately, they are parts of one whole, and they mutually support and supplement one another.</p>
+<p>Principal Triangulation—In 1904 the officer in charge of the topographical survey of Baluchistan asked that a series of Principal Triangulation might be carried westwards from the Indus along the parallel of 29°. Surveys and reconnaissances based on detached triangulations had been previously made in different parts of Baluchistan, and an accurate trunk series was now required to tie them together. To comply with this request the triangulation party of the survey of India was transferred from Eastern Burma and the completion of the Principal Triangulation of Burma has been postponed for the present.</p>
+<p>The parallel of 29° traverses a wider extent of land than any other parallel of latitude. If physical difficulties were the only obstacles to geodetic work, it would be possible now to measure on the earth an arc of parallel embracing 130° of longitude, and stretching from Sanghai to Morocco, Of this arc the Indian triangulation from Burma to Baluchistan has already measured 34°.;</p>
+<p>During the winter of 1904-05 work was started near Kalat, and a double chain of triangles was carried 150 miles to the westward. This chain will be extended during the next few months to the east and connected with the great series of the Indus.</p>
+<p>The primary objects of a fundamental triangulation are to determine accurately the relative positions of the exfreme points in a survey, and to prevent any accumulations of error in the area under survey. In Baluchistan therefore the new triangles are being made as large and as few as possible. Two advantages ensue from this policy: (1) the positions of points can be fixed with the greatest accuracy, for every intermediate station in a chain is a source of additional error: (ii) the Principal Triangulation becomes cheaper and advances more quickly than secondary series of small triangles.</p>
+<p>It is beginning, however, to be recognised that heights when determined over long distances are less reliable, being more adversely affected by the refraction of the atmosphere, than those obtained from short, But this fact is not a sufficient reason for replacing large by small triangles: the gain resulting from a reduction in size is not worth the sacrifice. The problem of refraction is a difficult one, and it may even be found necessary for its solution to have different programmes for horizontal and vertical observations, When the relative horizontal positions of two distant points are being determined, a loss of accuracy is introduced with every intermediate station: when the relative eights of the same two points are being measured, a similar loss of accuracy ensues, but in the latter case it may be more than compensated by the reduced effects of refraction, whereas in the former there is no compensation.</p>
+<p>On April 4th, 1905, the Punjab Himalayas were severely shaken by an earthquake. A chain of trigonometrical stations, one of the permanent and fundamental chains of the survey, rests on the outer ranges of hills and the possibility that some of the markstones have been displaced from their original geographical positions has to be considered.</p>
+<p>To those who are interested in the preservation of these marks for the use of the future the frequent recurrence of earthquakes in Northern India must necessarily cause uneasiness, but investigation shows that there are no real grounds for despair. Before we can accept the retrograde view that accurate triangulation is useless, we must have definite evidence of the actual effects of earthquakes : at present our ideas of the movements caused by earthquakes are based on no complete proof.</p>
+<p>The stations on the hills round Dehra Dun have perhaps a special geodetic value in that they form the northern terminus of the arc of meridian, which Colonel Everest measured from Cape Comorin to the Himalayas. Two years ago Everest’s arc was extended northwards into the mountains over a distance of 35 miles, and that it may eventually connect with a Russian arc in Siberia and reach the shores of the Arctic Ocean is a reasonable expectation.</p>
+<p>It was therefore important that we should determine whether the terminal stations as fixed by Everest had suffered horizontal displacement from the earthquake, and as this could be done near Dehra Dun without expense, several horizontal angles, which had been measured before, were re-observed last summer. Owing partly to the heat and the haze the revisionary observations were not of the highest order of accuracy; and we are consequently unable to tell whether horizontal movements of six inches or less have taken place or not. A comparison of the results however shows (firstly) that no relative displacement of 8 inches has probably occurred near Dehra Dun, and (secondly) that no relative displacement of 12 inches can have occurred.</p>
+<p>Our revisionary work was necessarily local, and we had to be content with determining the extent of relative displacement within the locality tested. It would not have been possible without great expense to.discover whether there had been any general movement of the Himalayas.,</p>
+<p>There were originally erected in India 3,706 trigonometrical stations of the Principal Triangulation:* in 1904 there were 3515 surviving. In spite of measures taken to ensure preservation the average rate of decrease has been of late about four stations per annum. The rivers of northern India, by their constant changes of course, have been very destructive ; encroachments of the sea has washed stations away; the expansion of railways, canals and towns has necessitated the removal of others; and movements of sand in the desert have caused a few to be buried.</p>
+<p>It&lt;ismot possible to state the number of stations which have been<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">1</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">2</a></sup> severe earthquakes have only occurred of late years in certain Sub- Himalayan regions, and having regard to the recent reassuring observations round Dehra Dun, I do not think it probable that the number which have suffered greater disturbances than 8 inches can exceed 40; and an estimate of 40 errs on the side of pessimism.</p>
+<p>After the great earthquake of 1897 we discovered horizontal displacements in Assam of 8 feet and more.* Mr. Oldham was of opinion that these were merely relative displacements in the small area tested, and that the absolute displacement of the whole area would have been found to be considerable if we had commenced our tests outside the disturbed region and worked inwards to the epicentre. But triangulation is a slow and costly operation, and it is not practicable to revise great lengths of it after every earthquake. The small local revisions carried out last summer to test the effects of the earthquake of 1905 were rendered possible by the fact that Dehra Dun is the head-quarters of the trigonometrical survey, and observations can be taken in its vicinity without expense or difficulty. The damage however done at Dehra Dun by the earthquake was small compared to that at Dharmsala, and our proof that the stations round Dehra Dun have not been relatively displaced by 8 inches is no proof that those near Dharmsala have remained equally undisturbed. If moreover we apply Mr. Oldham’s argument to the case of Dehra Dun, we shall have to consider that the whole region may possibly have moved, although the relative positions of local marks have remained unaltered.</p>
+<p>From a topographical point of view a displacement of 8 inches may be disregarded, but one of 10 feet is liable to cause inconvenience and error. If we suppose, for instance, that of the two trigonometrical stations of Hathidar and Lipiana, which are situated in Kangra 16 miles apart, one has been displaced towards the other by ro feet, then the line joining the two would no longer form a suitable base either for the observation of distant snowpeaks, or for a series of minor triangulation for Tibet, although the disturbance might not embarrass plane-tablers surveying the immediate locality. If the displacement<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">3</a></sup></p>
+<p>had occurred in a direction perpendicular to the line joining the two stations, the accepted direction of this line would be in error by 25 seconds: and this is an error that would soon begin to inconvenience triangulators.</p>
+<p>The Shillong Earthquake of 1897 rendered the positions of perhaps 15 stations uncertain, and the Dharmsala Earthquake of 1905 has possibly affected the same number. When in the future these stations come to be utilised, it will be necessary for observers to take the precaution of measuring the angles of two or three of the original triangles by way of a preliminary test.</p>
+<p>We have long since had to introduce such a precaution into levelling operations: the heights of bench-marks when erected on alluvium are liable to vary with age, and when a new line of levels is being started from an old bench-mark it is not safe to accept its original value of height: it is always necessary to relevel to two or three of the old bench-marks in order to test for subsidence. Such a precaution has never hitherto been considered necessary in triangulation, because, although markstones may move vertically in the course of time, as a rule they maintain their horizontal positions, But there have been two severe earthquakes within eight years, and it is necessary now to recog. nise that im certain regions the positions of points will have to be accepted with greater caution in the future than in the past.</p>
+<p>The displacement of the stations of the Principal Triangulation is but one aspect of the general problem of change which a survey has to face. The forms and positions of topographical features are always undergoing change. In certain cases the changes are so rapid that it is hardly possible to make a consistent survey at all: the Indus for instance is constantly eroding its banks, washing away survey and boundary marks, and altering its course perhaps by a mile or more, If the whole river were to be surveyed in one month, the map could be rightly headed “ The course of the river Indus in January 1905,” but to survey different portions at different times, as in practice we have to do, is to give a course to the river which it never actually pursued. During the progress of the present survey of Sind many recently surveyed sheets have been rendered obsolete, almost before they have been published, by the opening of a new system of canals. And these changes are’ going on evetywhere from those that are so local and marked.as to be perceptible to the most casual observer, to those that are so widespread and gradual as to require lengthy revisions of triangulation to reveal them.</p>
+<p>The vertical angles of Everest’s triangulation and his resulting values of height were very inaccurate, The Aortzonta/ angle between two distant stations can be accurately determined, because rays of light in passing through the atmosphere are not refracted laterally. But the measurement of the vertical angle between any point and the observer's horizon is always affected by atmospheric refraction.</p>
+<p>Refraction varies with temperature and is least during the hottest part of the afternoon. When however refraction is least, the object to be observed is invariably blurred and unsteady : and when refraction is greatest and most harmful, the object becomes clear and definite.</p>
+<p>In the days of Everest it was thought advisable to secure good clear signals for observation, and work during the afternoon was avoided because the signals were jumping and difficult to intersect. But heights by vertical angles were continually being found discordant, and discrepancies of 50 feet between two determinations of one height were common,</p>
+<p>In 1850 Sir Andrew Waugh pointed out that if observers would do their best to intersect unsteady signals and would observe in the aifternoons, their values of height would be found of greater accordance and accuracy than if they waited for the signals to be sharp and still. This reform of procedure proved most beneficial ; errors of intersection due to the unsteadiness of the object have been found to be trivial compared to the errors caused by atmospheric refraction, and vertical angles are now always observed between 2 and 4 P.M.</p>
+<p>But a large number of the Principal Trigonometrical heights of India were determined before 1850: they have never been revised and their inaccuracy is a continual source of trouble to topographers,</p>
+<p>It must not be assumed that walues of height observed by Waugh’s method are wholly satisfactory: they are still affected somewhat by refraction, and can seldom be trusted within 6 or 7 feet.</p>
+<p>Errors such as 6 or 7 feet are met with in India where stations have been mutually observed from one another, but in the case of inaccessible snow-peaks the uncertainty is far greater: the air in these cases is rarefied and cold, the rays are of extreme length and traversing a white surface, and no reciprocal observation from the peak to the station in the plains is possible.</p>
+<p>It is felt that endeavours should be made to reduce still further the evil effects of refraction, and an experimental investigation has been commenced at Dehra Dun. It is too early to say whether it will bear fruit, but the results of the Trigonometrical Survey are being compiled and classified in the hope that some useful information may be deduced. -</p>
+<p>In acountry such as England, where the standard maps are on the Sinches 2q *Sinehet scales, it is economical to carry spirit-levelling 1 nile 1 mile of dink co but in India, where the standard map is on the small scale inch sai! SPirit-levelling is more suited at present to furnish a mathematical framework than to fill in interior details of relief. Ifthen we could reduce the probable error of trigonometrical heights, a great service would be rendered to topography.</p>
+<p>It will be understood from what has been said above that vertical displacements caused by an earthquake cannot be measured with aiy accuracy, if the original values of height have been determined by vertical angles. It happens however that the height of Mussoorie -has been determined by spirit-levelling, and the effect of the recent earthquake can thus be ascertained within certain limits and will be discussed below.</p>
+<p>Levelling Operations,—-India has been intersected by lines of spitit-tevelling and numerous circuits have been formed, but the closing errors of the circuits have never yet been distributed. It is inconvenient to continue with the heights of our bench-marks in preliminary values, and endeavours have been made of recent years to accelerate the mathematical adjustment of the net. But before this is undertaken, a certain amount of additional fieldwork has still to be carried out; some of the levelling circuits are at present very large ; some areas, of which the Punjab is one, have not as yet been enclosed ; some tidal stations such as Chittagong: and Porbandar, have not been connected with the het; and some of the of tines thay have to be revised. - It was at one time proposed to postpone the simultaneous reduction of the level net until'the Indian and Burman systenis of levelling had been connected. Theoretically this course would have been correct, but we are anxious to, obtain final values for our spirit-levelled heights at an early date; and in 1903 it was decided to adjust the Indian levelling first and to build that of Burma upon it.</p>
+<p>In Europe and America great revisions of levelling are carried out in order to reduce the closing errors of circuits, but in India the neccessity of extending our levelling over new ground has always been so great that thece have been no opportunities for revision. The amount of revision that will now be necessary, before the adjustment is carried out, depends upon the results furnished in the early stages of revision and cannot be exactly stated beforehand. There has been only one serious error brought to light in India, and that is the discrepancy of 3 feet on the line between Bombay and Madras. If we are to accept the results of the levelling over that line the mean sea level at Madras must be 3 feet higher than that at Bombay: there isn reason to suppose that the sea level ateither place is permanently affected by currents or winds, and we have no alternative but to assume that the discrepancy of 3 feet is an accumulation of error in the levelling observations. The length of the line is 790 miles, and the error accumulated is at the rate of o004 foot per mile. The Ordnance Survey allows an error of oor foot per mile over short secondary lines, but as the accumulation of error over long primary lines should increase with the square root of the distance, the discrepancy at Madras is too large to be passed. Itis now believed that the error must have been generated in the 200 miles between Gooty and Gulburga, and it is proposed to revise this section at an early date: if the error can be located, no further revision between Bombay and Madras will be needed.</p>
+<p>During the winter of 1904-05 the levelling detachment of the Survey was employed in carrying a line of levels along the east bank of the Indus in Sind. The detachment returned to Dehra Dun in May and, under ordinary circumstances, would have been employed at once in reducing their fieldwork and compiling their results.</p>
+<p>But on April 4th, 1905, Dehra Dun and Mussooree had beenshaken by the earthquake, and the levelling detachment was accordingly directed to relevel the line connecting thetwo places. This short line had been levelled over during the previous year, in order to furnish us with a means of testing the influence of atmospheric refraction on vertical angles observed between the hills and the plains.</p>
+<p>In May 1904 the trigonometrical station at Mussooree was found by levelling to be 4,706 feet 10 inches higher than the station near the Survey Office at Dehra Dun. In May 1905 the difference of height was found to be 4706 feet 44 inches. It would therefore appear that the Mussooree range has subsided 5} inches with regard to Dehra Dun.</p>
+<p>When the results were first tabulated, it was perceived that the amount of subsidence increased gradually as the levellers ascended the range. This gave rise to a suspicion that the lengths of the levelling staves may have been in error.</p>
+<p>During the first 6 miles the ascent is 694 feet or 116 feet per mile, and in the last 12 miles it is 4,013 feet, or 334 feet per mile. A levelling staff being 10 feet long, and the difference of height being 4,707 feet, there were contained in the total rise 471 lengths of staff, If then the 1ofoot staves had been o'oo1 foot too long, our unit of measurement would have been slightly in error, our measured heights would all have been given too small and the deficiency accumulated at Mussooree would have been 0°471 of a foot, or about 54 inches.</p>
+<p>Four different staves are however in daily use, and these are periodically compared in the field against a to foot steel standard and corrections for each deduced. An examination of the results of the comparisons showed that the apparent subsidence of Mussooree could not be attributed to errors in the adopted lengths of the four staves.</p>
+<p>The steel standard, against which they were compared, was then suspected, and this was subjected to rigorous tests under comparing microscopes at Dehra Dun, Its length, as now determined, accorded with the value previously obtained, and it became clear that the observed change in the height of Mussooree above Dehra Dun between 1904 and 1905 could tot be attributed to any error in the adopted length of the standard of reference.</p>
+<p>During the process of levelling the level is always erected midway between two staves, and at each station the observer by reading the staves through the telescope deduces the difference in height between the two points on which the staves are standing. Under ordinary circumstances there is no reason to fear accumulation of error. But when the line followed is constantly rising, as between Dehra Dun and Mussooree, the rays of light from the telescope to the higher staff pass always nearer the ground and are more likely to be disturbed by radiation than the rays to the lower staff: this fact introduces an uncertainty, which continues to exist whether we work up or downthe hill, and which we endeavour to minimise by stopping work during the heat of the day. We are not, it is true, di-cussing now the absolute value of the height of Mussooree. The levelling observations of both 1g04 and 1905 were takenin the month of May under similar atmospheric conditions, and we are only attempting to account for the difference of 5} inches which appearel between the value obtained in May 1go4 and that of May 1905. Nevertheless it hasto be recognised that an uncertainty does exist ; it was the examination of this question that really revealed how little was known of the degree of accuracy of a line of levels on a steep slope. It is at times extremely difficult to obtain a definite numerical idea of the probable and possible errors which are accumulating in a lengthy survey operation, but a knowledge of these errors is essential before we can discuss the meaning of an actual discrepancy observed, In the levelling operations carried over the plains and peninsula of India no error approaching 54 inches in 18 miles has been met with,* and if by further levelling inthe coming cold months we reproduce the same value of height for Mussooree as was last obtained during the heat of May, we shall then perhaps be justified in assuming that no exceptional error has been accumulated during the work, and that the difference observed of 54 inches is due to a real change.</p>
+<p>Astronomical Operations,—The Principal Triangulation becomes of service to topography from the date of observation, but it is not<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">4</a></sup> of geodetic use, until astronomical observations have been taken at certain of its stations.</p>
+<p>The astronomical tests are required —</p>
+<p>(1stly) to determine whether errors imperceptible in themselves are not tending to accumulate in long lengths of triangulation;</p>
+<p>(andly) to show whether the triangulation is being projected upon a spheroid that conforms closely to the actual figure of the Earth.</p>
+<p>(grdly) to indicate the direction of gravity at the station of observation, and the incliration to the mathematical horizon assumed under the influence of gravity by the levels of the astronomical instrument. Astronomical observations were originally introduced to provide a foundation of fixed points for topography, but they were found insufficiently accurate for the “purpose, owing to the fact that the force of gtavity does not always act in the direction of the normal to the Earth’s mathematical surface. At first sight, then, it seems peculiar that the astronomical method, which had to be discarded in favour of the triangulation, should now be utilised to check the accuracy of the latter. The explanation of the apparent anomaly is that the error of astrunomical work remains constant, whilst the error of triangulation accumulates with the distance travelled, and that although the true distance and direction of Lucknow from Agra may be more accurately determined by triangulation, the distance and direction of Mandalay from Karachi can be best deduced from star observations.</p>
+<p>Of recent years astronomical observations have been systematically taken with the object of determining the effects of the Himalaya mountains on the plumb-line. These observations brought to light the extraordinary facts that a flat, narrow zone of the Earth's crust, surrounding the Himalayas on the side of India, is extremely deficient in density, and that, to the immediate south, a second and parallel zone exists throughout which the density of the Earth’s crust is abnormally great. From astronomical determinations alone we were not able to measure the exact deficiency or excess of matter underlying any partjcular station ; but this will now be rendered possible by the pendulum observations, In 1904 Captain Cowie, R.E., accompanied the Tibet Mission to Lhasa, and on his return was occupied for some weeks in compiling maps of Tibet. His topographical duties lasting till December, he was not able in 1904-05 to undertake afull astronomical programme. He was therefore directed to observe four latitudes in South Burma, which were required by the Director of the International Geodetic Association, and one azimuth at Chittagong, which was badly wanted for an investigation of the errors of triangulation.</p>
+<p>A new determination of the figure of the Earth is now being made at Potsdam, and two of the Indian measurements are being utilised, vis., the arc of meridian from Cape Comorin to Dehra Dun and the arc of parallel from Karachito Moulmein. The Indian are of parallel starts from a point near the telegraph office at Karachi and ends at a point near the old Artillery Mess at Moulmein: the distance in feet has been measured by triangulation and the difference of longitude has been determined astronomically.</p>
+<p>The triangulation that has been carried west of Karachi into Baluchistan, and that which has been taken east of Moulmein, increase the measured length of the Indian arc, but they will not be of use in determinations of the Earth's dimensions and shape, until they have been supplemented by astronomical observations.</p>
+<p>The arc between Karachi and Moulmein is now complete, Captain Cowie’s observations in Burma having supplied the data that were wanting.</p>
+<p>The latitude of Moulmein has been given as follows:—</p>
+<p>As calculated through “</p>
+<p>10° ay’ 54°62"</p>
+<p>triangulation.</p>
+<p>As observed from the stars</p>
+<p>16° 30" 2°97"</p>
+<p>by Captain Cowie,</p>
+<p>The astronomical value exceeds tne calculated 8°35"</p>
+<p>value by</p>
+<p>This discrepancy of 8°35” is due to three different causes: firstly, the deflection of gravity at Moulmein has rendered the astronomical value too large ; secondly, the triangulation in its journey across India and Burma has slowly deviated southwards from the correct course, and has consequently placed Moulmein on the earth too far south in latitude by afew seconds; thirdly, the triangulation has been projected on too small a spberiod, and has been consequently extended over too large a proportion of the Earth’s circumference.</p>
+<p>It would have been better in many ways if we could have ended the arc of parallel in Upper Burma near the latitude of Karachi. Moulmein is so far south of Karachi that the arc becomes technically an oblique arc : when longitude observations have been taken in Upper Burma this defect will disappear.</p>
+<p>The azimuth which Captain Cowie observed near Chittagong formed part of a scheme for determining the error in direction which the triangulation has gradually accumulated throughout itslength. An investigation of this error has been carried out at Dehra Dun during the summer of 1905, and the result will be shortly published in a volume on Geodesy.</p>
+<p>The error of direction that has been generated in the Indian triangulation is always of the same kind: it is too small to be perceptible in short distances, but its accumulation seems to be steady and persistent, As we move from Karachi to Moulmein the triangulation tends to deviate to the south, and as we move from Peshawar to Cape Comorin it tends to deviate to the west : the deviation is always clockwise. When an error is very persistent, it is natural to suspect the existence of a definite cause, and we have endeavoured to examine, but so far without success, whether the deformations of the level surface in India would tend to throw the triangulation out of its course. All that can be said is that in this country the level surface does not conform to the spheroid, and that when we project the triangulation on the spheroid we meet with a persistent deviation ; but whether this deviation is caused by the departures of the actual geoid from the assumed spheroid or whether by the accumulation of imperceptible errors of observation, we are not able to state.</p>
+<p>*SNOILVYSdO0 WN INGN3d UO Wodoeu OY} BUljpBuzsnj}! LYVHO</p>
+<p>} — sagan ef neces S i</p>
+<p>OO) MC TAP OPNSeME so precE “ADM R LSF ONT</p>
+<p>Pendulum Operations.—The new pendulum apparatus arrived in India in 1903. It had been previously standardised at Greenwich and Kew, and Major Lenox-Conyngham’s first task in India was to make a Base-Station of Dehra Dun by taking an exhaustive series of observations there. The result he finally obtained was as follows :— dynes</p>
+<p>The force of gravity as observed at Dehra Dun . . 979°063</p>
+<p>The normal force of gravity of any place situated in the latitude and at the elevation of Dehra Dun, according to Helmert’s formula of 1884 _ « 979°186</p>
+<p>Deficiency of the actual force below the normal . . 0'123</p>
+<p>Between thirty and forty years ago Captain Basevi determined the force of gravity at a few stations in India of which Dehra Dun was one. When Major Lenox-Conyngham had completed his observations of 1903, he found that his result was considerably larger than Basévi's, and he proceeded in consequence to visit three other of Basevi's stations At each of these he met with a similar disagreement, his value always exceeding Basevi’s. Professor Helmert, Director of the International Geodetic Association, had predicted that these differences would appear, and had given his reasons for believing that all Basevi’s values were too small. The deficiencies in the latter are due to the fact that in Basevi’s days there were no means of measuring or allowing for the swing of the pendulum’s stand. When a pendulum hanging from a stand is set in motion, the friction at the points of suspension causes the stand to swing also. Informer years observers endeavoured to remedy this evil by making their stands heavy and rigid, but it is now known that such expedients are ineffectual: masonry pillars and iron frames are equally liable to be set swinging, if an oscillating pendulum is in contact with them. By a recent invention it is possible to measure the oscillations of the stand and to allow for them in calculating the true time of observation of a pendulum. The oscillation of the stand and pillar has the effect of retarding the vibrations of the suspended pendulum, and the intensity of the force of gravity being directly deducible from the observed time of vibration is given too small. Thus it has come about that the observations oi 1904 have shown those of 1866 to be incorrect.</p>
+<p>The pendulum station of the old series which attracted most attention was that of Moré. This station situated on a plateau in the Western Himalayas at an elevation of 15,400 feet was included in the original programme at the request of the late Sir George Stokes. Basevi's observations indicated that at Moré the actual intensity of the force of gravity was 0°518 in defect of the value which geodesists had predicted from theory.</p>
+<p>This extraordinary result could only be explained on the hypothesis that there was a deficiency of matter underlying Moré equivalent to 14,700 feet of the mountain mass. The visible excess of rock standing above the sea level at Moré being 15,400 feet, and the hidden deficiency being equivalent to 14,700 feet, the actual excess of mass in the Earth’s crust under this high Himalayan plateau was according to Basevi’s result only 700 feet.</p>
+<p>It was partly owing to this observation that the Himalayas were supposed to be “compensated,” and that the idea was formed that the great masses which we see towering above the horizon are more apparent than real. Archdeacon Pratt, whose mathematical knowledge was for so many years of service to the Survey of India, was the author of the celebrated theory that the amount of matter in all parts of the Earth’s crust is the same, or, to use his own words, “ that in the land “ portions of the Earth’s surface there is a deficiency of matter below the “ sea level approximately equal to the amount of matter above it; and “ that below ocean beds there is an excess of matter approximately equal “to the deficiency of matter in the ocean as compared with rocks.”</p>
+<p>Whether this theory will be generally confirmed by future pendulum observations it is too early to say; but recent investigations in India, both of the plumb-line and the pendulum, have shown that the original data on which it was based are untrustworthy, and that it is certainly not true of every mountain locality,</p>
+<p>Before Basevi left Dehra Dun for Moré he discarded the heavy stand which he had previously employed, and substituted a lighter one of his own design. The swing of the latter, it is thought, must have been more serious than that of the former, and his result at Moré is consequently regarded as more affected by error than that at Dehra Dun,</p>
+<p>The defect of 0°123 in the force of gravity at Dehra Dun (which has now, we believe, been correctly determined by Lenox-Conyngham) corresponds to a deficiency in the subjacent strata equivalent to 3,500 feet of Himalayan rock: that is to say, if the crust of the earth were made homogeneous, Dehra Dun instead of being at a height of 2,200 feet above sea level would be 1,300 feet below it.</p>
+<p>In 1904-05 Lenox-Conyngham took pendulum observations along a line extending from Cuttack in Orissa across the Ganges Valley to Darjeeling and the hills to the north.* He again found a deep deficiency at the foot of the Himalayas. His pendulum station at Siliguri is similar to that of Dehra Dun in being within a few miles of the foot of the hills, There is however this difference that the height of Siliguri above sea level is only 400 feet. The theoretical and observed values of gravity were here found to be</p>
+<p>The normal or theoretical force =, * ‘ + 979°049</p>
+<p>The force of gravity as observed at Siliguri . ‘ + 978918</p>
+<p>Deficiency of the actual force below the normal . + OfI3t This deficiency is even larger than that at Dehra Dun: it indicates that 3,700 feet of rock are absent from the crust at Siliguri, so that in an homogeneous section Siliguri would be situated 3,300 feet below sea level. When we ascend from the plains to the outer hills, we find that the deficiencies of gravity tend to remain constant. At Mussooree, a station on the outer range of the Himalayas, the defect is similar to that at Dehra Dun but not quite so great; Mussooree is 6,900 feet above sea level, and this apparent excess of rock is compensated to the extent only of one-half. The deficiency of gravity observed at Darjeeling in the hills north of Siliguri is 0'143. This last result differs but slightly from that obtained at Siliguri, Darjeeling is 7,000 feet higher than Siliguri, and this great excess of rock which rises so abruptly from the plains is not<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">5</a></sup> accompanied by any increase in the compensating deficiencies of the underlying strata.</p>
+<p>The highest station visited by Major Lenox-Conyngham was Sandakphu, a point 35 miles from Darjeeling and 11,8v0 feet high: at this place gravity was found to be 0149 in defect. This is a very different result from that obtained at Moré: it shows that the height of Sandakphu, would still be about 7,600 feet if all its underlying strata were condensed to normal density.</p>
+<p>To the south of the great dip which has been found to exist along the foot of the mountains a considerable excess of mass has been discovered. From Siliguri southwards and from Dehra Dun southwards the deficiency in the force of gravity is observed slowly to disappear: 110 miles south of Siliguri, and 200 miles south of Dehra Dun the force of gravity is in excess.</p>
+<p>The lines of pendulum stations that run south from Siliguri and Dehra Dun traverse the flat alluvium of the Ganges Valley, and there is nothing at the surface to indicate that the amount of matter in the crust is slowly increasing with the distance from the Himalayas.</p>
+<p>It may be questioned whether the existence of alluvium tends in any way to decrease the intensity of the force of gravity: superficial alluyium is somewhat lighter than rock, but even at moderate depths the difference in their densities disappears. In the centre of the Ganges Valley, where the alluvium is presumably deepest, gravity is not in defect: it is along the northern edge of the alluvium that the maximum deficiencies of gravity have been discovered. The number of results that are at present available for discussion are too few to justify any theory of Himalayan structure being formulated. All that we are now able to say is that the outer ranges of the Himalayas are partially but by no means completely compensated: that there is a great deficiency of matter at the foot of the hills, and that further south the deficiency disappears and gives place to an excess,; ‘As'to the constitution of the higher Himalayan ranges and plateaux we know nothing; nor have we any idea as to whether the lesser ranges of India, the Nilgitis, the Aravallis, the Vindhyas, and the Ghauts are compensated or nof.”</p>
+<p>In February 1905 Professor Hecker, of Potsdam, joined Major Lenox-Conyngham’s camp in Bengal: this officer had been deputed by the International Geodetic Association to observe the force of gravity over the great oceans. In the course of his work he reached Calcutta, and took the opportunity to compare his pendulums with those in use in India. Professor Hecker and Major Lenox-Conyngham observed their pendulums simultaneously on several days at Jalpaiguri: their co-operation has furnished us with the means of making a valuable comparison between the Indian pendulums and the Potsdam Standard. Tidal Operations.—Throughout the past year tidal observations have been taken at the nine following observatories :—Aden ; Karachi; Okha, in the Gulf of Cutch; Bombay (Apollo Bandar); Bombay (Prince’s Dock) ; Madras; Kidderpore ; Rangoon; Port Blair.</p>
+<p>Of these Kidderpore and Rangoon are riverain stations, Okha is a gulf station, and the remainder are open-coast stations.</p>
+<p>The total number of Indian tidal observatories which have been in operation at one time or another, and for which predictions are now annually calculated, is 42. Of these 33 have now been closed. It is not easy to tell whether our predictions for all the closed observatories are continuing to be satisfactory or not: at four ports only are predictions tested, and the method of testing is by means of graduated tide-poles which afford no reliable criterion. Of recent years the tests applied at Moulmein have not been considered sufficiently accurate and the ‘re-opening of the observatory is under consideration. The times and heights of high and low water are largely influenced by the configuration of the coast, and at ports situated like Moulmein, near the mouths of large rivers, the movements of shoals interfere with accuracy of prediction if the data employed are old.</p>
+<p>In former years the calculations of the predictions were postponed until the most recent observations were to hand, but under that system the published tide tables were frequently not ready in time: in 1903 the plan was adopted of calculating predictions three years in advance, and the data for the tide tables of 1907 have been already despatched to the Director of the National Physical Laboratory, Teddington, whilst those for 1908 are almost complete.</p>
+<p>A tidal observatory was first erected at Okha, in the Gulf of Cutch, in 1874 at the instance of geologists, who desired to ascertain whether the land was subsiding or not. When sufficient observations had been taken to furnish a reliable value of mean sea level fora datum, the observatory was closed. It was re-opened in 1904, and will be again closed down when’a further complete year’s observations have been recorded.</p>
+<p>A line of levels will then be carried from the observatory to some old bench-marks, erected at different distances from the coast, and the data thus obtained will be sufficient to determine whether the height of the land above mean sea level is different to what it was 30 years ago.</p>
+<p>At the suggestion of Professor Darwin and Professor Helmert the Malay Peninsula was reconnoitred in 1904 by Mr, H. G. Shaw. !t was hoped that a suitable site for a tidal observatory might be discovered on each side of the peninsula. The object of the scheme was to test by means of a line of levels carried across the peninsula from one tidal observatory to the other whether the mean level of the ocean was the same on both sides. Mr. Shaw could however find no suitable place for a tidal station; numerous islands exist which impede the progress of the tidal waves, as they approach the coasts; the fore-shores are shelving: between high and low water the sea recedes to a great. distance ; and the only villages where tidal observers could live are situated on narrow creeks, in which the mean level of the water differs from the mean level of the ocean; the scheme has had conse-, quently to be abandoned. The observations at Suez and Perim taken between 1897 and 1903 showed that in some ways the tides of the Red Sea were peculiar and abnormal, and Professor Darwin has suggested that an intermediate tidal station at Suakim would be valuable. The present inaccessibility of Suakim renders the erection and annual inspection of a tidal observatory somewhat difficult to arrange for. If Suakim were connected by railway with Cairo the difficulty would disappear, but it is at present doubtful whether the railway that has been projected will not avoid Suakim altogether and join the Red Sea further north. It is therefore not considered advisable to formulate any tidal scheme until the terminus of the railway has been selected.</p>
+<p>ON THE GEOGRAPHY OF TIBET. LIEUT.-COLONEL S. G. BURRARD, R.E., F.R.S. Within the last few years large areas of the Earth's land-</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0066.jpg" alt="Page 66 of the scan: a picture, a plate or a page with little text." loading="lazy" width="649" height="1025">
+<figcaption><strong>Scan page 66.</strong> Page 66 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 53–73 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663724">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p55-1">
+<p>displaced: by earthquakes from their original positions ; but seeing tha&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>On an avetage one station in every 450 square miles.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>The revisions in Assam were made with a small instrument and the displacements were measured only to the nearest two feet: wide Report on the Trigonometrical Results of the Earthquake in Assam, 188, paragraph 7.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>The great error between Bombay and Madras may have been partly generated in the steep ascent of the Ghauts on the Bombay-Poom section, but the weight of the evidence is against this view.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>The values of the intensity of the force of gravity as determined in 1904-05 have not as yet been finally computed; the values given in this report must therefore be regarded as preliminary,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="astronomy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. ASTRONOMY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. ASTRONOMY
+</div>
+</div>
+</a>
+<a href="on-the-geography-of-tibet.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. ON THE GEOGRAPHY OF TIBET">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. ON THE GEOGRAPHY OF TIBET
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,873 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2668960-text/text.html">
+<link rel="prev" href="appendix-d.html">
+<link rel="next" href="../lib-ic-2674230-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-e" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Archaeological Survey of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-archaeological-survey-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT OF THE ARCHAEOLOGICAL SURVEY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-director-general-of-archeology-for-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report of the Director-General of Archeology for the year 1913-14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-e" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-e" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-e">APPENDIX E<a class="headerlink" href="#appendix-e" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 54–54 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Archaeological_Survey_of_I.../nid=2668960">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>of the coin catalogue. Por this purpose he examined about six thousand coins, out of which ingore than two thousand five hundred were chosen for publication, The selected coins are classified under twelve heads; namely :—(1) North-Eastern Frontier; (2) Mysore; (3) South India ; (4) Nizam of<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">1</a></sup></p>
+<p>Aprenpix E—conceld. ((f) Coins.—Altogether 205 coins were added to the cabmet during the year :—5 gold, 15) silver, 2 Billon, and 19 copper. Three gold coins were purchased from a Muhammadan dealer in Caloutta ; the rest were donations, Coins were received from the Governments of Bombay (through Honorary Correspondents of the Archwological Department.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">2</a></sup></p>
+<p>List of Public Institutions, Libraries, etc., to which copies of Archeological Survey Reports are regularly supplied.</p>
+<p>L—COUNTRIES OUTSIDE INDIA.</p>
+<p>Usrren Etyovou.</p>
+<p>nee Library, St. James's Square, London, Aberdeen University Library, Aberdeen. Royal Library, Windsor Castle, Berks,</p>
+<p>London University Library, Imperial Institute, Birmingham University Library.</p>
+<p>London, 5.W. Rendall Library, Cambridge.</p>
+<p>National Art Library, South Kensington Cambridge University Library, Cambridge.</p>
+<p>Museum, London. National Library of Treland, Leinster House,</p>
+<p>Royal Academy of Arts, Burlington House, Kildare Street, Dublin.</p>
+<p>Piccadilly, London, W. Royal Irish Academy, 19, Dawson Street,</p>
+<p>Royal Anthropological Institute of Great iaritain and Ireland, 60, Great uasell Street, ublin. Trinity College Library, Dublin,</p>
+<p>London, WC.</p>
+<p>Royal Asiatic Society, 22, Albumarle Street, Advocates’ Library, Edinburgh.</p>
+<p>London, W. University Library, Edinburgh.</p>
+<p>Royal Coloninl Institute,</p>
+<p>Northumberland</p>
+<p>Aeoue London, W.C. Royal Society, Edinburgh. Royal Seottish Museum, Roane Ser</p>
+<p>Royal Institute of British Architects, 9, Conduit i iqnuries of Scotland, Natio spaces of Antiquities, Queen Street, Edin-</p>
+<p>Street, Hanover Square, London, W</p>
+<p>Boy Society, Burlington House, Piccadilly, burgh.</p>
+<p>ndon, W. Glasgow University Library, Glasgow.</p>
+<p>Society of Antiquaries of London, Burlington</p>
+<p>Tlous, Piccadilly, London, W. British Museum Library, Great Russell Street, Bloomsbury, London, W.C.</p>
+<p>Society for the Protection of Ancient Buildings, Folklore Society, 11, Old Square, Lincoln’s Inn,</p>
+<p>10, Buckingham Street, Adelphi, London, London, W.C. India Olfice Library, London, s.W,</p>
+<p>Society for the Promotion of Hellenic Studies,</p>
+<p>London, Imperial Institute, London, 5.W.</p>
+<p>Bodleian Library, Oxford_ \: : j he Library of the Oriental Department of t “British Museum, London, W.C.</p>
+<p>Indian Institute, Oxford,</p>
+<p>France.</p>
+<p>Institut Ethnographique International de Paris, Bibliothéque Nationale, Paris. '</p>
+<p>28, Rue Bonaparte, Puris. Bibliothéque J. Doucet, 19, Rue Spontim,</p>
+<p>Musée Guimet, 7, Plaor d’Itna, Paris. Paris.</p>
+<p>Revne Archéologique, 28, Rue Bonaparte, Directeur Général de Union Coloniale</p>
+<p>Paris. Francaise, 44, Chanssée d’Antin, Paris,</p>
+<p>Société Asintique, 1, Rue de Seine, Paris, Lifcole spéciale dee Langues Orientales</p>
+<p>Université de Lyons. Vivantes, aris. Institut de France, Paris.</p>
+<p>Iratt.</p>
+<p>Biblictess, Nazionale, Vittorio Emanuele, Rome, R. Biblioteca Nazionale, Centrale di Firenze,</p>
+<p>British School at Rome, Palazza Odescalchi, Italy.</p>
+<p>Piazza S. S. Apostoli, Rome. Societfé Asiatiea Italiana, Firenze, Its iy. Amerivan School of Classical Studies at Rome.</p>
+<p>ILouayp. foninklijke Akademie van Wetenschappen Koninklijk Tnstitnt van Nederlandsch (nde, te Amsterdam, Holland. The Hague, Holland.</p>
+<p>Ruesta.</p>
+<p>Imperial Academy of Sciences (for the Asiatic Museum), Petrograd, Russia.</p>
+<p>Dexuarx, National Museum, Copenhagen, Denmark. Royal Library, Copeuhagen, Denmark.</p>
+<p>Bena,</p>
+<p>Academie Royale d’Archéologie de Belgique, Anvers.</p>
+<p>Swepes,</p>
+<p>University Library, Upsula, Sweden,</p>
+<p>Norway.</p>
+<p>University Library, Christiania.</p>
+<p>GREECE Britieh School at Athena, Greece. La Société Archéologique d’Athtnes, Athens.</p>
+<p>Japan,</p>
+<p>President, Asiatic Society of Japan, Tokio.</p>
+<p>Cua,</p>
+<p>North China Branch of the Royal Asiatic Society, Shanghai.</p>
+<p>AMERIOS, Field Museum of Natural History, Chicago, American Philosophical Society, Philadelphia. U.S. A, Secretary, National Museum, Washineton American Oriental Society, a Bishop Street, U. BOA. =i New Haven, Conn., U. 5, Smithsonian Institution, Washington, D. C<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">3</a></sup></p>
+<p>iii</p>
+<p>Fourtos Conowtes, Batayiaasch Genootechap van Kunsten en</p>
+<p>L’Evole Frangaise d’Eatrame Oriont, Hanoi, Wetenschappen, Batavia.</p>
+<p>Indo-Chine, LInstitut Francuis d’Archéologie Orientale</p>
+<p>Ethnological Survey for the Philippino Islande, du Caire, Cairo, Eeypt.</p>
+<p>Departinent of Interior, Munila. Musanm of Arabic Art, Cairo, Egypt.</p>
+<p>IL—INDIA,</p>
+<p>(1) Impeniat. ‘Central Library, Army Headquarters, Simla.</p>
+<p>Imperial Bibrary, Caloutta. Department of Education Library, Delhi.</p>
+<p>Indian Museum, Caleutta,</p>
+<p>(2) Provincial</p>
+<p>Manas,</p>
+<p>Noble College, Masulipatam, The Government College, Kumbakonam. Christian College Library, Madras.</p>
+<p>The Sanskrit College, Mylapora. Government Central Museum, Madras.</p>
+<p>The Government College, Rajahmundry, Pachaiyappa’s College, Madras.</p>
+<p>\~ oes College, Saidapot, Chingloput Presidency Collegv, Madras.</p>
+<p>St. Joseph's College, Trichinopoly. Public Library, “Madras.</p>
+<p>5. P. G. College, - School of Art, Madras.</p>
+<p>Maharajah's College, Trivandrum, Secretariat Library, Fort St. George. University Library, Madras.</p>
+<p>The Sanskrit College, Tirnvadi.</p>
+<p>Maharjah’s College, Virianagram. St. Aloysius College, Mangalore.</p>
+<p>Homnay.</p>
+<p>School of Art, Bombay, AFujarat College, Ahmedabad.</p>
+<p>University Library, Bombay. Bombay Branch of the Royal Asiatic Society, Town Hall, Bombay:</p>
+<p>Wilson College, Bombay. Elphinstone Colloge, Bombay.</p>
+<p>The College of Science, Poona, Prince of Wales Museum, Bombay.</p>
+<p>Decean College, Poona. St. Xavier's College, Bombay.</p>
+<p>Fergusson Collego, Poona. Secretariat Library, Bombay.</p>
+<p>Bexoat.</p>
+<p>Chaitanya Library, 4-1, Beadon Street, Wesleyan Mission College, Bankura</p>
+<p>Calentta. Barisal Public Library, Barisal.</p>
+<p>Church Mission Society, Calentta, Burdwan Raj Public Library, Burdwan.</p>
+<p>Ecovomic Museum, Caleutia, Asiatic Society of Bengal, 57, Park Street,</p>
+<p>Oya Gin Present, Kidderpore Calcutta. Bangabasi College, Calcutta.</p>
+<p>Goethals’ Indian Library, 30, Park Strest, Bengal Chamber of Commerce, Calcutta.</p>
+<p>Calentta. Bangiya Sahitya Parishad Sabha, Calcutta.</p>
+<p>Government School of Art, Calentta. Bethune College, Calentta.</p>
+<p>Library of the United Service Club, Caleutta</p>
+<p>L. M. 5. College, Bhowanipur, Calentta. Coloutta Historical Society, Calcutta.</p>
+<p>Mahabodhi Society, Naniapooker</p>
+<p>Caloctie, Tane. Caleutta University Institute, College Square, Caleutia,</p>
+<p>Beseat—conde. Metropolitan Instiimtion, Caloutta,</p>
+<p>Dacea College, Presidency College Library, 1, College Square,</p>
+<p>Northbrook Hall Library, Dacca. Calcutta.</p>
+<p>Provincial Library, Dacea. Sanskrit College Library, 1, College Square,</p>
+<p>Jugannath College, Dacca, Calcutta.</p>
+<p>Krishnagar College, Krishnagar. Scottish Churehes College, Calcutta.</p>
+<p>Daulatpur Hindu Academy, Khulna. Secretariat Library, Writers’ Buildings,</p>
+<p>Midnapur College, Midnapore. Calontta.</p>
+<p>Narail Victoria College, Narail, University Library, The Senate House,</p>
+<p>Rajehahi College, Rajshali. Calentta,</p>
+<p>Varendra Research Society, Rajshahi. Hooghly College, Chinsura.</p>
+<p>Serampore College, Serampore, Chittagong College.</p>
+<p>Civil Engineering College, Sibpur. Beer Chandra Public Library at Comilla.<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup></p>
+<p>Norru-West Fronrign Paovixce.</p>
+<p>Secretariat Library, Peshawar, Peshawar Museum, Peshawar.</p>
+<p>Buema,</p>
+<p>Cedi Yengana Association Library, Shwe Dagon Myanma Awha Club, Kyaiklat, Pyapon</p>
+<p>Pagoda, Ranguon. District.</p>
+<p>Phayre Museum, Rangoon. Mandalay Public Library, Mandalay.</p>
+<p>Rangoon College, Rangoon. Buddhist Library, Nathinggyaung, Bassin</p>
+<p>Rangoon Literary Socicty, Rangoon, District. Buddhist Propaganda Society, Pegu.</p>
+<p>Secretariat Library, Rangoon, Young Men’s Buddhist Association, Pegu,</p>
+<p>Soolay Pagoda Library, Rangoon. Baptist College, Rangoon,</p>
+<p>Teachers’ Institute, Rangoon. Bernard Free Library, Rangoon.</p>
+<p>Young Men’s Buddhist Association, Rangoon.</p>
+<p>Office of Trustees of the Shwe Dagon Pagoda, Burma Research Society, Rangoon.</p>
+<p>Rangoon,</p>
+<p>ASseAM,</p>
+<p>Government Library, Shillong. Cotton Library, Dhubri.</p>
+<p>Secreturiut Library, Shillong. Cotton College, Ganhati.</p>
+<p>Victoria Jubilee Library, Texpar. Curzon Hall Library, Gauhati.</p>
+<p>Cextaat Provinces.</p>
+<p>Morris College, Nagpur. Public Library of Amracti Town.</p>
+<p>Museum Library, Nagpur. High School Committee, Bulaghat.</p>
+<p>Secretariat: Library, Nagpur. Government College, Tubbulpore.</p>
+<p>Victoria Technical Institute Library, Nagpur. Training College, Jubbulpore,</p>
+<p>Public Library, Saugor. Jagannath High School, Mandla.</p>
+<p>Victoria Library, Seoni. Hislop College, Nagpur.</p>
+<p>Coors.</p>
+<p>The Chief Commissioner of Coorg’s Library, Bangalore.</p>
+<p>(3) Native Staves.</p>
+<p>Mysore. Central College, Bangalore.</p>
+<p>Indian Institute of Science, Bangalore.</p>
+<p>Maharaja’s College, Mysore.</p>
+<p>Hyderabad.</p>
+<p>The Resident’s Library, Hyderabad.</p>
+<p>(rwaltor.</p>
+<p>Gwalior Durbar Library, Gwalior.</p>
+<p>Central India.</p>
+<p>Office of the Public Works Secretary to the Dhar Museum Library, Dhar.</p>
+<p>Agent to the Governor-General, Central Library of the Agent to the Governor-General,</p>
+<p>India. Indore.</p>
+<p>Rajkumar College, Indore. WEST WALL OF MOSQUE SHOWING DOUBLE PLINTH, QuTn: DELHI: LatT-Ki-Masii0 Hissar:</p>
+<p>AFTER EXCAVATION,</p>
+<p>ENERAL</p>
+<p>VIEW (#) Dent: Purana Qita: VIEW OF SHER MANDAL AND MODERN HOUSES</p>
+<p>AROCNDE NEFORE DEMOLITION, i) CoamPpavaT: BALESVARA TEMPLE. TRIBAL O4¢(] UVPOED \: LVAVUV MG] Wa Ve Ww] VAVAS WV ARASY (a) CHHINDWARA: GENERAL VIEW OF DEoGARH Fort. (6) Akora: GENERAL VIEW OF BALAPUR FORT FROM NORTH. VRIVSIS) RO TVET AV) AG AMA TVS) ha tm — {SORE Me Ge ines a ey BASSEIN Fort: St. Pacws cHvirecn, FRONT VIEW, Bermastion: Bint Masi, a) Basses Four: St. Paris cavacnh From S E ete</p>
+<p>I Fugarun: ASAT MAHAL FROM NE at ee Ts ah aire: (2) Bapamt: BHUTANATH TEMPLE FROM N.W.</p>
+<p>(b) ArnoLte: TEMPLE 14 FROM S.E. o))©6OPATTADAKAL: PAPNATH TEMPLE From 5. E. ee es ee ee et (fs PATTADAKAL: VIRCPAKSHA TEMPLE From &amp;. W.</p>
+<p>a) Mupantprn¢: CHANDIKANATH JAIN TEMPLE FROM 5 E. (hb) Mupaninnt: MASasTaMiHaA IN rRoNT OF CHANDRANATH JAIN TEMPLE (a) Katkat: Coatunwunua Jams TEMFLE From 5.W. '))6 6 BeLTANG ADI: JAwmaALAKAD Heck Fort From FAs</p>
+<p>, 9 nit rile rh I oP aa =" ie</p>
+<p>PATOTHAMYA</p>
+<p>PAGODA,</p>
+<p>PAGAN,</p>
+<p>THE SAME: BACK VIEW. BRONZE FIGURE OF BUDDHA FROM PATOTHAMYA PAGODA: FRONT VIEW.</p>
+<p>1&amp; printed at the Offices of the Survey of Lodia, Calcutta, 61.</p>
+<p>DHARMARAJIKA moO Feat PLAN OF EXCAVATIONS AT DEARyARAIIICA Ss</p>
+<p>A TUPA.</p>
+<p>a , fec™</p>
+<p>‘A MOOT + AVANT ‘(T MoOTg :dVMUIS Vd LS VUICVUVNUVHC, a0 Adds ISvo »)</p>
+<p>1 ‘id SVdOL9 + Vd. VUICVUVNUVHCT Bee an ne a pp met ae ‘a 4 i - 4 = = a \: oes ie ed</p>
+<p>Lhe a! “s re im i</p>
+<p>7 = ie</p>
+<p>Bs oO x —" eu or 1.</p>
+<p>= i 7 as =</p>
+<p>Po . Ee = i]</p>
+<p>ia! ' ia mI ‘ ie m ee sed i Qs lees at oO _ oul] tg a0)</p>
+<p>_ EE a! i . -</p>
+<p>== Se = 7</p>
+<p>Mh aseeeeneee 1; me - . — SS = ——— t ia ee a i : = — i i i ss 1<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">5</a></sup></p>
+<p>fa) DHARMARAJIKA Stepa: SfLver scnont rom Ponmsatrva Cares. BRONZE FIGURE OF CHILD. (2); SiuvEs sfoos,</p>
+<p>() Staxp or DIONysts pst,</p>
+<p>(e) Stucco WEAD OF Satyr. (7) Srvcco Heap.</p>
+<p>Fito. Tineraves &amp; pide. af Ue enews af tee Serry of [nda Celearen etd</p>
+<p>GOLD JEWELLERY pROM STRBAT: (ce) &amp; (b) SPECIMENS OF a) JPANDIAL</p>
+<p>MouNn €, nerore Excavation.</p>
+<p>THE SAME, ArrER Excavatiox. SANCHI« GENERAL VIEW OF THE REMAINS FROM S.E.</p>
+<p>yee ee</p>
+<p>(b) Sancut: Tore IT rrom SovurvH.</p>
+<p>Omfice ft the Surve</p>
+<p>Phote-Engraved &amp; print fa. Saxcue: Tore Vo ann Terns XXX &amp; XNALL veom BLW, rHE rEMAINS From N.W.</p>
+<p>fh) Saxcm1; GENERAL VIEW OF (a) Sancut: TempLe XXII FRom N.W. (b) Sancut: MONASTERY XX From S.E.</p>
+<p>Photo-Eniraved &amp; printed at the Offices of the Survey of Indin, Caloutta, 1915. SoLip RAILIN at BESNAGAR. PEGU.</p>
+<p>Prev, PAGODA,</p>
+<p>AJAPALA PAGODA, ENAMELLED PLAQUES FROM SHWEGUGYI,</p>
+<p>ENAMELLED PLAQUES FROM</p>
+<p>(d WN e) BESNAGAR COLUMN. SUPER hale let) Soap EN ie AMIN</p>
+<p>4 Die Aer Z ele:</p>
+<p>1 wat ll Central Archaeologi Li “cana. R W3- say asese|</p>
+<p>NEW DELHL eae ee</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="995" height="1292">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="995" height="1311">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0064.jpg" alt="Page 64 of the scan: a picture, a plate or a page with little text." loading="lazy" width="973" height="1311">
+<figcaption><strong>Scan page 64.</strong> Page 64 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0065.jpg" alt="Page 65 of the scan: a picture, a plate or a page with little text." loading="lazy" width="996" height="1312">
+<figcaption><strong>Scan page 65.</strong> Page 65 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0067.jpg" alt="Page 67 of the scan: a picture, a plate or a page with little text." loading="lazy" width="997" height="1296">
+<figcaption><strong>Scan page 67.</strong> Page 67 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0068.jpg" alt="Page 68 of the scan: a picture, a plate or a page with little text." loading="lazy" width="975" height="1296">
+<figcaption><strong>Scan page 68.</strong> Page 68 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="972" height="1301">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0070.jpg" alt="Page 70 of the scan: a picture, a plate or a page with little text." loading="lazy" width="985" height="1301">
+<figcaption><strong>Scan page 70.</strong> Page 70 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0071.jpg" alt="Page 71 of the scan: a picture, a plate or a page with little text." loading="lazy" width="944" height="1316">
+<figcaption><strong>Scan page 71.</strong> Page 71 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="985" height="1316">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0073.jpg" alt="Page 73 of the scan: a picture, a plate or a page with little text." loading="lazy" width="945" height="1309">
+<figcaption><strong>Scan page 73.</strong> Page 73 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0074.jpg" alt="Page 74 of the scan: a picture, a plate or a page with little text." loading="lazy" width="984" height="1309">
+<figcaption><strong>Scan page 74.</strong> Page 74 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0075.jpg" alt="Page 75 of the scan: a picture, a plate or a page with little text." loading="lazy" width="944" height="1318">
+<figcaption><strong>Scan page 75.</strong> Page 75 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0076.jpg" alt="Page 76 of the scan: a picture, a plate or a page with little text." loading="lazy" width="984" height="1318">
+<figcaption><strong>Scan page 76.</strong> Page 76 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="939" height="1324">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="979" height="1324">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="940" height="1332">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0080.jpg" alt="Page 80 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1332">
+<figcaption><strong>Scan page 80.</strong> Page 80 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="940" height="1331">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0082.jpg" alt="Page 82 of the scan: a picture, a plate or a page with little text." loading="lazy" width="980" height="1331">
+<figcaption><strong>Scan page 82.</strong> Page 82 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0083.jpg" alt="Page 83 of the scan: a picture, a plate or a page with little text." loading="lazy" width="940" height="1329">
+<figcaption><strong>Scan page 83.</strong> Page 83 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0084.jpg" alt="Page 84 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1329">
+<figcaption><strong>Scan page 84.</strong> Page 84 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0085.jpg" alt="Page 85 of the scan: a picture, a plate or a page with little text." loading="lazy" width="940" height="1344">
+<figcaption><strong>Scan page 85.</strong> Page 85 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0087.jpg" alt="Page 87 of the scan: a picture, a plate or a page with little text." loading="lazy" width="941" height="1344">
+<figcaption><strong>Scan page 87.</strong> Page 87 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1344">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0089.jpg" alt="Page 89 of the scan: a picture, a plate or a page with little text." loading="lazy" width="943" height="1357">
+<figcaption><strong>Scan page 89.</strong> Page 89 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0090.jpg" alt="Page 90 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1400" height="1016">
+<figcaption><strong>Scan page 90.</strong> Page 90 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0091.jpg" alt="Page 91 of the scan: a picture, a plate or a page with little text." loading="lazy" width="964" height="1324">
+<figcaption><strong>Scan page 91.</strong> Page 91 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0092.jpg" alt="Page 92 of the scan: a picture, a plate or a page with little text." loading="lazy" width="998" height="1324">
+<figcaption><strong>Scan page 92.</strong> Page 92 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0093.jpg" alt="Page 93 of the scan: a picture, a plate or a page with little text." loading="lazy" width="987" height="1355">
+<figcaption><strong>Scan page 93.</strong> Page 93 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0095.jpg" alt="Page 95 of the scan: a picture, a plate or a page with little text." loading="lazy" width="967" height="1342">
+<figcaption><strong>Scan page 95.</strong> Page 95 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0097.jpg" alt="Page 97 of the scan: a picture, a plate or a page with little text." loading="lazy" width="967" height="1342">
+<figcaption><strong>Scan page 97.</strong> Page 97 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0098.jpg" alt="Page 98 of the scan: a picture, a plate or a page with little text." loading="lazy" width="982" height="1342">
+<figcaption><strong>Scan page 98.</strong> Page 98 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0099.jpg" alt="Page 99 of the scan: a picture, a plate or a page with little text." loading="lazy" width="967" height="1342">
+<figcaption><strong>Scan page 99.</strong> Page 99 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1028" height="1342">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0101.jpg" alt="Page 101 of the scan: a picture, a plate or a page with little text." loading="lazy" width="977" height="1262">
+<figcaption><strong>Scan page 101.</strong> Page 101 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0103.jpg" alt="Page 103 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1262">
+<figcaption><strong>Scan page 103.</strong> Page 103 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0105.jpg" alt="Page 105 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1282">
+<figcaption><strong>Scan page 105.</strong> Page 105 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1282">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="953" height="1282">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0109.jpg" alt="Page 109 of the scan: a picture, a plate or a page with little text." loading="lazy" width="978" height="1282">
+<figcaption><strong>Scan page 109.</strong> Page 109 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="953" height="1282">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0111.jpg" alt="Page 111 of the scan: a picture, a plate or a page with little text." loading="lazy" width="976" height="1281">
+<figcaption><strong>Scan page 111.</strong> Page 111 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="952" height="1281">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="979" height="1285">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="956" height="1285">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 54–114 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Archaeological_Survey_of_I.../nid=2668960">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p54-1">
+<p>Tlaidarabad ; (5) North-Western Frontier; (6) Central India; (7) Indore; (8) Lucknow; (9) Bombay Presidency; (10) Rajputana; (11) French and English East India Companies; and (12) Miscellancous. As it is impossible to find a numismatist suficiently intimate with each and every one of these classes of coins to undertake the eamplete catalogue, arrangements are being made to alivide the work among several numismatists,</p>
+<p>Mr. R. D. Banerji was further engaged in cleaning and examining a collection of about three thousand punch-murked coins found in the Purneah District, with a view to publish them in the Annual Report of the Archeological Department.</p>
+<p>7. Centenary Celetrations,—In connexion with the conversazione held by the ‘Trustees on January Lith, 1014, in celebration of the Centenary of the Museum, the following Archwological exhibits were displayed:—(1) Jewellery and other objects recently discovered at Taxila. (2) ‘The evolution of the Buddha Image. (3) Soenes from the Life of Budhda. (+) Bronze Images: (4) Inscriptions, (6) Seals. (7) Votive tablets, (8) Coins.</p>
+<p>8. Prehistoric Antiqnities.—During the year the collections of stone and copper implements, prehistoric pottery, eto,, were catalogued by Mr. J. Coggin Brown, M.Sc., F.G.8., Assistant Superintendent, Geological Survey of India. These collections will be duly displayed in the new gallery during the ensuing year.</p>
+<p>9. Towre—Mr. R. D. Banerji, the Assistant Superintendent, was sent to copy inscriptions in the Barabar and Nagarjuni caves in the Gaya District in September, and again, in October, to collect information and copy inscriptions in the Khandagiri caves near Bhavaneswar, Orissa, Pandit Bidyabinod was also deputed in the sume month to Bhuvaneswar to examine some historical manuscripts.</p>
+<p>10. Treasure Trove-—Four finds of Treasure Trove coins were examined during the year —</p>
+<p>(1) A find of 454 copper Kushan coins found at Khaddi, Wazoor Tahsil, Rewah</p>
+<p>State,</p>
+<p>(2) A find of 45 silver coins of the Chandella Madanavarman, found at Panwar,</p>
+<p>Tahsil Teanthal, in the Rewah State,</p>
+<p>(3) A find of 19 gold coins, containing coins of Gangeyadeva Chodi, Kirttivarman,</p>
+<p>Sallakehanavarman and Madanayarman of the Chandella dynasty, Govinda</p>
+<p>Chandra of Kanauj, and Mahipala of the Tomara family.</p>
+<p>These three finds were sent by the Agent to the Governor-General in Central India</p>
+<p>for examination,</p>
+<p>(4) A find of 2,573 silver punch-marked coins, found in the bed of the Kosi river,</p>
+<p>in the Purneah District. About 300) coins of this find were cleaned doring the</p>
+<p>Year. 1). New Accessions.—The following additions were made to the archmologicul collections :—=</p>
+<p>(t) Miscellaneous.—(a) Mr, J. F. Blakiston, Assistant Superintendent, Arclurological</p>
+<p>Survey, Eastern Circle, discovered at Rampurwa and presented to the Museum</p>
+<p>one of the ears of the stone Bull capital of the uninseribal Asoka pillar, which</p>
+<p>had been unearthed there in 1909.</p>
+<p>(4) Mr. F. H. Gravely, M.Sc. Assistant Superintendent, Zoological and Anthro-</p>
+<p>pological Beotion, presented a clay tablet, which he found at Dhamathat, Thar</p>
+<p>Moulmein, in December, 1911.</p>
+<p>[Skt.] Mr, M. H, Arnott, lately of the Indian Publis Works Department, made over two</p>
+<p>sculptures which had become detached from the Lingarmj temple at Bhovane-</p>
+<p>swar, and could not be restored to their original position, the Bombay Branch of the Royal Asiatic Society), Madras, United Provinces, Bihar and Orissa, and the Agent to the Governor-General in Central India. The Durbars of Jaipur, Diwas, and Jath presented Treasure Trove coins found within their jurisdiction. Below is a classified list of coins added to the cabinet -— Class, Gold, Silver. Copper, Imperial Guptas r F i ; [Skt.] 2 Mediwval : : : Z 7 Unknown 4 : ‘ ; - : 3 2 South Indian . s . ; ‘ : 8 Mughal. : : ; : ; : 1 126 Sultansof Malwa , : ; ; 3 ane 6. Sultans of Gujrat =. , P . ; asi 5 Sultans of Jaunpur. ‘ : , ; ses — &gt; Native States, . E ‘ [Skt.] : ms 6 on Sultans of Bijapur ‘ = : : an 7) aa Enst India Companies : : alt *- ] Foreign : 13 = i, Sultans of Delhi : F : ; ‘ — 5 Billon Tora. =, a er 19 12. It gives me much pleasure to testify to the good work done by the Assistant Superintendent, Mr, R. D. Benerji, and his staff during the year under review. SUMbA : } J, H. MARSHALL, July 24th, 1914. Director General of Archeology in India, SP ener ees . Archeological Commissioner for Ceylon, Anuradhapura, Monsieur M. A. Barth, Membra de l'Institut, 10, Rwe Garancitre (Paris VI), France H. C. P. Bell, Nsq., late Archmological Commissioner, Candy, Coylon. Sir KR. G. Bhandarkar, K.C.1.E., Sangam, Poona, India, C. O. Blagden, Feq, hod court, Champion Hill, London, 8.E. Dr, James Burgess, C.1.E., LL.D., 22, Seton Place, Edinburgh. Hon'ble Mr. R, Burn, Chief Secretary, United Provinoes, India, Dr. A. K. Coomaraswamy, The Manor House, Britford, Nr. Salisbury, England. . Hl, Cousens, Esq., of a Messrs. Grindlay and Co,, 5b, Parliament Street, London.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Lord Curzon of Kedleston, 1, Carloon Mouse Terrace, London, S.W. Director of Archwoloxy in Netherlands India, Batavia. Directeur de [Skt.] Prangaise d’Extréme Orient, Nunoi, Indo-China, Monsieur L. Finot, 1), Roe Poussin, Paris (XVI), France. Dr. J. F. Fleet, C-L.E., Ph.D., [Skt.] Leopold Road, Ealing, London, W. Monsieur A. Foucher, 16, Rue de Stogl, Paris (XV*), Franoe. Sir George Grierson, K.C.1.E., Ph.D, Rothfaroham, Camberley, Surrey, Bnglind, srt are 2 TM, Hale, His Britannio Majesty's Consulate General, Meshed,</p>
+<p>ere. Dr. A. F. Rudolf Hornle, C.1L.E., Ph.D., 8, Northmoor Road, Oxfurd. G. Th. Kaye, Bey, Curator, Rorean of Education, Simla. Professor H. Kern, Utrecht, Holland. Professor Sten Konow, Ph.D,, Villa Vaikuntha, Bestum, vii Christiania, Norway. Pandit Hira Lal, Rai Babodur, Extra Assistunt Commissioner, Nagpur, Iniin. wiz Lanman, Harvard University, 9, Farrar Street, Cambridge, Mareachusetts, Professor Sylvain Lévi, Professor, Colligu de France, Rae Goy-de-la Brasse 0, Paris, Francs. Major C. E. Luanl, Foreign Department, Government of India. Professor A. A. Macdonell, M.A., Ph.D., Lochgurry Lodge, Banbury Road, Oxford. Shame-of-alama Jivanji Jamshe &lt;r ji Modi, B.A., Honorary Secretary, Anthropologinal Society of Bombay, Bombay, India. Mr. [Skt.] Narasimhachar, M.A., Officer-in-charge of Archmological Researches, Mysore, Mallesvaram, Bangalore, India, F, E. Pargiter, Esy., 12, Charlbury Road, Oxford. Professor E. J. Rapson, 5, Mortimer Road, Cambridge, Professor T, W. Khys- Davide, Harboro’ Grange, Ashton-on-Mersey, Cheshire, England, Mahumahopadhya Pandit Haraprasad Shastri, 20, Pataldanga Street, Caleutta. Monsieur E. Senart, Membre de l'Institut, 18, ue Frangois 1, Paris, Franoe. R. Sowell, Eeq., 51, Bedford Gardens, Campden Hill, Kensington, W., London. Professor Sergius d’Oldenburg, Secretary, Imperial Academy of Sei iences, Petrograd, Russia. Vincent A. Smith, Es;., 116, Banbury Road, Oxford. Professor J. Takakuen, Imperial (niversity, Tokio, Japan. Sir Richard Temple, Bart, C.1.E., The Nash, Worcester, England, F. W. Thomas, Esq, India Office Library, Whitehall, London, &#36;.W. Professor M. Van Berchem, Geneva University, Geneva, Switzerland. Prof, J. Ph. Vogel, Ph.D., Leiden University, Leiden, Holland, Dr. A. Venis, C.1.E. : Superintondoxt af Sanskrit Studies, United Provinces, Bonures Colonel L, A- Waddell, C.B., C.LE., The Deodars, Park Drive, Hampstead, London, deb&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>' , gt oe Free Library of Philadelphia, U.S. A, U. 5. A,</p>
+<p>Stam.</p>
+<p>Vajiranana National Library, Bangkok.</p>
+<p>Biarrmn Conosres. Royal Asiatic Soviety, Ceylon Branch, Colombo, Literary and Historical Sociaty, Quneboe, The Museum, Canterbury, New Zealand. ‘inaids, 7 Melbourne Library, Melbourne, Anstralin, University Library, Sydney, New South Wales. Victoria Public Library, Perth, Western Straits Branch, Loyal Asiatic Society, Australia. Singapore,&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Bitan ann Onissa. Bihar National College, Bankipore.</p>
+<p>Patna College, Bankipore. Bihar and Orissa Secretariat Library.</p>
+<p>Htavenshaw College, Cuttack, Bihar School of Engineering, Bankipore.</p>
+<p>St, Columba’s College, Hazaribagh.</p>
+<p>Uniteo Provixces, Agm College, Agra.</p>
+<p>University Library, Allahabad. Palace Library of the Most Revd, the</p>
+<p>Carmichael Library, Benares, Arehbishop at Agra.</p>
+<p>Central Hindu College, Bonares, St. John’s College, Agra.</p>
+<p>Queen’s College, Benares. Lyall Library, Aligarh.</p>
+<p>Sanskrit College, Benares. M. A. O, College Library, Aligarh.</p>
+<p>Christ's Church College, Cawnpore, Christian College, Allahabad.</p>
+<p>Fyzabad Museum, Fyzabad. Muir Central College, Allahabad.</p>
+<p>Canning College, Lucknow. Panini Office, Allahabad.</p>
+<p>Provincial Museum Library, Lucknow, Public Library, Allahabad.</p>
+<p>Publie Library, Lucknow, Seoretariat Library, Public Works Department,</p>
+<p>Lyall Library, Meerut. Allahabad,</p>
+<p>Archwological Museum, Muttra.</p>
+<p>Thomason College, Roorkee,</p>
+<p>Pusan, Khalsa College, Amritsar.</p>
+<p>Islamia College, Lahore. Aitchison College, Lahore</p>
+<p>Museum Library, Lahore. Central Training College, Lahore,</p>
+<p>Punjab Historical Society, Lahore, Dyal Singh College, Lahore.</p>
+<p>Punjab Public Library, Lahore. Dayanand Anglo- Vedic College, Lahore.</p>
+<p>ise in Library, Public Works Department, Forman Christian College, Luhore,</p>
+<p>University Library, Lahore. Government College Library, Lahore.</p>
+<p>Deunt. The Museum of Archwology, Delhi,</p>
+<p>Public Library, Delhi.</p>
+<p>St, Stephen’s College, Delhi.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>= co =: a L [Dia</p>
+<p>a) ee r 2 ite</p>
+<p>{iat — + hs</p>
+<p>li - - = " — ih i =</p>
+<p>co LL 4 =</p>
+<p>a= : ee Be 2d</p>
+<p>f Me</p>
+<p>. . Some. Bis 7 SS a</p>
+<p>o on</p>
+<p>Seale -</p>
+<p>I0 feel</p>
+<p>== J ajpitdare&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-d.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX D">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX D
+</div>
+</div>
+</a>
+<a href="../lib-ic-2674230-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,584 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-essaysonindiana02pringoog-text/discovery-of-the-bactrian-alphabet.html">
+<link rel="prev" href="additions-to-bactrian-numismatics.html">
+<link rel="next" href="epochal-and-territorial-distribution-of-the-bactrian.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. DISCOVERY OF THE BACTRIAN ALPHABET - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-discovery-of-the-bactrian-alphabet" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on Indian antiquities, historic, numismatic, and palæographic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essays-on-indian-antiquities.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSAYS ON INDIAN ANTIQUITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="numismatic-essays.html" class="md-nav__link">
+<span class="md-ellipsis">
+NUMISMATIC ESSAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-early-bhilsa-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE EARLY BHILSA ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="resume-of-indian-pali-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RESUME OF INDIAN PALI ALPHABETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-ancient-sanskrit-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-method-of-block-printing-with-notices-of-unedited-coins.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NEW METHOD OF BLOCK PRINTING; WITH NOTICES OF UNEDITED COINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-to-bactrian-numismatics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ADDITIONS TO BACTRIAN NUMISMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="discovery-of-the-bactrian-alphabet.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-discovery-of-the-bactrian-alphabet" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="epochal-and-territorial-distribution-of-the-bactrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EPOCHAL AND TERRITORIAL DISTRIBUTION OF THE BACTRIAN MONARCHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coin-catalogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+COIN CATALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-discovery-of-the-bactrian-alphabet" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-discovery-of-the-bactrian-alphabet">Chapter 7: DISCOVERY OF THE BACTRIAN ALPHABET<a class="headerlink" href="#chapter-7-discovery-of-the-bactrian-alphabet" title="Permanent link">&para;</a></h1>
+<h2 id="71-discovery-of-the-bactrian-alphabet">7.1 DISCOVERY OF THE BACTRIAN ALPHABET<a class="headerlink" href="#71-discovery-of-the-bactrian-alphabet" title="Permanent link">&para;</a></h2>
+<p>hair simple and without diadem; legend above HAIOKAEOT2, below KAI AAOAIKH 2.</p>
+<p>Supplying the word wos, we have here the parentage of Eucratides developed in a most unexpected way: ‘The great king Eucratides, son of Heliocles and Laodice.’ The former is a well-known Greek name, but it is evident from the absence of title and diadem that he Ws @ private person, and yet that his son, having found his way to the throne, was not ashamed of his unregal origin.'</p>
+<p>I have long been pledged to my readers to give them a new alphabet for these Bactrian legends, and I think the time has now arrived when I may venture to do so; or at least to make known the modifications which have been elicited by the abundance of fresh names and finely preserved specimens which have passed under my eye since that epoch. It must be remembered that the only incontestible authority for the determination of a vowel or consonant is its constant employment as the equivalent of the same Greek letter in the proper names of the Bactrian kings. Beyond this we have only analogies and resemblances to other alphabets to help us, and the conjectural assumption of such values for the letters that occur in the titles and epithets of royalty as<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup> 128 ADDITIONS TO BACTRIAN NUMISMATICS; [azr. xx. may furnish an admissible translate of the Greek in each and every case.</p>
+<p>It will be my object presently to show that this can be done, as far as the coins are concerned, by means of the Sanskrit or rather the Pali language; but in the first place it will be more convenient to bring forward my revised scheme of the alphabet as far as it is yet matured. -Unfortunately the exceeding looseness of or- _ thography and caligraphy which could not but prevail when one foreign language (for such it was to the Greek die-cutters) was attempted to be rendered by the ear in another character, equally foreign to the language and to the scribes, with abundance of examples before me, renders it almost impossible to select the true model of some letters for the type-founder !!</p>
+<p>I begin with the initial vowels:</p>
+<p>9, a This symbol continues to occupy the place of the vowel a in all the new names lately added to our list, beginning with the Greek A, of which we have now no less than seven examples. The other short initials appear to be formed by modifications of the alif as in the Arabic, thus</p>
+<p>¥, ¢ ¢, is constantly employed for the E of Greck names.</p>
+<p>3 «, is found following it in the word Eucratides, as though put for the Greek 1, but other evidence is wanting.</p>
+<p>f [with the head-line reversed], 4? though seldom met with on the coins, is common in the inscriptions, and by analogy may be set down</p>
+<p>-) d[the Numismatic an, plate xi.], is employed in words beginning with AN.</p>
+<p>The medials seem to be formed in all cases by a peculiar system of<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">2</a></sup> diacritical marks; of these the + is the best determined, being found applied to almost all the consonants in the form of a small stroke crossing the letter. The d is uncertain; it may be a prolongation below in the r,—a foot stroke or mdtra. The e, I judge from the ManikyAla inscription, to be a detached stroke behind and above; in a few cases only joined. The « may be the loop so often seen at the foot of the written letters. I feel it to be a little premature thus to assign sounds without any positive authority ; but it was from a similar assumption of the value of its vowel marks that I was led to the discovery of the Indian pillar alphabet.</p>
+<p>With regard to the consonants, I ought, perhaps, to follow the order of the Hebrew alphabet; but, as the language to be expressed is allied to the Sanskrit, it may be more convenient to analyze them in the order of the latter.</p>
+<p>‘n, 4a. This letter on further scrutiny I find invariably to represent Kk; and its place is never taken on the coins by +}, as I formerly supposed. It occurs also with the vowel affix ¢, as k¢; also, but seldom, with the «, as ku; and with the subjoined r, as bra. In the compounds, kia, kis, a form is adopted more like the Hebrew ¢ p (quere ¢). There are two or three examples in support of it.</p>
+<p>S, kh, is limited as such to the name of Antimachou; but I find it also representing the g in Abagasou. In the written tablets we have various forms seemingly identical with it; yet one of these, with the vowel ¢, is used in some places for dhs (intended for the inflected ¢ ?). There is no small affinity between them and 1, 4, the kh of the old Sanskrit written invertedly.</p>
+<p>[1st, see second form of Numismatic yw; 2nd, the same inflected. with r; 3rd, the compound represented by the eleventh letter in the inscription from the brass cylinder, pl. vi., vol.i.] I place these forms. here because they occur several times in the tablets, and they bear some resemblance to the g of the Pehlvi.</p>
+<p>Of the Sanskrit palatials neither the Greek nor the Chaldaic alphabets contain any proper examples—the ch and y are modified to s and ts —which letters we must expect to find substituted for the Sanskrit class GTezq.</p>
+<p>[No. 1, a o reversed; 2,a ¢ reversed. See Numismatic chi, pl. xv. The first of these forms is found at the close of a series of words terminating each in the same vowel inflection, ', ¢; which makes me suppose it to be the Sanskrit conjunction cha, uniting a string of epithets in the locative case. As yet I have no stronger argument for its adoption.</p>
+<p>WY, or ¥, ja (tsa). The form of the Chaldaic ze y, agrees well with</p>
+<p>VoL It. 9 130 ADDITIONS TO BACTRIAN NUMISMATICS; [azr. xx1. the first ; indeed, in many coins of Azes, the Bactrian form is identical with the Chaldaic. I find that in every case this letter may be best represented by the Sanskrit q j, and, indeed, in the early coins of Apollodotus, etc., its duplicated form [the fourth letter in Maharaja, pl. xii.] seems to be copied from the ancient Sanskrit E, reversed in conformity with the direction of the writing. The only inflection I have met with of this letter is yu.</p>
+<p>I can make no discrimination between cerebrals and dentals; because the Groek names translated have of course no such distinctions, but from the variety of symbols to which the force of ¢ and ¢ must be ascribed, I incline to think the alphabet is provided with a full complement, though it is in the first place indeed almost a matter of option which letter to call @, ¢, r, or », they are all so much alike—thus for t we have 4, 1, 7, and 4, and with the vowel ¢, 4, #, etc.</p>
+<p>As the equivalent of @ again we have the same ‘1, “1, 41, and also three other forms [1st, the second of the fifth Tradata, pl. xii; 2nd, the third of Menander ; 8rd, the penultimate in No. 32, pl. xii.]: and for dhs, (dhré and dhs] the formerly evidently ) with 1 subjoined; the latter quasi ¢¢s or dds: sometimes it is nearer , rs.</p>
+<p>I do not attribute this ambiguity to the letters themselves so much as to the carelessness and ignorance of the writers, who might pronounce the foreign name Apollodotus, indifferently Apalatada, Apaladata, and even Apalanata. Being obliged to make a choice, I assume as in my former paper—</p>
+<p>1, ‘1, for ¢a, whence the various inflections.</p>
+<p>» tta, tha, commonly used for dh, and its inflections.</p>
+<p>4, £, for da, nda.</p>
+<p>{, 2a. I do not perceive any indications of the other nasals, and indeed, they seem to be omitted when joined to another consonant but I find something corresponding to the anuswara attached below the vowel a, and before consonants it seems represented by m.</p>
+<p>b ya. The first of the labials is one of the best established letters. It has been discovered also inflected, and united with either A or ¢ in h pha or apa: also with &amp; in pis, and in other combinations which will be noticed as they are brought forward.</p>
+<p>‘P, 6, pha or fa? I have no stronger reasons than before for continuing this value to / :—it seems in some few cases to usurp the place of v; it is inflected also.</p>
+<p>Ba? is still undetermined; in the doubtful name above quoted, ABAFAxZOY, it seems to be replaced by ‘: or h—the aspirate is also unknown.</p>
+<p>uma ¥. This letter admits of no doubt whatever; but in the Menander form, y, I now recognize the inflection me, corresponding with the Greek name more closely. The second or what may be called the printed form of m has a considerable affinity in form with the old Sanskrit ¥ or }4, whence it may be almost as readily derived as the Burmese form of the Pal{ m.</p>
+<p>A ya. This letter is unchanged : it invariably replaces s and y, and sometimes j where the latter would be expressed by the Sanskrit wy or Ww. It may perchance have been modified from the letter, for in some examples it is turned up on the sides thus, w; the inflected form ys is of common occurrence: y# less common.</p>
+<p>\~,“, 5, ra. ‘It 1s necessary to preserve these three representatives of r ; I incline to think that the prolongation below may be the mdtra or the long 4 inflection, rd; for the first form is used in Ermaiou where there is no intervening vowel. It is only distinguishable from @ by the foot-mark of the latter, which seems to be often omitted notwithstanding.</p>
+<p>1, 4. Further acquaintance has taught me that this is the only representative of A in Greek names: the instances wherein the / before appeared to be replaced by U have been disproved by duplicate coins. The inflected form , 4, has numerous examples among our new acquisitions.</p>
+<p>4 va, and vt, rest on strong but not indisputable authority, as will be seen below.</p>
+<p>w, 1, Aa, has been removed from its former position as 7 on ample grounds; and the value now assigned has, I think, equaly strong support—though as far as Greek names are concerned it rests solely on the initial syllable of Heliocles, he. There is, again, a similarity worthy of remark between « inverted, and the old Sanskrit ha, &amp;, &amp;-</p>
+<p>‘p, sa. To this letter I gave the sound of o on the former occasion, because I found it the general termination of nominatives masculine in Zend and Paél{—replacing the Sanskrit etsarga, ah or as. Since then I have found the same letter (affected with the vowel s) in two Greek names as the equivalent of s+, and I am too happy on other considerations to adopt this as its constant value; whether the dental ¢ of the Sanskrit will best represent it remains to be seen, but the nearest approximation in form occurs in the Hebrew p s: there are certainly two other characters [one like a 4, or ], andr, having the force of « or sh. The former I should presume to be the Sanskrit sha yy, from its likeness to the old form 7. The latter, [7], may be a variation of A, for which it 1s sometimes used, but rather by change of the Greek z to 3, than as being the same letter, for elsewhere it takes the place of the Greek = as in AZ1IAIx0T, while A occurs for Z in the same word. In - 132 ADDITIONS TO BACTRIAN NUMISMATICS ; (amr. xx1. form it seems to be the Chaldaic n, or ¢&amp; soft. Several inflections of these letters have been observed.</p>
+<p>It will be naturally expected that the alterations I have been compelled to adopt in the value of many of the above letters must produce considerable modifications in my former interpretation of the Bactrian legends. Indeed, when I look back at my attempt of 1835, I must confess that it was very unsatisfactory even to myself. I was misled by the Nakshi-rustam trilingual inscription, wherein the title of king of kings has been uniformly read as malakdn malakd, though I balanced between this and the term mahardo, having found Pao on the Indo- Scythic series. But, once perceiving that the final letter might be rendered as sa, which is the regular Pal{ termination of the genitive case, I threw off the fetters of an interpretation through the Semitic languages, and at once found an easy solution of all the names and the epithets through the pliant, the wonder-working Paélf, which seems to have held an universal sway during the prevalence of the Buddhist faith in India.</p>
+<p>The best test of the superiority of a Pal{ interpretation will be found in its application to the several royal titles of the Greek kings, which were previously quite unintelligible. The first of these is simply BAZIAEN2, which is constantly rendered by Pur iu mahardjasa, the Paél{ form of WYTCTHey. It is true that there is some doubt whether the long vowel d is here applied to the A andr; but we have long since been accustomed to the omission of this and even other vowels in the Satrap- coins of Suréshtra. The word is often written ‘Py4.1uU, whence I have supposed the dot or dash below to stand for d.</p>
+<p>The next title is BAZIAEQ2 BAZIAEON, which we find replaced by mahdrdjasa rdjardjasa, @ perfectly sound and proper expression according to the idiom of the Sanskrit. But in one class of coins, that of Azes, there are some very well preserved specimens, in which the second part of the title is PuNhY4, which is evidently rdjdtirdjasa (or adh, for the letter has a turn at foot, and may be meant for dhs), the regular TyaQifacrayagq of the paramount sovereigns of India. The syllable dhs is often written * ¢, wrt, or even ¢ or gi(?) but the vowel s shews what is meant.</p>
+<p>To the title of king of kings is generally added on the Greek side the epithet MEraaor, for which we have an addition in Bactrian of the word P11U mahatasa, one of the forms of the Palf genitive of mahkdn (or mahat) great, which makes only mahatah HE: in Sanskrit. The full title then is thus found to be mahkdrdjasa rdjadhirdjasa mahatasa, which is far preferable to the clamsy and unsatisfactory malakao kakkao malako of my former paper, now rectified by the rejection of 4 as ka.</p>
+<p>The next title in the list is saTHPOx, for which we have rather a dubious word of four letters, either dadatasa or nandatasa, the former equivalent to SMa: the bestower of ddna, a word comprehending protection as well as charity ;—the latter to Wage: ‘of the giver of pleasure.’</p>
+<p>The epithet of next frequency is ANIKHTO?’, the unconquered, which is translated by apavthatasa (Sans. Wafagee{), the unbeaten or invincible. It is this word principally which leads me to make |} va, and to distinguish it from ¢s and i, with the latter of which I before confounded it.</p>
+<p>Next in order comes the somewhat similar expression NIKH@OPOT; but the correct definition of this epithet is preserved, in jayadharasa, the bearer of victory. In one instance the dh is written separately POPLAY; in others (like the dh of adhs) it is jayadarasa, but there can be little doubt of the sense ; and this word is a strong confirmation of the value of the letter y, or ¥ ja.</p>
+<p>There is a second epithet of nearly the same signification which is common enough on the Seleucidan coins, but comparatively rare on those of Bactria, NIKATOPOX. This epithet was found on the unique coin of Amyntas, of which Col. Stacy was unfortunately robbed, and on one or two others. In the Bactrian translation the same word is used in every case as for NIKH#OPOT, namely, jayadharasa, the possessor of victory, or the victorious.</p>
+<p>There remains but one epithet to be accounted for (for ¢1AOmMATOPOZ of the Apollodotus unique coin does not seem to be translated) :—it occurs on the coins of Heliocles, Spalurmes, and Archelies; I mean AIKAIOY ‘the just’—a rare epithet in any but the Arsacidan line of kings. This is everywhere rendered by dhamikasa (Sans. Wfaarg) the exact expression required, and one constantly applied to Indian kings.</p>
+<p>I am wrong in saying that the epithets are here exhausted, for on the unique coin of Agathocleia in Dr. Swiney’s possession there is a singular epithet ezoTPonor, ‘heavenly dispositioned,’ yet unaccounted for: of these, the two or three first letters are lost, and the last two ‘Pp ¢asa may terminate devamatasa or some such simple translation. It is a curious fact that the name of the queen does not appear to be feminine in the Bactrian legend; and the title mahdrdyasa is also in the masculine.</p>
+<p>There is another expression on a coin of Spalurmes, viz., ‘ king’s brother,’ 3MAATMOX AIKAIOY AAEA®OT TOT BASIAEOS, the Bactrian translation of which at first seemed inexplicable; but, by means of 134 ADDITIONS TO BACTRIAN NUMISMATICS ; = [azr. xxt. another coin, I think I have solved the enigma, as will be presently explained.</p>
+<p>Another expression for the ‘great king of kings,’ is met with in one example only, as far as my information goes, namely, in the rade square coin of Spalirises, of which four specimens have passed through my hands: here the expression runs maharajasa mahatakasa (quasi AUTaTweA) ; but no great stress can be laid on such rude specimens.</p>
+<p>Having thus satisfactorily disposed of the regal titles, we may place once more under review the whole of the Greek names with their Bactrian transcripts collated from a multitude of specimens.</p>
+<p>GREEK NAME. BACTRIAN IN ROMAN CHARACTER.</p>
+<p>AZON, ...sccscccnsscceccee covcsccecccceccescess Ayasa (pronounced Ajasa)</p>
+<p>AZIAIZOT ©... cee cesessseessceesscesseeeses Ayilishasa.</p>
+<p>ATIOAAOAOTOT. ........cccccevcccccccscces Apaladatasa.</p>
+<p>ATA@OKAEDZ............ (found only in the old Sanskrit) y 4 fo) + LE</p>
+<p>ATAGOKAEIAS a... cccsccccesscsccncscenes Fakasagiitasa (or yasa).</p>
+<p>ANTIMAXOT. .......ccccccsccssceccecsncrsenes Antt-makhasa.</p>
+<p>ANTIAAKIAOT. ,.......0 ccccccccccccccvcess Anti-alikidasa.</p>
+<p>AMTNTOT. .......cccccsssescssscsecscssccecces Amitasa.</p>
+<p>APXEAIOTN.........ccsscccsoncscssessescsneeees (unique, Bactrian name erased).</p>
+<p>ABATAZOT 0... .ccccceseseesssccccencccces Abakhashasa.</p>
+<p>EQVKPATIAOT ....cccccscccccccevcccscccsens Eukratidasa.</p>
+<p>EPMAIOT. .......csccsccecsenccccssccvscvccens Ermayasa</p>
+<p>HAIOKAEDS ...........0008 se eeeeceeesncceees Helayaglayasa.</p>
+<p>AIOMHAOT. ..........ccsessessesssnsnscceees Tayamidasa.</p>
+<p>ATZION ....ceccerescccccesovssccececcesecceces Lisiasa (or Listkasa).</p>
+<p>MATOYT ....ccccccccecccetsscvecsssenccescnsees Ma-asa (or mdyusa).</p>
+<p>MENANAPOT ..........cccccssccererscseees Medamasa (or Menanasa).</p>
+<p>PLIAOBENOT. .......cccccrccsvecscsscereveeees Pilasinasa (or Plijasinasa.</p>
+<p>Then follow a class of coins in which the names are either quite different on either side, or the Greek is intended for a transcript or translation of the native appellation.</p>
+<p>ONONOT (of Vonones) ...........cccceeees Spalahdrasa (or Balahdrasa ?)</p>
+<p>STIAATPIOYN (or ZHAATMOZ ............ Spalafarmasa.</p>
+<p>MITAAIPIZOT .......ccsccsccccvscscsscsecceces Spalirishasa.</p>
+<p>Then the group of the Ferres, or Phraates dynasty, if we may so call it, of which some new specimens will be introduced presently —</p>
+<p>TNAOGEPPOT .....c.cccccccssecsscscevscecs Farahetasa nandatasa.</p>
+<p>TONAO@APOT. ......ccccvccccsccsncccsccece Farahetasa gandadharasa.</p>
+<p>HPONAZ@EPPOT. .......ccccccccsvccees aces Fharatekiisanadharasa ? but it may be doubted whether all these are not in reality the same name, Farahetasa, coupled with’ the title corresponding to £OTHPOX, written in a loose manner.</p>
+<p>On the reverse of the coins of the second Hermeeus (or perhaps the fublurked ty Stqphen. dustin Bortford third), having a Hercules for reverse, commences another series of native names, forming what we have designated the Kadphises or Kadaphes group. After the change from EPMAIOT on the obverse, to KAASIZOY, we have still precisely the same reverse as before, and it is preserved through a numerous series ;—the title of mahéraja is not to be found, hor 1s it easy to see where to commence either the Greek reading KOZOVAD KAA®IZOV XOPapov, or the Bactrian, which may be transcribed dhama .. rata Kujulakasa sabashakha (? ) Kadaphasa :—in this reading, if we can make out nothing else, there are at the least two names, Kosoula (also written Kozulo and Kozola), and Kadphises (also written Kadaphee and Kadphises), accounted for. The distinctions on the small coin of KOPANOY ZA@OYr KAA®EO I am unable as yet to make out for want of farther samples.</p>
+<p>Connected with the same family we then come to the long insoription on the Mokadphises coins, which may be read by comparison of a great many examples :— Mahdrajasa rajadhirajasa sabatracha thacha mahtharasa dhi makadphigasa nandata.</p>
+<p>‘ Of the great sovereign, the king of kings, both here and everywhere seizing the earth, etc., Mokadphises, the daviour ?’</p>
+<p>I do not insist upon any of these epithets, sabatra mahidharasa, for in fact they vary in every specimen. The dhs also looks in many coins more like dha, quasi dhama Kadphisasa. On some the reading is rather sabalasa saviratasa mahichhitasa aerfat: sovereign). On some gold coins, again, the name more resembles vavahima Kadphisasa, agreeing with the Greek OOHMO KAA@ICHO.</p>
+<p>It remains only to apply my theory of the Bactrian alphabet to the inscriptions on the cylinders and stone slabs extracted from the topes at Manikyala, etc., but this is a task of much more serious difficulty, and one not to be done off-hand, as all the rest has been! I must, therefore, postpone the attempt until I am better prepared with my lesson ; and, meantime, I will proceed to describe briefly the contents of</p>
+<p>PLATE XLITI. Fig. 1 is a small silver Euthydemus in Capt. Burnes’ collection: it resembles exactly the medallions already published of the same prince. Weight, 62 grs, See pl. xxv., vol. iv., fig. 1, ‘Jour. As. Boc. Beng.’ Fig. 2 is a hemidrachma of Demetrius also belonging to Captain Burnes. See one figured from General Ventura’s collection, pl. xiii., fig. 2. Fig..3, a silver coin of Antialcidas, presented to me by General Ventura. Execution very good. Weight 104 grains. OBVERSE :-—BAXIAEQ% NIKH@OPOT ANTIAAKIAOY. Head of the king with a flat helmet shaped like a cocked hat :—chlamys on the ehoulders, and diadem seen under the hat. Revenss :—Bactrian legend, Mahdrajasa jayadharasa Antialikidasa. Jupiter 136 ADDITIONS TO BACTRIAN NUMISMATICS ; = (ant. xxt. seated holding a small figure of victory :—at his feet to the right, the forepart of a small elephant with trunk elevated. Monogram on the left composed of P and &lt;j'. Fig. 4, a similar drachma of Lysias, belonging to General Ventara: unique. Onvarsx :—BAZIAENZ ANIKHTOYT AYZIOT. Head of the king, with the Demetrius helmet, shaped like an elephant’s head. Revenss :—Bactrian legend, Mahdrajasa apavthatasa Lisiasa. (The copper square pieces have Listkasa). Hercules naked standing, with club and lionskin, as on the coins of Demetrius. Figs. 5, 6. Two varieties of Menander, not yet depicted in the journal, given to me by General Ventura, who has many of a similar nature. In one the prince wears a handsome helmet, in the other he has the simple diadem. The reverse of both agrees with the one engraved in pl. xiv., fig. 1, except that Minerva looks in the centrary direction.</p>
+<p>Heniocies, Kino or Bacrria. Fig. 7. The first coin of Heliocles which I have yet seen in India. It belongs to General Ventura. A square copper or bronze piece in excellent preservation. OBVERSE :—BAZIAEQY AIKAIOT HAIOKAEOTS. Diadem’d head of the ‘just ‘King, Heliocles,’ somewhat similar in features to Eucratides. Reverse. Bactrian legend, Mahdrajasa dhamikasa Heliyaklayasa :? an elephant equipped with howdah and trappings walking to the right; monogram 3. Fig. 8. A less perfect coin of the same king presented by the General to myself. In lieu of the head of Heliocles, the obverse bears an elephant, naked, walking to the left, Greek legend as above. The reverse is irrecovcrably lost.</p>
+<p>It is, perhaps, unnecessary here to retract my former doubts of the existence of a Heliocles in the Bactrian dynasty, since they have long been removed by the account of the silver medals in France. We have as yet seen none but these two copper specimens in India, but the probability is that both silver and copper might be found in Bactria proper, to the north of the Hindu Kush or Imaus.</p>
+<p>An opinion has been started by Mionnet, in opposition to many European numismatists, that Heliocles was no other than Eucratides the second, the parricide. The surname of AIKAIOZ, so unsuitable to sach a character, he supposes given through fear or adulation, which I agree with M. R. Rochette in thinking too great an anomaly to be allowable: but without seeking to account for this staggering circumstance, we can now help M. Mionnet to a very powerful argument in his favour from the unique coin of Dr. Lord described in a former part of this paper, which proves that Eucratides’ father was a Heliocles; and we know that it was common to call an eldest son by his grand-</p>
+<p>1N.B. The etching of this coin is a total failure: the plate was laid by for several months and the acid would then barely touch it. In retracing it, the native engraver has quite wandered from my original, and I perceive it too late for alteration on more than half the edition of the plate.<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">3</a></sup> father’s name, as is, indeed, universally the custom to the present day both in Eastern and Western countries. Fig. 9. I have introduced this duplicate of the single mutilated coin depicted in fig. 8, pl. xv., among the then doubtful group, because [General Ventura’s present specimen exhibits the name in the Bactrian, ‘PA ayasa, and thus proves it to belong to the abundant series of AZES’ coins. Fig. 10 is a equare copper coin of Lysias kindly added to my cabinet by General Ventara. It is in better preservation than any before published. Osverse :—BAZIAEQ% ANIKHTOT ATZIOY. Head of Lysias, with diadem. Mionnet says of a similar coin, ‘représenté en Hercule, la massue sur |’epaule gauche’—but I do not -perceive these characteristics very distinctly. Reverse :—Bactrian legend, Mahdrajasa apavihatasa lisikaea, ‘of the uncon-</p>
+<p>I perceive that both Mionnet and M. Raoul Rochette give to Lysias the square coins of Spalyries or Spalurmes; though there is no resemblance whatever between them. M. Raoul Rochette writes in the ‘Journal des Savants,’ Mars, 1836, p. 186 :— ‘Cette autre médaille de Lysias différe sous tous les rapports de celles que nous possédions déja du méme prince: elle est restée inconnue,' A tous les savants et voyageurs Anglais qui, depuis plusieurs années se sont appliqués avec un séle si louable &amp; recueillir ces précieux monuments de la civilization Grecque enfouis dans le sol de I’Inde: et l’exemplaire que nous devons A M. le général Allard, et que je public, est encore unique. La fabrique, qui reassemble a celle de la médaille du roi ee anonyme, que j’ai fait connaftre,? accuse sensiblement une époque de décadence, d’accord avec la forme carrée du C et de |’ © qui commencent a paraftre sur la monnaie des Arsacides, 4 partir de Phraate III. &amp; une époque qui doit s’éloigner bien peu de |’ age de notre Lysias. On pourrait voir un autre rapport entre cette monnaie Bactrienne et les médailles du méme prinoe Arsacide, dans le titre de juste, AIKAIOY, qui se lit habituellement sur les médailles de Phraate IIT... ... mais ce qui constitue ici la particularité la plus remarquable et la plus neuve, c’est la qualification d’ Adelphe, AAEA®OY, affectée par Lysias, &amp;c.”’</p>
+<p>When the mistake of attributing this coin to the wrong person is corrected, it is curious how perfectly the observations of the learned antiquarian of Paris confirm the conjecture to which I have been led by the deciphering of the Bactrian legend :—the coin is that of the ‘son of a king Spalahara or Balahara;’ in bearing the effigy of Hercules it agrees with the corrupted coins of Hermeus II. and others<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">4</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">5</a></sup> 138 ADDITIONS TO BACTRIAN NUMISMATICS; = [arr. xxI. of the Pherres or Phrahetasa (Phraates ? type, which appear to belong to one family. M.R. R. agrees with our discoverer Masson in locating them in an Indo-Greek dynasty at Nysa, or near Jelélébad, where their coins are found in the greatest abundance.</p>
+<p>I have introduced an engraving of a very perfect specimen of this coin given to me by Mr. Trevelyan, who got it from Mohan Lal, as fig. 3 of pl. xiii.</p>
+<p>It may be remembered that the name of Vonones is not found on the Bactrian side of his coins, but a totally different word, ‘PI1-th Balaharasa as I read it, or perhaps Baldharasa ( , the patron of champions, a term nearly equivalent to ‘Satra Leu on all the coins of Spalyries (or Spalurmes) hitherto found, the initial letter has been unfortunately cut off; but the three next are lahdra, the same as above, wanting only the final genitive inflection: the next letters may be read putasa, for (YW) ‘of the son.’ Putting the whole together we have (} Ba) ldharaputasa dhamtkasa Balafaramasa, ‘of Balafarama (either for Balaparama, or qaqa, whose strength is his armour) the just, the son of Balahara.’ Therefore, as he was brother of the cotemporary of Vonones, ‘the then king’ must also have been a son of the same person: and we should expect to find another coin of a somewhat similar type struck by him. These conditions are satisfactorily combined in the rude square coin of Spalirises, depicted in pl. xv. and pl. xxviii., fig. 7. He has the same flowing mantle from the shoulders, the sceptre of royalty, and his native name appears to be Balirishasa: thus the father’s native name is Balahéra; the eldest son’s Balirisha, and the second son’s Balavarma, and the copper money of the whole triad is distinguished for its exceeding rudeness no less than its conformability of type! The silver money of Spalurmes and Spalirises has not yet been found, or we might probably find that it maintained the name of Vonones, the Parthian king, or his successor, on the obverse.</p>
+<p>The style of these three names commencing with Bala,—and the title in particular of the first, Balah4ra,—call to mind the Balhéra dynasty of north-western India, of which the epoch cannot be said to be yet well defined. One of the earliest foreign authorities, the historian Masoudi, who wrote in 947 a.p., says :—‘ The dynasty of Phoor, who was overcome by Alexander, (had) lasted 140 years: then came that of Dabschelim, which lasted 120 years: that of Yalith was next, and lasted 80 years, some say 130. The next dynasty was that of Couros: it lasted 120 years. Then the Indians divided and formed several kingdoms; there was a king in the country of Sind; one at Kanauj; another in Kashmir; and a fourth in the city of Mankir (Minnagara °) called also the great Houza, and the prince who reigned there had the title of Balhara.’ !</p>
+<p>120 + 80 + 120 = 820 years, estimated from Alexander’s time, brings us to s.c. 3, dr, allowing a few more years to Porus, say 10 or 20 a.v. Now, the reign of Vonones I. as king of Parthia is dated by Vaillant from a.p. 6 to a.p. 20, so that the accordance of time is here perfect, and we need seek no other explanation of the paramount Persian sovereign’s name and effigy on one side, while the other modestly bore that of his tributary, because we have witnessed the same in the Satrap coins of Surashtra. The native kings were apparently allowed to have the copper coin to themselves. The religion here, however, is polytheistic, the effigy that of Hercules or Baladeva.</p>
+<p>Without insisting upon their being the same person, I cannot help mentioning that the name of Balarishi is found as one of four brothers by different mothers, who cut a conspicuous figure in Jndian fable. Balarishi, Vikramarka, Bali, and Bhartrihari; the second of these is the celebrated Vikram4ditya, whose reign falls 56 years before Christ, and he was the son of one Gandha-rupa, or, as the fable has it, of a gandharva, in the mortal disguise of an ass. Wilford interprets the tale by making Vikramaditya the son of Bahram Gor of Persia by an Indian princess, and, to account for the anachronism of 400 years, is forced to imagine there were several kings of the same name,—which would be likely enough if he admitted (as seems certain from our coins) that Vikramaditya is a mere title. We shall presently allude again to this circumstance.</p>
+<p>Fig. 11. From General Ventura’s collection. A more perfect specimen of a hitherto illegible com. It is now seen to belong to Mayes. OBVERSE:—BAZIAENZ BAZIAEQN MEIFAAOT MATOT. Front figure of the king seated on a chair or throne, a shawl (?) on his shoulders, and a club or knotted sceptre in his right hand like that given to Mokadphises.</p>
+<p>Revenrsz :—Much worn and indistinct, a female holding some object like a scarf with both hands, and having a flowing robe behind, like that of the Vonones group. Bactrian legend, rdjadhirqjasa mahatasa maasa, and on the field yw used numerically (?)</p>
+<p>The discovery of this rare specimen, only the third known of the prince whose name it bears,’ will be highly gratifying to the numismatists of Paris. It will, in the first place, remove the doubt entertained by M. Raoul Rochette himself whether the un-Greek appellation Mayes might not be used for Mao, ‘the moon,’ as a divinity and not as a king; or whether, united to the title BAxIAET, the compound may<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">6</a></sup><sup id="fnref:p169-2"><a class="footnote-ref" href="#fn:p169-2">7</a></sup> 140 ‘ADDITIONS TO BACTRIAN NUMISMATICS; = [anr. xxr. not be equivalent to the name of Apollodotus: ‘ce n’est la, du reste, qu'une conjecture que je soumets avec beaucoup de défiance aux _lumiéres de nos philologues indianistes, desquels seuls il est permis d’espérer la solution de ce curieux probléme.’</p>
+<p>The problem is now solved so far that we find him an earthly sovereign with similar titles to those of Azes,—and that he is not Apollodotus! The native name, composed of three letters, I should have formerly read MAO, but on the new, and I think correct, system now adopted, it must be read Md-asa or Mayusa, os near an approach to the Greek, or by the Greek to it, as the relative alphabets would allow. Of the name itself, I am inclined to identify it neither with Mata, the mother of Mercury (though the caduceus favors this idea, and the Indian Méyd is also the mother of Buddha), nor with Mao, as lunus,— though Chandra is a common name enough,—but rather with Mayu (ATYCTM:), the son of Kuvera, the god of riches (whose name also is frequently adopted by princes),' and it may have been borne by a contemporary or successor of Apollodotus, who swayed the sceptre but a short period in some part of the Panjab, if it is necessary to suppose them of the same age.</p>
+<p>PHILOXENES. Fig. 12. A square copper coin in most respects agreeing with the former one, also of General Ventura’s collection, but having apparently a difference in the orthography of the Bactrian name. On comparing the drawing of the silver Philoxenes in the ‘Journal des Savans,’ with the rapid sketch I had taken of the same coin while m Calcutta, I perceive that I read the name and title wrong; which is my reason for inserting this better preserved coin :—the legend is clearly maharajasa apavihatasa plijasinasa (or Phildsinasa). On the silver coin the epithet is apavthasasa (quasi Wuafereaeq)—not to be laughed at! but I think the s must be a blunder.</p>
+<p>M. Raoul Rochette judges from the military aspect of Philoxenes that he was a satrap placed with a regal title on the north frontier of the Bactrian kingdom when threatened by the Scythians; but the circumstance of none of his coins having been found by Masson in the upper field, while several have come to light in the Panjab, would tend to contradict this hypothesis, as much as the Cores Carpophore, or abundance personified, and humped bull of his copper coin. This learned critic does not allow that the brahmany bull has any reference to India, because it is seen on the Seleucidan coins ; but in the only specimen I have in my cabinet of a Scleucus with a bull reverse, the animal is altogether of the European breed.<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">8</a></sup></p>
+<p>Cores or THE Azes Group.</p>
+<p>A great deal remains to be done ere we shall be able to clear the history of this numerous and interesting series of coins. LEvery day new types and varieties spring up, generally of tinned copper or bronze. Fig. 13 is a specimen in good relief lately sent down to me by General Allard; there was another in the collection sent home by General Court under care of M. Meifredy, of which I was favored with the sight of the drawing. On this the name on the Greek side was entire, and thence I am enabled to complete my description. Oxnverss :—BACIASWC BACIASWN MErAAOV VNAOSEPPOV,—rfja in a brahmanical dress, upper part of the body naked,—on the head a turban (?) with flowing fillets. The small figure of victory holding a chaplet over him forms the peculiarity of the device, of which there are yet but three samples. The monogram, which was before so unintelligible to us, I now recognise as a combination of two letters of the old Sanskrit alphabet, 8 and 1, m and #.! Ruvense :— Whether the figure in a brahmanical costume, holding a trident in the right hand and a palm branch in the left, is Neptune, Siva, the river Indus, or the king, I am not sufficiently initiated in the art to determine. No two reverses seem to be exactly alike, though formed of the came materials; the legend on the present in Bactrian is</p>
+<p>Maharajasa rqjarajasa nandatasa jayadharasa (f) Farketasa.</p>
+<p>I do not pretend to be satisfied with the last epithet, nor with the name, which, however, I collate with M. Court’s. I have conceived it possible, on a former occasion, that it referred to Phrahates, the pre-decessor of Vonones, or another of the same name: but there are too many uncertain letters in it to build theories safely upon. At any rate, the same name of five letters, here seen below the figure of Siva, is found on all the rude coins ascribed formerly to Unad (now corrected to) Undo-pherres, with exception of the penultimate letter, which is there always formed like an f. Fara-etisa(?), to which nandatasa (soteros) is invariably added—on M. Court’s coin this epithet may be preferably read ‘P71 great!</p>
+<p>On the area are two Bactrian letters, which might be profanely taken for ‘six shillings’ by an uninitiated handler!</p>
+<p>Fig. 14. A variety of the same group, in General Ventura’s recent collection. In this the horseman looks in the opposite direction, and the beginning of the name TNAO@eppo is visible. The monogram is composed of y and g,—¥ mya.</p>
+<p>On the reverse, a well clad female holding still the trident (though it looks more like the cross) walks to the left—a Greek and a Bactrian monogram on either side, of complex form : legend as before, the name below. Fig. 15. Another novelty from General Ventura’s store, of which a duplicate has been sent to France by M. Court.</p>
+<p>In all respects but the name the obverse corresponds with the foregoing. The<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">9</a></sup> 142 ADDITIONS TO BACTRIAN NUMISMATICS; [azr. xx. name in the two coins yet brought to light of this species is quite distinctly FCNAOPAPCY, which is either another member of the family or a corruption of the last. The erect front-faced figure on the reverse is dressed in the Hindu dhoti, and extends his hands over a new symbol of gridiron fashion—in his left hand is the trident. This figure has been conventionally styled ‘ Siva,’ when he appears with his bull on the Indo-Scythic coins. The native name is as before, Farahetasa, with the addition of netadharasa, ‘the bearer of something not very intelligible, unless we make the first syllable AY jaya, ‘ victory.’</p>
+<p>Referring to the observations in a preceding page about the brothers of Vikramaditya, I cannot forbear mentioning that in Gondophares we might almost recognize the father of Vikramaditya himself; for in the word Gondo-phares we have a signification not very remote from Gandha-rupa; dapos being pallium, vestis exterior,—the compound may mean ‘ having a cloak made of the skin of the gandha, gonda, gor, or wild ass.’ Whence may have originated the fable of the Parthian king doomed to assume the guise of an ass during the day.</p>
+<p>These are speculations certainly much in the Wilford strain, but the curious coincidence in s0 many names is enough to lead even a matter of fact man aside from the justifiable deductions of sober reason. Fig. 16, like the last, adds a new name to the Bactrian list. The coin, a thick copper piece in tolerable preservation, was sent down to me by General Allard a short time ago; it is as yet, I believe, unique. OBvVERSE :—(BaciAews Bacthewy peyadov) ABATAZCy—‘ of the great king of kings, Abagases:’ there may, perhaps, be another letter before the A. The king, known by the flowing fillets of his diadem, seems dressed in a petticoat, rfja fashion —and he sits sideways on a richly caparisoned horse, looking to the right. Monogram 8 as before, but with the Bactrian letter ) beneath it. REVEBSE :—The same royal personage (by the fillets) as if performing the functions of high priest. The dress is so precisely Indian, that I feel disappointed in not finding a regular Sanskrit name below; nor can I produce much of accordance between the Bactrian and Greek names —the letters are abakhafasa. On the field are various insulated alphabetic symbols,—Bactrian and Greek, and, under the latter, one which looks like a modern N&amp;gari m, w, but is more probably a Bactrian letter. The last figure in the plate (from General Ventura’s store) is a duplicate of the Azes coin published as fig. 22 of pl. xvii. Between the two one important fact is established, namely, that at this period of the Azes dynasty the use of the Greek was entirely lost, while the native character was written with greater correctness in the same or rather the inverse ratio. Tho Greek legend is a mere jumble of letters, but the Bactrian reads continuously—</p>
+<p>Maharajasa mahatasa dhamikasa rdjatirajasa Ayasa,</p>
+<p>‘Of the great king,-the mighty, the just, the king of kings, Azes.’ The figure of Abundance with her cornucopia has a compound symbol on the left, which might be read Sri, her Indian name; and on the right the two letters 3 Ss, kha and dha, used numerically. (?)</p>
+<p>The perfect Greek medals of Bactria proper, however beautiful as works of art, ought not to turn away our attention from these corrupted or ‘barbarous’ specimens which mark the decadence of Greek dominion and Greek skill. These are the most precious to the student of Indian history: through their native legend he may yet hope to throw light on the obscure age of Vikramaditya, and the Scythian successors of the Greeks on the north of India. Hitherto these classes of rude coins, though very numerous, have been much disregarded, and on that account I now invite attention to them, and promise to return to the task myself when I have fresh-materials collected and arranged; my text being, ‘those coins on which the native and Greek legends differ, or record different names.’</p>
+<p>[ Following out the plan I have adopted on previous occasions, of combining the substance of Prinsep’s discoveries with a general outline of the present state of our knowledge of the various subjects embraced under each heading, I subjoin—</p>
+<p>Ist. A revised plate (xi.), and a cursory letter-press review of the Bactrian alphabet, as elucidated by the latest available evidence, and illustrated by a valuable comparative table of the transitions of the early Semitic Alphabets, furnished me by M. le Duc de Luynes (pls. xi.* xi.’).</p>
+<p>2nd. A brief introductory notice of the Arian nomenclature, and the parallel transcription and translation of the Greek names and titles occurring on the coins.</p>
+<p>drd. An abstract of the leading theories for the epochal and serial distribution of the list of monarchs adopted severally by the authors who have specially devoted themselves to the study so effectively inaugurated by Prinsep.</p>
+<p>4th, and finally, I annex an outline but numerically comprehensive catalogue of all the Bactrian coins I have had an opportunity of examining, together with references to the various publications wherein the more important pieces may chance to have been figured and described at large; further, to improve, as far as possible, the general series, I have added such examples as I felt myself justified in citing from Major</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0163.jpg" alt="Page 163 of the scan: a picture, a plate or a page with little text." loading="lazy" width="857" height="1400">
+<figcaption><strong>Scan page 163.</strong> Page 163 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0164.jpg" alt="Page 164 of the scan: a picture, a plate or a page with little text." loading="lazy" width="891" height="1400">
+<figcaption><strong>Scan page 164.</strong> Page 164 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 155–173 of the <a href="https://archive.org/details/essaysonindiana02pringoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>[I have omitted some of Prinsep’s original speculations in regard to the Indian origin of Eucratides’ mother, that he was led into by the faulty drawing of the coin supplied to him by Mr. Masson, and which the sealing wax impression of the original in his possession did not enable him to rectify until new information reached him at the moment of the publication of the current number of the ‘Jour. As. Soc. Beng.,’ when the error was unhesitatingly corrected by a fly-leaf note.]&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>[It will be seen that under the combined poverty and imperfection of the only Bactrian available in Europe, I have had much difficulty in doing justice to Prinsep’s latest revision of this alphabet. As my author's own forms were often faulty and defective, it was of course useless to reproduce the deficient letters, or to do more than indicate as nearly as possible, though necessarily in somewhat of, a ee the essential position in which he left the study of Arian</p>
+<p>pay.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>The ante-penultimate letter might be better read Sra, or Sré: which would give a Sanskrit version of the name,— élyasriyasya, ‘having a sun-like prosperity.’&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>The drawing of the very coin described by M. R. R. was published by myself in June, 1835, but I did not deem the name legible, nor has it proved so at Paris, by their making Lysiou out of Spalurmou. I stated my reason for not publishin earlier to be, that I might not forestal the ‘As. Soc. of Paris’ in describing General Ventura’s splendid collection.;&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>It is not obvious in what this great resemblance consists ;—one coin is square, the other round :—one has a Greek legend only; the other a bilin one—the equestrian figure is the obverse in one, the reverse in the other. e anonymous coin was first published in the ‘Asiatic Researches’ in 1831, and in the Journal for 1833 and 1834.&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>Wilford’s Essay, ‘ Asiatic Researches,’ ix., 181.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-2">
+<p>I have {ast received another Mayes of different type from Capt. Burnes too late for insertion here.—J.P.&#160;<a class="footnote-backref" href="#fnref:p169-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>See notes on the Allah&amp;bfd inscription, Nov. 1837, p. 972—Pdlaka Ugrasena, devardshtraka Kuvera. As the Parthian kings were styled devajanita, this country of the devas may have been in the north, as was indeed the fabulous country of Kuvera, the god-king.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>I may here note that fig. 14, pl. xxxti., is also a coin of Farheta, with the letters y asa central symbol.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="additions-to-bactrian-numismatics.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. ADDITIONS TO BACTRIAN NUMISMATICS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. ADDITIONS TO BACTRIAN NUMISMATICS
+</div>
+</div>
+</a>
+<a href="epochal-and-territorial-distribution-of-the-bactrian.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. EPOCHAL AND TERRITORIAL DISTRIBUTION OF THE BACTRIAN MONARCHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. EPOCHAL AND TERRITORIAL DISTRIBUTION OF THE BACTRIAN MONARCHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,567 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663729-text/botany.html">
+<link rel="prev" href="geodesy.html">
+<link rel="next" href="agricultural-bacteriology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. BOTANY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-botany" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. BOTANY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Board of Scientific Advice for India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report of the Board of Scientific Advice for India, 1916-1917
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. APPLIED CHEMISTRY—AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APPLIED CHEMISTRY—FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. METEOROLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TERRESTRIAL MAGNETISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geodesy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GEODESY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. BOTANY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="botany.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. BOTANY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-botany" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 BOTANY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-bacteriology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AGRICULTURAL BACTERIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forestry.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FORESTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ZOOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MEDICAL RESEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PUBLICATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-botany" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 BOTANY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-botany">Chapter 8: BOTANY<a class="headerlink" href="#chapter-8-botany" title="Permanent link">&para;</a></h1>
+<h2 id="81-botany">8.1 BOTANY<a class="headerlink" href="#81-botany" title="Permanent link">&para;</a></h2>
+<p>I.—BOTANICAL SURVEY</p>
+<p>H. G. CARTER, M.B., Cu.B. (Epr.),</p>
+<p>Offg. Director, Botanical Survey of India.</p>
+<p>Systematic.—Fastern and Northern India.—Apart from one or two minor expeditions, no exploration work was undertaken during the year and the staff have, therefore, been able to devote all their time to the collections of correspondents and accumulated materials awaiting examination. The same officers, as in former years, chiefly members of the Forest Department, have continued to keep us well supplied with material. Rai Upendranath Kanjilal Bahadur visited the Herbarium for several weeks in connection with his work on the Forest Flora of Assam. A considerable mass of his material still awaits examination but we have benefited as formerly by his generosity in giving us many sheets which enhance the value of our collections, Mr. R. 8. Hole of Dehra Dun and Dr. C. A. Barber of Coimbatore have also visited the Herbarium in connection with research work in hand. The usual collections of high level seeds for distribution to temperate regions were made by Mr. G. H. Cave who also continues work on his materials for the Iloyd Botanic Garden Catalogue. The results of the examination of Mr. R. E. Cooper’s tours in Bhutan are now to some extent to hand in the publication by Professor Bayley Balfour of new species of Primula and Rhododendron. The revision of the Himalayan and Chinese Primulas already in collections, together with Mr. Cooper’s new material, has given some forty new species. Of these, fifteen are the result of more critical examination in the light of recently acquired knowledge from the East and West Himalaya ; eight are Bhutanese, the out- .come of Mr. Cooper’s exploration, and the remainder are Western Chinese. From the same collector’s material Professor Balfour has been able to record two new Bhutanese Rhododendrons and four others of the same genus come in Mr. Ward’s material from East Upper Burma. Mr. I. H. Burkill, late of the Botanical Survey, has two papers in the Journal of the Asiatic Society of Bengal. One deals with the pollination of flowers in India, the other with the Terai forests between the Ghandak and the Teesta. The results of Mr. ©. ©. Lacaita’s tour, some two or three years ago, in Sikkim, have been published in the Journal of the Linnean Society where the author records his impressions of the forests of Sikkim with some historical data on earlier exploration of the same region and a list of plants seen or collected.</p>
+<p>BOTANICAL SURVEY. 33 Mr. A. Rodger, Forest Research Officer, Burma, has again materially enriched the local Burmese collections of the Botanical Survey and retentions from collections by Messrs. Smales, Osmaston, and by Lady Cuffe have also been allowed. ' The Flora of Siam and Eastern Burma continues to engage the attention of Mr. W. G. Craib. During the year some eighteen species, not previously represented in his materials for a flora of this area, have been described in the Kew Bulletin. Western India.—The results of Messrs. Sedgwick and Saxton’s work on the vegetation of Northern Gujarat, referred to in last year’s report, are still in the Press. The late Mr. Ramaswami’s record and description of a new Tephrosia from Sind appeared during the year. Mr. H. M. Chibber’s list uf families and genera of Bombay plants with derivatives continues to appear in the Journal of the Bombay Natural History Society. Mr. C. C. Calder has had under examination several species of Cassia from this Society’s garden in Bombay and has established a good connecting link between two hitherto supposed distinct plants. His observations point to the advisability of a re-examination of the characters hitherto separating some members of the genus.</p>
+<p>Southern India.—This area continues to attract more botanical attention than most of the other provinces. Mr. J, 8. Gamble, C.LE., continues his work on the Flora of the Presidency but, owing to the loss of Mr. Dunn’s co-operation, the whole work devolving on Mr. Gamble’s own hands, the issues must in consequence be somewhat delayed. The method of presentation adopted is that followed in the corresponding work for Bengal, issued in 1903. The primary object is to facilitate the identification of the species by enabling the collector to ascertain with certainty the genus to which the plant belongs and, this object attained, to limit his attention to those characters of the plant under examination which are necessary to its specific identification.</p>
+<p>Mr. P. F. Fyson communicated two papers to the fourth sessions of the Indian Science Congress held at Bangalore in January 1917, one dealing with ecological observations on the flora of the Pulney Duars, the other with observations on the struggle for habitat between a true water plant (Scirpus mucronatus Linn.) and a moist Jand plant (Ammannia rotundifolia Ham.).</p>
+<p>Mr. C. E. C. Fischer has under preparation for publication in the Records a paper on the Flora of the Anamalais.</p>
+<p>Rai Babadur K. Rangachari presided at the Botanical Section of the Indian Science Congress where he communicated a very interesting paper on the Tinnevelly Flora.</p>
+<p>On the same occasion Mr. Venkata Rao and Mr. Cherian Jacob gave papers on the distribution of plants in Mysore, and on pollination in Alysicarpus, respectively, while Mr. 1. Ekambaram gave the results of his continued investigations on the structure and mechanism of the bladders of Utricularia. The proximity of Ceylon and the great similarity of its vegetation to that of the southern extremity of the peninsula lends additional interest to Mr. J. C. Willis’ paper on the evolution of the flora of the island with reference to the dying out of species.</p>
+<p>General—The Revd. Father Blatter’s treatise on the palms of British India, indigenous and introduced, deals, since last report was issued, with groups Cocoineae and Lepidocaryinae. In all some nineteen species are dealt with, the history, nomenclature, taxonomy and uses being treated in an exhaustive manner. Major A. T. Gage continues, so far as the very limited time at his disposal will admit, preparation of his materials for monographing the family Zuphorbiacee.</p>
+<p>Dr. Stapf has given an historical and taxonomic account of Cycas Thouarsii R. Br. and contrasted its characters with those of Cycas Rumphii Miq. and Cycas circinalis Linn., and has also had Pandanus percatus described and figured in the Botanical Magazine. Mr. Dalimore has contributed an account of the Asiatic Pines, including some Indian representatives, to the Kew Bulletin. Mr. H. G. Carter’s paper on Zor Hills Plants with Notes by Sir Percy Z. Cox, K.C.8.1., K.C.LE., has been issued as Volume VI, No. 6 of the Records of the Botanical Survey while Mr. Calder’s records of the species of Ozalis now wild in India is ready for the Press and his account of the vegetation of Travancore is nearly completed.</p>
+<p>ECONOMIC BOTANY—AGRICULTURAL. 35</p>
+<p>BOTANY.</p>
+<p>_Ii—ECONOMIC BOTANY.</p>
+<p>Part I.—Agricultural Botany</p>
+<p>ALBERT HOWARD, OLE, M.A. (Canras.), P.L.S.</p>
+<p>Tinperial Economic Botantst. In previous reports, attempts have been made briefly to summarize all the various lines of work dealing not only with the improvement of crops in India but also with the progress made in seed distribution. Till recently, this was the only method of bringing to the notice of the public the work of the Agricultural Department on the application of Botanical Science to Agriculture. At the present time, however, another means is in existence for accomplishing the same purpose, namely, the annual Report on the Progress of Agriculture in India. In this publication, the last issue of which extends to 130 pages of print, is to be found full details of the various lines of work on crops in India together with an account of the present position of seed distribution. At the end of the report is printed a classified list of publications, dealing with the various branches of agriculture. As this progress report is prepared after the various Administration Reports of the Provincial Departments of Agriculture are issued and after most of the annual farm reports appear, it is obvious that it can be made more complete than the present summary which has to be submitted before these various publications are available. In the present report therefore, detailed references to seed distribution schemes have been omitted and only the more purely scientific papers dealing with Economic Botany have been noticed. In this way, it is hoped to avoid undue overlapping with the Progress Report on Indian Agriculture. As most of the work which has been published during the year ending June 30th, 1917, was dealt with in advance in considerable detail in the previous report, but little remains to be done to bring the subject up to date.</p>
+<p>In addition to the list of technical publications appended to this paper, the following “ reports contain a considerable amount of information on the improvement of crops. A perusal of these papers will enable the student of Indian agriculture to obtain the fullest possible details of what is now being dione.</p>
+<p>(a) Report on the Progress of Agriculture in India. This is an annual report prepared by the Agricultural Adviser to the Government of India, Pusa, Bihar, from whom copies can be obtained.</p>
+<p>(b) Annual Report of the Agricultural Research Institute, Pusa (including the report ofthe Imperial Cotton Specialist). Copiesaretobe obtained from. the Director, Agricultural Research Institute, Pusa, Bihar.</p>
+<p>(c) Administration reports of the Provincial Departments of Agriculture— Bombay, Bengal, Madras, Central Provinces, United Provinces, Punjab, Bibar and Orissa, Assam and Burma. These are issued towards the end of the year by the Government presses in these Provinces and contain a general summary of the work of the Agricultural Department (including the farm reports) and also summaries of the work of the various specialists including the Economic Botanists.</p>
+<p>(a) Proceedings of the Board of Agriculture in India. This contains the programmes of work in progressin Economic Botany. Copies can be obtained from the Agricultural Adviser to the Government of India, Pusa, Bihar.</p>
+<p>Cotton. Little of a strictly botanical nature has been published on this crop during the year owing to the time of the research officers being taken ur with other duties and to shortage of staff. The large amount of work in progress on seed distribution in cotton will be dealt with as usual in the next Progress Report on Agriculture in India.</p>
+<p>The position as regards the cotton breeding work at Cawnpore will be clear from the following extract from Mr. Leake’s current annual report :—‘ Work on cotton has again been practically limited to preventing loss of material and to the extension of the type K 22. Of the two types mentioned last year, K 7 and K 22, the latter is undoubtedly superior and the former type is being dropped. Particulars of the results achieved with the latter await a more favourable opportunity for publication but I may note that the cotton problem of the United Provinces, as it appears to me, may be briefly summed up as the production of a high ginning and high yielding race of cotton with a lint quality which would normally find a market in India but which, in times of shortage, would find a market in Lancashire. How far K 22 satisfies this definition is shown by the following. I have now a considerable acreage under races ginning 40 per cent.; though perhaps not so resistant to moist conditions, in a good cotton year it yields as much kapas as the Aligarh white flowered ; while as regards lint, the following remarks from a broker at home will show how far it fulfills the requirements given above. ‘The sample of cotton you sent is certainly usable by a considerable number of Lancashire Spinners provided they could not get anything better, they being very conservative. I fully agree with you that after the war we shall be very short of cotton with a big demand, in fact we are fast reaching a- famine in Liverpool with cotton 17d. per lb.’ I may refer here to the extension of cultivation of the plant into Central India. Trials made last year were sufficiently promising to justify Mr, Coventry distributing the seed I could provide,</p>
+<p>ECONOMIC BOTANY—AGRICULTURAL. 3T That quality of the lint vastly improves under Malwa conditions is shown by the fact that samples are valued as nearly equal to best Ujjain.” In the Central Provinces, apart from the work on seed distribution, a most interesting discovery has been made by Mr. Clouston with regard to the requirements of the roots of the-cotton plant. “‘ Experiments carried out with Cambodia and Roseum cotton on the laterite soil in Chhattishgarh, known as bhata, have shown that on very pervious soil of this type, where drainage and root aeration are perfect, very good crops of cotton can be raised though the rainfall is over 50 inches. It is a commonly accepted opinion in this part of India that cotton cannot be grown successully with a rainfall exceeding 45 inches. Drainage and aeration would appear to be all important in the production of good yields of cotton ; so long as these are favourable, the heavy rainfall does not really matter much.” The writer was fortunate enough tosee last January the Chandkhuri experiments referred to in the above extract of a note from Mr. Clouston. Besides their local interest, these results indicate a new field of work on the cotton crop in India, namely, the investigation of methods of improving the yield by some system of under-drainage combined with the improved aeration of the subsoil. In wet seasons like 1916, the cotton crop never does well either on the black soils of the Peninsula or on the alluvium. Vegetative growth becomes unhealthy and the production of mature bolls is far below the normal. All the appearances indicate defective soil aeration. These facts, taken together with the Chandkhuri results on the porous bhata soils, leave little doubt that the cotton crop: would at once respond to some form of sub-soil drainage. Not only would this improve the yield but it would also, in all probability, at once open the door to the successful cultivation of deep-rooted, long stapled varieties. At present, the Indian cotton crop is at the mercy of the monsoon and there are indications, both in the plains and on the black soils, that the varieties which thrive are comparatively surface-rooted. In a dry year, they are liable to suffer from drought, in a wet year, the crop is water-logged. Subsoil drainage and sub-soil aeration, by increasing the root range, might help to render the cotton plant independent of the rainfall. Under the new soil conditions, long-stapled cottons might easily do much better than is now the case.</p>
+<p>In Madras, Mr. Hilson has published a note on a method of selfing cotton which deserves a full trial in other parts of India. As the publication, in which it appears, is a new one and may not reach all workers on this crop, it is re-printed here in full. “ The following method of selfing cotton plants, since it has proved both simple and efficient has been adopted in dealing with the black soil varieties of the Ceded Districts and Cambodia at Coimbatore. The flower is prevented from opening by sewing up the bud in the early morning of the day on which it would open or in the evening of the previous day. The needle is passed through the bud about three times at a point, about a quarter of an inch from the top, where the petals are tightly rolled together. The thread is pulled as tight as possible without cutting the petals. The needle is then passed several times through one of the bracts, leaving about two inches of loose thread between the tip of the bud and the bract. In this way, the flower remains tightly closed and cross-fertilization by insects or wind agency is prevented. After setting, the corolla withers and falls off, when it is suspended by the thread and efficiently labels the boll. It is impossible to fake this effect, thus any intelligent coolie may be employed for the work with perfect safety. After a little practice, the operation can be performed very quickly and one man can self all the flowers, as they appear, of a considerable number of plants. The setting of flowers treated in the above manner is perfectly normal and there appears to be less shedding. of flowers and young bolls than is the case when paper or muslin bags are employed.”</p>
+<p>Rice. Continued attention is being paid to the improvement of the rice crop. Most of the work relates to pure line selection with the object of isolating types of high yielding power. At a few centres, investigations on the inheritance of characters in the crop are also in progress. These two lines of work will be considered separately.</p>
+<p>Pure line selection is in progress in all the chief rice growing Provinces of India. In Burma, work in this direction is being prosecuted in the Southern’ Circle by Mr. McKerral and at Mandalay by Mr. Thompstone. Three selected strains, derived from single plant cultures at the Hmawbi Agricultural Station, are now under distribution and nearly 200 tons of seed of these were distributed during the Jast two years. In Madras, the chief centre of selection work is at Coimbatore. The stage reached in the work will be clear from the following extract from Mr. Parnell’s last annual report :—“ The testing of the yield -of a number of strains and varieties was continued and two that had been the best the previous year were again ahead of all others. One of these gave a very heavy yield on an area of several acres on the Central Farm. It is a very distinct improvement on the local variety and is also a little earlier, a very useful quality on account of the uncertainty of the water supply towards the end of the season. Some very promising strains were obtained in the third generation of a cross between two varieties. They have not yet been tested on a large scale however. Definite experiments were carried out to decide on the most satisfactory method of comparing strains for yield. It was found that long narrow strips 5 by 120 links that is 0-6 cent. in area, gave .a probable error of less than 6 per cent. for the difference between two. This is about half the probable error given by 5—10 cent. plots in ordinary farm experiments. The repetition of these strips, four times, reduces the error to less than 3 per cent. and this system has been adopted on the paddy Breeding Station. Work on the Paddy Survey was continued and a number of new varieties were grown and described during the year.” In Bengal, Mr. Hector has brought his preliminary work on selection to a satisfactory conclusion and an improved variety known as Indrasail has emerged from the tests. Several hundred maunds of seed of this variety were distributed to cultivators during the year. In the Central Provinces, selection work on rice is in pro-</p>
+<p>KCONOMIC BOTANY—AGRICULTURAL. 39 ‘gress at two centres—Raipur and Nagpur. Mr. Clouston sums up the Raipur work as follows :—*‘ Over 100 varieties of paddy have been tested in varietal series on the’Raipur Farm. All have been discarded except six, the outturns of which have, over a series of years, topped the list in the varietal series. These varieties are gumratia, chinoor, parewa, haradgundi, bhondu and luchai. Pure cultures of these are also being propagated and compared. Over half a million pounds of seed of selected gurmatia and parewa from pure strains have been distributed through seed farms this year. Twenty selections have been made from each of the six varieties mentioned above, of which the best ten of each are being tested in plots of one-tenth of an acre this year. One Assistant on each farm is put in charge of this special line of work as I am convinced that the improvement of crops by selection is largely the work of the Deputy Director of Agriculture and his staff.” Mr. Graham reports that the extension of the two selected rices Nos. 12 and 17 in the Northern Circle is maintained. A beginning has been made in the study of the inheritance of characters in rice at several centres. Mr. Hector published a Memoir on the inheritance of anthocyan pigment in paddy varieties and concludes :—({1) The colours in the leaf-sheaths, glume-apex and stigma of certain paddy varieties appear generally to be due tothe interaction of several factors. (2) In certain cases, the colour in the stigma is of a higher order than the colour in the leaf-sheath and glume-apex, and is due to the presence of an extra factor not present in the leaf-sheath and glume-apex. (3) Where the colour has been found to be due to the interaction of more than one factor, the simultaneous presence of all colour factors appears necessary for the production of colour at all. At Coimbatore, Mr. Parnell’s work referred to in the previous report has been continued. He reports that “some of the more definite characters such as duration, size and shape of grain, height of plant prove to be complicated and difficult of analysis.” In Bombay, the Mendelian work on rice conducted by Dr. Burns is described in the Ganeskhind report for 1915-16. Sugarcane. Although India, in comparison with Java and the West Indies, took up the study of cane seedlings comparatively recently, nevertheless a great deal of energy is now being devoted to this work at two centres — Coimbatore and Bangalore—and considerable progress has been made in this difficult and time-consuming undertaking. At the Cane-Breeding Station at Coimbatore, Dr. Barber and his assistants are taking up several lines of work simultaneously, namely, the detailed botanical study and classification of the varieties at present grown in India ; the production and testing of new seedling canes and the study of the conditions under which the sugarcane flowers and sets fertile seed. At Bangalore, Dr. Coleman is also devoting attention to the production of sugarcane seedlings. The object of the Bangalore work is to get a variety with high yielding capacity and rich glucose suitable for Mysore. Varietal tests conducted for a series of years have shown that Red Mauritius yields more than any of the local varieties but its juice is not so rich. Seedlings of this cane have been raised which promise to retain the vigour of the parent while giving a richer juice. Seedlings of White Mauritius and of Striped Mauritius are also promising. A number of these will be tested on a field scale during the coming year. In addition to the work on seedlings, other varieties are also being tested of which Java 33a is likely to prove a useful cane for Mysore.</p>
+<p>In the plains of India, where the sugar cane rarely forms fertile seed and where the difficulties connected with the raising of new seedlings have not yet been overcome, a different line of work has for some years been carried out at Shahjahanpur in the United Provinces by Mr. Clarke. This consists in the study (in the field and in the laboratory) of local and introduced canes which are likely to suit the short growing period of Northern India. The preliminary work in this direction has recently been brought to a successful conclusion, the main results of which are to be found in a paper in the Agricultural Journal of India of July last year. Two improved canes have emerged satisfactorily from these trials—Java 33 for ordinary field cultivation. and Ashy Mauritius for intensive cultivation near the large cities.</p>
+<p>Passing from the main lines of investigation on the improvement of the sugar cane in India to the details connected with this work, a considerable amount of new matter has been published and prepared for the press by Dr. Barber and his staff at Coimbatore. The nature and scope of these papers will be evident from the following extract from the last annual report of this. Station :-—</p>
+<p>“ During the past year, a Memoir (referred to as completed in last year’s report) dealing with the characters of seedling canes and the work of the farm since its commencement has been issued from the press. With the rapid accumulation of observations, several new lines of work are opening up, all of which it is hoped will in time be dealt with as Memoirs of the Agricultural Department. Casual observations as to the characters of two closely allied indigenous cane varieties of South India, Naanal and Cheni, reveal the fact that these two canes are advanced represéntatives of two great classes of canes scattered all over the Provinces of India, differing among themselves in size to such an extent that their relationship has not been obvious before. Thirty-three of these varieties growing on the farms have been brought together and somewhat exhaustively studied. As stated in a preliminary note, published in the Agricultural Journal of India, they are called the Sunnabile and Saretha classes and, with their accurate description, a large part of the less obvious classification of Indian canes has been rendered clear. The study of the general characters of these two classes has been completed and it is intended to summarize these in a Memoir which is nearing completion. - This work has entailed numerous measurements of the lengths of successive organs of the cane plant and it has transpired that these measurements may be plotted out in curves which have very definite characters for the different organs, for the different varieties and groups and even for the localities in which they are grown. The results are so instructive as to the growth of different varieties in different places that it is proposed to collect and compare them and attempt to trace through them the effect of different conditions upon the growth of the cane plant. A very large number of measurements have now been made in various parts of India and it is proposed to present the results of this study in another Memoir. A casual dissection of the underground parts of a few cane clumps has resulted in the discovery that the different classes of canes, from the wild Saccharum spontaneum to the thick tropical canes, while agreeing generally as to behaviour of each class, show a series of distinct stages in the classes, between these two extremes. The stools of about 20 varieties have been dissected and, these suggest that a definite formula can be evolved for each class of canes, which will throw light on its relative stage of development from the wild Saccharum. . A further corroborative series of dissections is included in the year’s work, which will complete the series. It is proposed to present this also in Memoir form. Numerous observations have been made from the start, on the wild Saccharums, especially Saccharum spontaneum which is regarded as the wild form from which cultivated sugarcane has been derived. It has been demonstrated that at least three forms of this species occur, some of them much thicker than the: common kans grass, and correspond to well defined geographical regions. Seedlings have been freely used in crossing with various thick and thin canes. If time permits, it is intended to collect the observations and dissections made of these and other wild species of Saccharum and publish them.</p>
+<p>Two papers were read at the recent Indian Science Congress at Bangalore. (1) A study of the sucrose variations in successive cane joints by Messrs. T. 8. Venkataraman and K. Krishnamurti Rao and (2) Arrowing in the sugarcane with special regard to selfing and crossing operations by the former. These two papers have been published in the special Congress Number of the Agricultural Journal of India. A paper has been compiled by Mr. K. Krishnamurti Rao on the effect of salinity on cane juice and contains a summary of all the observations made at the Cane Breeding Station on this point.”</p>
+<p>Wheat. Little of a scientific nature has been published during the year on this crop and there is practically nothing to add to the details in the previous report regarding the selection and breeding work in progress. Seed distribution, which has now become a very important item in the work of the Agricultural Department, will be dealt with in the next Progress Report on Agriculture. The only purely scientific paper published during the year was the botanical classification of the wheats of Baluchistan, Khorasan and the Kurram valley. In this Memoir, the results of a large amount of preliminary work has been recorded which will serve as an introduction to the improvement of the wheats of the upland frontier valleys. Attention is also drawn to the shortcomings in the existing methods of classification of wheat varieties.</p>
+<p>Weeds. The rapid increase in the growth of the water hyacinth (Hichornia crassipes) in several localities in India and the probability of interference with navigation in the minor water-courses, have led to a certain amount of investigation of this plant. In Bengal, Messrs. Finlow and Maclean have conducted a number of investigations on the manurial value of the weed on the Dacca farm. The analytical figures indicate that rotted water hyacinth is about as rich as farm yard manure (of the same water content) in nitrogen, phosphoric acid and lime, but it contains several times as much potash. The Dacca experiments indicate that the plant will prove of use as manure, and there are said to be indications in the District that the cultivator is beginning to appreciate the agricultural possibilities of the water hyacinth. In Burma, it has been found necessary to legislate against this weed and the Burma Water Hyacinth Act, No. 1, 1917, has been passed in the Local Legislative Council.</p>
+<p>Jute. The preliminary work connected with the botanical survey of the varieties of jute, commenced in 1906 by Messrs. Burkill and Finlow, has led to the isolation by Mr. Finlow of a type known as Kakya-Bombai which yields heavy crops of fibre of good quality. In the present season, 150 maunds of seed were sown sufficient for 1,500 acres of land. So far, no pure line has been found which combines, in the highest degree, the most desirable qualities which are possible, namely (a) high yielding power and (6) maximum strength and durability of fibre. It is hoped ultimately to obtain, by means of hybridi-- zation, what is required.</p>
+<p>Indigo. During the year, an account of the present position of the indigoinvestigations at Pusa was published. The matter was gone into in considerable detail and the report contained chapters on the following—the principles underlying the production of natural indigo; indigo wilt; seed supply and the improvement of indigo. Selection work is in rapid progress and improved kinds are now being grown on several estates. A study of the working conditions disclosed the important fact that under Bihar conditions, the improvement of Java indigo by chemical selection is beset by numerous difficulties. mainly of a botanical nature. Fruit. Attention continues to be paid to the problems connected with fruit culture. Dr, Burns has continued his work at Ganeshkhind and has obtained interesting results in training the guava and in crossing various types of papaya. An exhaustive study of the inflorescence, flowers and fruit of the banana is nearing completion, the results of which have not yet been published. Among other papers on this subject may be mentioned one: by Mr. Vagholkar on the propagation of Zizyphus jujuba in East Khandesh. by ring budding.. Root nodules. An interesting paper on this subject by Mr. Gangulee has recently appeared in the Poona Agricultural College Magazine. The development of nodules on the roots of four plants was studied-~Dolichos- Lablab, Cicer arietinum, Crotalaria juncea and Phaseolus Mungo var. radiatus. In these experiments, numerous nodules appeared on the gram roots five days after sowing, while on the other plants these did not appear till later. Chillies, An account of the various types of chillies cultivated in the: . Central Provinces has been published by Mr. K. P. Shrivastava. Eleven types are described of which one is recommended for dry cultivation and two others where irrigation is possible.</p>
+<p>Soil aeration. A considerable amount of attention is being paid at Fusa to the role of soil aeration in crop production in India. The general nature of the evidence in favour of the view that both yield and quality often depend on soil aeration is set out in detail in Bulletin 61 of the Pusa Institute. This publication has attracted a good deal of attention throughout the Empire and has helped to set on foot a large number of investigations. At Pusa, where collections of types of several crops are grown, it has been found that all the varieties which really do well under the local conditions are shallowrooted while the deep-rooting kinds yield poorly and are often attacked by various diseases. This accords with the view that the Bihar alluvium acts as a vast oxygen filter separating the atmosphere from the soil water which is particularly poor in dissolved oxygen. Only the surface skin of the Bihar alluvium is made use of by crops. As soon as the effective root range is increased by surface drainage, the yield improves. Dilution of the soil with substances like potsherds which improve the aeration also increases the yield. Last year at Pusa, the addition of an inch of this material increased the yield of grain per acre considerably—in the case of oats the increment was 366 lb. per acre, in wheat 269 Ib. peracre. The dependence of quality on soil aeration has been confirmed by Mr. Clouston’s experiments on cotton, sugarcane and groundnuts at Chandkhuri near Raipur on the bhata soils of the Central Provinces. Further confirmatory evidence on the importance of soil aeration on growth both from the cultural and anatomical standpoints have been published by Mr. Hunter in Great Britain. As this work has a direct bearing on Indian agriculture, Mr. Hunter’s papers have been added to the list at the end of this report.</p>
+<p>BOTANY.</p>
+<p>Il.—ECONOMIC BOTANY.</p>
+<p>Part If.—Forest Botany</p>
+<p>R. 8. HOLE, F.C.H., F.L.S., F.ES.,</p>
+<p>Forest Botanist.</p>
+<p>Soil-aeration.—In co-operation with the Chemical Adviser work was continued at Dehra Dun with the object of identifying the factor detrimental to root-growth which has been provisionally defined by the expression bad soil-aeration. As noted in previous reports, it is believed that this factor is, in many cases, primarily responsible for the failure of reproduction in our forests _and for the root diseases of some of our most important species. It was found ‘that if rain water, with an initial content per litre of one milligram of carbon dioxide and 7 milligrams of oxygen, was held in corked pots in contact with soil taken from a local Sat (Shorea robusta) forest, the carbon dioxide increased to 63 milligrams per litre in two days and 233 milligrams in 28 days. On the .other hand, the oxygen content fell to one milligram per litre after two days .and then apparently remained fairly constant. Sal seedlings growing in this _soil which was thus kept saturated with rain water began to show, after 10-13 -days, signs of root trouble, the leaves turning yellow and hanging vertically .downwards, whereas the leaves of the control plants in aerated soil remained .dark green and horizontally extended. After 31 days in badly aerated soil 94 per cent. of the seedlings had their roots more or less extensively decayed. An attempt was then made to test the effect of carbon dioxide on the roots of Sal seedlings by growing the latter in water cultures and bubbling the gas through the culture solutions. After 12 days, 100 per cent. of the seedlings in the injected solutions showed diseased roots whereas only 22 per cent. of the plants in the control solutions showed unsound roots. The concentration of -catbon dioxide attained in the injected solutions (200 to 900 milligrams per litre), however, was considerably higher than that found in the soil solution in the badly aerated pots.</p>
+<p>Further experiments will be undertaken with the object of testing in water cultures the same concentrations of carbon dioxide and oxygen as are actually found to exist in badly aerated soil.</p>
+<p>It has been known for some time that a layer of dead leaves on the surface -of the ground is inimical to the healthy development of Sal seedlings. Sul seed and the young seedling in the first stages of germination are very liable to he killed by drought if they are exposed to sun and dry air and are not kept constantly moist. The injurious action of a layer of dead leaves, therefore, is in part purely mechanical, inasmuch as it keeps the seed out of contact with the soil and prevents the delicate radicle from rapidly penetrating the moist soil. In addition to this, however, a layer of decaying leaves on the surface of the soil interferes with soil-aeration and is thus detrimental to root development. An experiment was carried out to test this last point during the year. Sal seed was germinated in 4 pots filled with loam from a local Sal forest and when the seedlings were well established and had produced healthy green leaves a layer of dead Sal leaves, 6 leaves thick (which is approximately equal to the annual leaf-fall), was placed on the surface of two of the pots containing 26 healthy plants, the remaining two pots containing 24 seedlings being kept as controls. In four weeks, the foliage had turned brown on 6 of the plants in the pots with dead leaves while all the controls were quite: healthy. At the close of the experiment after 6 months, the average length of root of the control plants was 2-9 inches while in the pots with dead leaves the average length was 1-4 inches only.</p>
+<p>The effect of carbon dioxide on the root development of Sandal (Santalum album) seedlings was also tested by growing the latter in water cultures and bubbling the gas through the culture solutions for 10-15 minutes daily. After a period of 6 weeks, the 14 control plants were all quite healthy whereas all the 14 plants in the injected solutions had their roots extensively decayed.. At the close of the experiment the concentration of the carbon dioxide was 500—1,300 milligrams per litre.</p>
+<p>Forest Grasses.—During the year, the Forest Botanist visited the grasslands on the banks of the Brahmaputra in the neighbourhood of Goalpara and identified the dominant species. The chief species is Saccharum spontaneum, Linn. the subsidiary species being Phragmites Karka Trin., Saccharum arundinaceum, Retz, and Saccharum juscum, Roxb. All of these are suitable _ for paper-manufacture and a supply amply sufficient for a pulp-factory appears to be available. A cutting rotation of 2 years is suggested as most suitable to commence with and local experiments have been prescribed for the purpose of finally determining the best rotation most suitable to the loce! conditions. In connection with a scheme to work ulla grass (Anthis‘iria gigantea, subsp. arundinacea Hack.) for paper pulp, experiments were initiated in the Pilibhit Division of the United Provinces last year, in accordance with the Forest Botanist’s suggestions, for the purpose of determining the most suitable rotation. In the case of this grass, at the time of cropping in the cold season, the plants usually contain a number of immature green leafy culms. The cutting of these decreascs the dimensions and yield of flowering culms while the inclusion of them in the cut crop is also undesirable from the point of view of the pulp-manufacturer, inasmuch as they cause agglutination and interfere with the bleaching. In addition to damage by cutting. this grass is locally very liable to fire damage. Fire injures the plants directly by destroying and damaging the culms and rhizomes and indirectly by drying the soil and increasing the damage by grazing of the-young shoots in the hot season by deer and other animals. The results of the first year’s experimental working are strongly in favour of a treatment of annual cuttings of flowering and dead culms only, coupled with fire protection, the immature leafy culms not being cut, and it seems probable that this will be the best system to adopt.</p>
+<p>Sissoo Root-disease.—During the year the Botanist visited the Changa Manga plantation in the Punjab where the Sissoo (Dalbergia Sissoo) has long been suffering from the attacks of the root fungus Fomes lucidus, Fr. In these irrigated plantations, under the system of working now in force, the conditions of water-supply are by no means ideal for Sissoo, at some periods of its growing season there being too much water and insufficient soil aeration, while at other times there may be a deficiency of water. This irregularity it is believed increases the susceptibility of the tree to the attacks of the fungus.</p>
+<p>It is interesting to note that Petch, some years ago in Ceylon when studying the root disease of the Coconut Palm caused by this same fungus, reported that it occurred “under both extreme conditions of water-supply, but not under intermediate, more normal, conditions.” Experiments have been initiated at Dehra Dun to test the susceptibility of Sissoo to the attacks of ‘the fungus under different conditions of soil moisture and #ration. With the help of local officers it is also hoped to start experiments with different amethods of irrigation and meanwhile it is at all events advisable to see that, in all sites selected for new plantations, all old stumps are first rooted out and burnt and to prevent as far as possible infection being brought from outside in the canal water or otherwise.</p>
+<p>Spike Disease of Sandal.—Dr. Coleman published an important paper during the year describing the experiments in which he succeeded in communicating the spike disease to healthy sandal plants by grafting them with spiked branches. Systematic.—The two descriptive lists for the Central Provinces were published during the year and Mr. Parker's forest flora of the Punjab is in the Press. The Botanist read a paper on the Indian species of Iseilema at the Science Congress held in Bangalore in January. The species of this genus have been much confused in the past and in this paper emphasis was laid on the fact that systematic work on the accurate definition of species is essential for economic development. Incidentally also such work is of scientific importance in its bearing on the question of the origin of species.</p>
+<p>I1.—ECONOMIC BOTANY.</p>
+<p>Ill.—Mycology and Plant Pathology.</p>
+<p>B. J. BUTLER, M.B., F.LS.,</p>
+<p>Imperial Mycologist.</p>
+<p>Agricultural Research Institute, Pusa.—The following is an account of the chief investigations at Pusa during the year.</p>
+<p>Ufra of rice.—The investigation of “ufra,” a disease caused by an eelworm, Tylenchus angustus Butl., was continued by the writer in collabora- ‘tion with the officers of the Bengal Agricultural Department. During the year, it has been traced across the Megna into the districts of Bakerganj and Faridpur, as far as the borders of Kulna. Five districts, Noakhali, Tippera, Dacca, Faridpur, and Bakerganj, are now known to be infected, and extension is probably going on into Mymensingh, Kulna, and Sylhet.</p>
+<p>Enquiries were directed to elucidate some of the anomalies observed in the parasitism of the worm. It has been confirmed that the spring or “ boro ” crop escapes, although often exposed to infection from a previously diseased “aman ” or winter crop, and that, in general, the transplanted varieties are not attacked. It has been established that the “ boro” crop, grown under ‘irrigation during the dry months from January to April, avoids damage merely because the worms are unable, in dry weather, to leave the water to climb up to the susceptible parts of the rice plant, which are towards the top of the shoot. Experiments have proved that the worm can live for at least 8 months if fully dried and for much less—probably less than 2 months—if totally immersed, but that under such conditions it neither feeds, nor grows, nor reproduces. In very humid air, however, it moves readily outside the water, and it is only in really damp weather that migration to the above-water parts of the rice plant occurs, and that feeding and reproduction become possible. Hence the active life of the worm is confined to the period from June to Novem- ‘ber, when humidity is high, and for the rest of the year it remains quiescent or at most, if it reaches water, swims about for a few weeks without feeding or multiplying. Thus, though it is possible that there is some infection of the young “boro” seedlings in the first month after they are transplanted, no further injury can be caused once the dry weather comes, and the crop matures in safety. In some areas, the period of active life may be prolonged into February, since there exist low-lying patches which do not dry out after the annual inundation until February, anda second growth of small shoots with dwarf ears comes from the winter paddy stubble in such spots. The heavy night dews of December and January allow of infection of this second growth, but by the end of February even it ceases to support the parasite. Leaving: aside these areas, the broadcasted winter rice lands usually dry out in December, and the parasite remains quiescent in the dry stubble until the next crop is: put in, in March or April. It then resumes active motion, but the experiments. indicate that infection of the gnowing crop does not occur before May, when the rains usually break in these districts and humidity rises enough to permit of: migration. By June, attacks on the maturing “aus” or autumn paddy are: visible and by July they can be found in the still immature winter crop. They’ would doubtless be observed a month or so earlier, were it not that the symp-- toms of infection are not easily recognisable in immature plants and that, since multiplication does not begin much before June, the early attacks are usually mild. In transplanted paddy conditions are different. The transplant-- ed rices (leaving out the “ boro” and the rare transplanted “aus ” kinds) are* usually put out in August in relatively high fields. After harvest, these fields. carry little stubble and are well cultivated as compared with the lower land.. Experiments have shown that removal of the stubble is usually effective in preventing the disease and the few worms that may be left behind are ploughed: in early and do not survive long. Occasionally a transplanted field becomes: attacked (usually, no doubt, by spread from a neighbouring low field as the flood rises) but such attacks are rare and the parasite is not likely to survive: until the new crop is put out in the following August. Hence the immunity of’ transplanted paddy is due to the relatively high level at which it is grown, to the more complete removal of the stubble at harvest, and to the early and: thorough cultivation given to the fields in the spring.</p>
+<p>Where the land dries out in December (asin most of the infected tract),. the removal or burning of the stubble, combined with early cultivation, is the best way to combat the disease. This method has been entirely successful’ in a number of experiments carried on at Pusa and Dacca, and promising re-- sults have also been obtained on a field scale in several infected areas. In the: low-lying patches, which do not dry out by the beginning of the year, it has failed. The failure is due to the difficulty in burning the wet straw and in cultivating the muddy soil so as to cause the debris to decompose. In such places, the worm has normally only to go through a month or two between. death of the second growth from the stubble and the germination of the new’ crop. Hence early attacks occur, and each such patch serves as a focus of infection. To deal with these cases, experiments are being undertaken in.. two directions. Where a permanent water channel can be cut, the fields along its banks may be lowered and embanked so as to grow the immune “ boro ’”” crop ; and where this is impracticable, the swampy patches may be drained so as to permit of early cultivation and stubble-destruction.</p>
+<p>Other remedial measures being tried comprise the growth of early maturing ‘kinds, which escape severe damage owing to their short growth period not allowing of much multiplication of the parasite; the encouragement of jute cultivation, with a view to establishing a rotation; the encouragement of transplantation ; and the more extensive growth of cold weather crops. An account of the investigation to date has been prepared for publication. It is of interest to note that a second species of Tylenchus, agreeing in its main features with the peculiar mode of life of Tylenchus angustus, has recently been recorded attacking black currants in England, and it is probable that other cases will be found. Orobanche on tobacco and Brassica. —further experiments were carried out by Dr. Shaw with the object of testing the claim that sodium nitrate is a specific against this pest. The results of the previous season’s work had been partly obscured by the fact that the amount of Orobanche appearing in a plot seemed to depend as much upon the degree of infection in the soil as upon the influence of any application of sodium nitrate. During the season 1916-17 the experimental plots were so arranged, in the light of the information gained during the previous season, that this factor was eliminated: It was then found that the amount of Orobanche which came up in any particular plot depended largely upon the degree of infection in the soil and was practically uninfluenced by any application of sodium nitrate upon an agricultural scale.</p>
+<p>The species of Orobanche examined were O. cernua Leefil, and OQ. indica Ham, and, as in the previous season, the former proved to be restricted to Solanacew while the latter occurred principally upon Crucifere, and only to a modified extent upon Solanacee. With a view to testing the parasitism of these species in greater detail than was possible within the limits of a field experiment, a series of pot cultures was carried out. Four host plants were used, namely tobacco, cabbage, mustard, and turnip, and these host plants were infected with seed of O. cernua and O. indica which had been collected from Orobanche parasitic both upon the species of host plant infected and upon the other three host plants. Thus pots containing tobacco plants were infected with seed of O. cernua collected from O. cernua upon tobacco, and with ‘seed of O. indica collected from O. indica upon mustard, from O. indica upon tobacco, from O. indica upon cabbage, and from O. indica upon turnip. The same treatment was applied to mustard and to the other host plants. The results showed that O. cernua was strongly parasitic upon tobacco, and did not attack the other three hosts; while O. indica was not parasitic upon tobacco unless the seed used had been collected from plants which were parasitic upon this host, in which case such seed was not capable of infecting mustard plants. Seed of 0. indica collected from plants parasitic upon either mustard, cabbage, or turnip, however, would not infect tobacco but was strongly parasitic upon all of these hosts. Thus there appears to be two races, or strains, of O. indica, one parasitic upon tobacco and not infecting mustard, and the other parasitic upon mustard, or the allied cabbage and turnip, and not infecting tobacco. Certain of the pot cultures received heavy applications of sodium nitrate, which, however, did not have any marked effect upon the’ occurrence of Orobanche ; the details and results of all the above experiments: ate now in the press.</p>
+<p>Phytophthora investigations.—Mr. Dastur has continued his studies on this important genus. The “ Black Thread” disease of Para rubber trees is fully described in the “ Memoirs” and, as a result, the attention of other. workers has been directed to the similar condition prevalent in Ceylon and Java. It seems clear that the disease is found in most parts of the East where rubber is grown, but the Java workers still hold that it is due to: the same parasite that causes. rubber.and cacao canker, and is not a new disease. Mr. Dastur has given reasons for believing the parasite to be a distinct species, a matter of considerable economic importance since the canker’ fungus is common especially in the neighbourhood of infected cacao trees.. He has found the Black Thread fungus to be much more restricted in its parasitism than Phytophthora Faberi (the canker fungus) and has quite failed to get it to attack cacao and other hosts of the latter. The remedial measures. recommended are being tested on a plantation scale in Burma. The chief are the free admission of light and air amongst the trees by judicious thinning and the cessation of tapping during the monsoon months on all diseased trees. In South India, where the same or at least a closely allied species is under investigation, good results have been obtained by the application of antiseptic: and waterproof smears to the cut surface left after tapping. Tar and tallow; sulphur, cowdung and clay, have been used, and no doubt other more efficient mixtures will be found. It is not yet certain whether similar measures wilk be required in the relatively drier parts of the Burma rubber districts and,. at the time of writing, Mr. Dastur is carrying out further enquiries in Burma.</p>
+<p>A second Memoir contains an account of a biologic variety of Phytophthora parasitica Dastur, found in Pusa on Vinca. It is a weak parasite, inoculations failing as a rule unless the atmosphere is almost saturated with moisture, but succeeding in damp air on a considerable number of garden plants. The fungus is, therefore, of more scientific than economic interest.</p>
+<p>In a third paper, Mr. Dastur discusses the conditions influencing the distri- _ bution of Phytophthora infestans, the cause of the common potato blight. In India the fungus is ordinarily restricted to the Himalaya, Khasi, and possibly Nilgiri Hills, but periodical outbreaks have been observed in the Gangetic plain and the valleys of Assam and Sylhet. An analysis of the conditions: leading to these attacks indicates that’ temperature, moisture, and source of origin of the tubers are all important factors in controlling the distribution of the disease. Long exposure to temperatures above 77° F. is already known: to be fatal to the fungus, and such temperatures are usually found at the time of sowing the plains’ crop. Furthermore, damp weather at. the period of fructification of the fungus (January and February in the plains) is necessary to permit free reproduction and dissemination. And unless the tubers. come from some already infected area, such as the Himalaya or Khasi Hills, they are not liable to contamination and they will escape disease in the plains, since the plains’ crop is normally free and local infection not usually to-be feared. The outbreaks investigated showed that the seed used was probably infected. that it was brought from the Hills when the temperature below was under the normal for sowing time, and that the crop was exposed to rain or ground fogs as it ripened. Unless all these conditions are met, the crop may be expected to escape in the plains and in most of peninsular India, Rhizoctonia and allied fungi.—Evidence was obtained that the jute disease caused by Rhizoctonia is associated, in severe attacks, with deficiency of some soil constituent, and the enquiry is being continued by Mr. Finlow, Fibre Expert to the Government of Bengal, who has obtained results pointing to potash as the constituent in question. Soil conditions are probably also concerned in the cotton disease known as “root rot” in northern and western India, which is frequently associated with the same fungus. The writer visited the Punjab in connection with this case. Dr. Shaw has continued his study of the sclerotial diseases of sugarcane and rice. At least three distinct forms attack sugarcane, one being identified as Rhizoctonia destruens, while the other two have not yet been named. One of these latter (or a very similar species) has also been found attacking rice, and all these, together with some other species obtained on various crops during the year, are being submitted to comparative study. '</p>
+<p>Anthracnose of Chilli and other crops.—The chilli disease at Pusa ascribed in last year’s report to Colletotrichum nigrum, has since been determined, with the aid of the United States Department of Agriculture, to be due to a distinct fungus. The latter has now been identified with Vermicularia Capsici, already known in Madras, while the true Colletotrichum nigrum has been found recently in Burma. A third allied form, Glomerella piperata, occurs sporadically throughout India. It has been decided to restrict the name “ anthracnose ” to the diseases caused by the last two (which are doubtfully distinct) and to call the Vermicularia disease “ die-back.” Die-back is much the worst of the three, and experiments have been continued with a view to obtain a satisfactory treatment. Seed selection, from which much was hoped, has failed, but it has been found that one or two sprayings with Burgundy mixture at the end of the rains give good results. Further experiments are in progress. The same confusion in regard to the fungi causing anthracnose in pulses and Solanacew appears to prevail. Vermicularia Capsici has been found to attack these plants and to cause a disease resembling the anthracnoses to which they are also niche Mr. Dastur is carrying out a detailed study of these forms.</p>
+<p>Sal tree disease.—Dr. Shaw has continued his work on this disease, which appears to be causing increasing damage in north Bengal. The life history of Polyporus Shoree is being followed out in culture and its parasitism tested by inoculations in the forest. The work has not yet given definite results.</p>
+<p>Miscellaneous.—Extensive trials of spraying against peach leaf curl were Brown, Agricultural Officer, North-West Frontier Province, the results being distinctly encouraging. Powdery scab of potatoes, caused by Spongospora subterranea, was recorded from Bombay for the first time in India. This is the first parasitic Myxomycete found in the country. The suspected cause of the soft rot disease of ginger has been isolated and its parasitism established not only on ginger but on chilli, tobacco, and other plants. It is a Pythium, allied to P. gracile. Several parasites of tea and coffee, not hitherto known to occur in India, were identified, amongst them being Rosellinia bothrina, Spharrostilbe repens, and Cercospora coffeicola. The writer has published an examination of the factors controlling the dissemination of parasitic fungi and of the legislative measures which may be applied to the protection of crops against introduced diseases. Two types of dissemination are distinguished, continuous or short-range and discontinuous or long-range. For the former, fungi are so well equipped that measures to check it are likely to prove abortive. For the latter, however, human activity as displayed in the moving of living plants from one part of the world to another, is by far the most important factor and is susceptible of control. A detailed examination of the history of many of the chief diseases of economic plants which have appeared in recent years, shows plainly that they follow the trade routes and are closely bound up with movements of living plants, conveyed by traders, botanists, and settlers. It is open to question whether the benefits thus gained are not outweighed by the losses caused through the introduction of disease. The application of legislation to the checking of this danger is discussed at length, with particular reference to the International Phytopathological Convention of Rome, drafted in 1914.</p>
+<p>Other Scientific Departments.—The following are the chief items of mycological work carried out by other scientific departments, chiefly Departments of Agriculture. Madras.—The following note has been communicated by Me. McRae, Government Mycologist.</p>
+<p>“ The cultural work on Ephelis Oryz@ Syd. has been advanced, but the whole series of inoculations on paddy in the field this year has yielded no definite results. Fomes australis, a fungus produced on dead plants of Coffea arabica, has been brought into culture and has fructified in culture. The mycelium from a culture inoculated on the roots of Grevillea robusta, a common shade tree of coffee estates, infected them, but on the roots of Coffea arabica, Acacia decurrens, and Zizypus rugosa it did not on those examined, and the others have as yet shown no outward sign. Inoculations will be repeated during the rains. The fungus has also been found on orange trees that had recently died. The method of control of the fruit disease of Capsicum frutescens, caused by Vermicularia Capsici, is being worked out in the field. Bordeaux mixture, when sprayed evenly enough, prevents the fungus from attack-<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">1</a></sup></p>
+<p>“ The species of Phytophthora found on Hevea brasiliensis has been found ‘to be parasitic on Hevea as a fruit-rot, a leaf disease, a die-back of branches, and a bark rot. The fungus lives through the dry weather as mycelium in the branches that have died back and as resting spores in the fruits. Experimental work with a view to check the fungus is being done this year on 350 acres of planted Hevea. Dead branches were removed after the flush of leaves developed, and fruits were removed before the coming of the rainy season. By inoculation, the fungus has been found to be parasitic on Manihot Glaziovii (Ceara rubber).”</p>
+<p>Notes on some South Indian fungi of interest are- published by Mr. McRae in the Year Book of the Madras Agricultural Department.</p>
+<p>Mr. Sundararaman has contributed to the last-named publication a note on the common Sorghum smut, Ciniractia (or Sphacelotheca) Sorghit. He estimates the loss at 10 per cent. of the crop in many districts and gives an account of its characters, mode of infection, and control. Copper sulphate, formalin, and hot water have all proved effective in seed disinfection and properly used will give a crop free from smut. For practical reasons he advocates the first named, used in 2 per cent. solution, the period of immersion of the grain being 15 minutes. He shows that this cereal is very resistant to copper sulphate, germination being unaffected by strengths more than sufficient to kill ‘the fungus.</p>
+<p>Mr. Anstead, Deputy Director of Agriculture, Planting Districts, carried -out the following work in the Scientific Department of the United Planters’ Association of Southern India.</p>
+<p>The brown blight of tea, caused by Colletotrichum Camellia, has recently ‘become prevalent on tea estates and has caused considerable damage, especially to nurseries. Hitherto it has been looked on as a minor pest and the -conditions leading to its sudden virulence are not understood. It has been ‘studied in co-operation with Mr. McRae, and recommendations for treatment made. In nurseries, it is recommended that as soon as the disease appears, all .attacked leaves should be picked off and burned and the plants then sprayed ‘with Bordeaux mixture. The nurseries should be kept open to light and air, free from weeds and fallen leaves and as dry as the plants will stand. Liming the soil is also advantageous. After the plants are put out as supplies or in ° ‘new clearings, the same general measures are required. In old tea, when the attack is severe, prunings and fallen leaves should be burned, the ground limed at the rate of 5 ewt. per acre, rapidly acting nitrogenous manures avoided and phosphates and potash (or wood ash) applied. Very successful results have been obtained by these measures on an estate scale.</p>
+<p>Grey blight of tea, caused by Pestalozzia, is often mingled with brown blight and can be controlled in the same way. Coffee black rot (Corticium Koleroga) and leaf disease (Hemileia vastatrix) have also been attacked by spraying. The experiments have shown that the former disease can be successfully controlled with Bordeaux mixture combined with regular pruning. Leaf disease, however, is more troublesome. If large areas, up to 100 acres or more, can be sprayed before the attack begins, the disease is lessened and after some years of regular treatment it would probably be reduced to negligible proportions. On a small scale, however, the sprayed patches are quickly reinfected from the untreated areas.</p>
+<p>Experiments in the control of the Phytophthora disease of rubber were carried out in co-operation with the Government Mycologist. Four large plots were taken up in different localities in 1917 and various methods of treatment are being tested. No results can be expected as yet.</p>
+<p>An attack by a species of Glaosporium occurred on a tea estate two years ago and caused a severe leaf-fall. It was treated by removing diseased and fallen leaves and spraying. Then the dead wood was pruned out, the soil cultivated, and lime and nitrolim added. This was successful at the time, but a new attack developed this year. It is uncertain whether the disease is &amp; new one ; it seems to resemble in some respects a disease which does considerable damage at times in Assam but has not, as yet, been studied scientifically.</p>
+<p>Mysore.—Dr. Coleman, Director of Agriculture, has published a bulletin giving the results of the preliminary investigations of the “ spike ” disease of sandal, a disease which threatens the existence of this tree in South India. After giving an account of the origin and spread of the disease and reviewing previous work, the author discusses the histological changes in the tissues of affected trees and notes the evidences of profound physiological disturbances in their metabolism. The chief of these is the presence of abnormal quantities of starch in the tissues. This feature has been correlated with diminished dias-- tatic activity of the diseased, as compared with healthy, leaves, so that the © starch formed is not sufficiently translocated. There is probably also an actual increase in carbon assimilation in the early stages of the disease, though the evidence on this point is not yet fully available. No parasite has been found, and the author inclines to the view that the cause is a virus whose active principle is an ultramicroscopic organism. The similarities between “ spike ” and certain other obscure diseases, such as “ peach yellows”, are noted and experiments described showing that infection can be obtained by grafting a diseased branch on to a healthy stock, as in the last-mentioned disease. Intection by other means has so far failed. No evidence was obtained that external conditions of soil, climate or the like have any connection with the disease, beyond increasing its virulence, but it has been conclusively proved to be an infectious disease. How it spreads is not known, but diseased trees are a danger and should be promptly removed. This is the only recommendation that can be made at present. Dr. Coleman’s work on black rot of coffee, caused by Corticium Koleroga, mentioned in last year’s report, has been written up and will be published shortly. A note on the fungi attacking green bug (Coccus viridis) will also, it is hoped, be issued soon. Practical measures against areca palm diseases were continued. Considerable promise of success against the root disease (caused by Fomes lucidus) by trenching and liming heavily, has been obtained. The campaign against Koleroga (caused by Phytophthora Arece) has yielded excellent results. In one garden the disease has been stamped out, no case having occurred for two. years ; and others that have remained free under treatment for several years will now be left alone to see if there is any recurrence. Bombay.—Mr. Ajrekar has continued the study of a disease of citrus trees. ' associated with a species of Nectria. Inoculations with this fungus have so far failed. The disease was successfully treated by spraying with Bordeaux mixture and resin just before the rains. He has also attempted to establish a relationship between a Sphacelia which is parasitic on ears of jowar and a Cerebella found in the same situation. It is still uncertain however, whether - the latter fungus is not merely a parasite or epiphyte on the former. Other research work by this officer included enquiries into a cardamom disease in Kanara, the connection between Fusarium and the scab of citrus (which recent work at Pusa has shown to be ordinarily a bacterial disease) and the life history of Ustilaginoidea virens on rice. The note on the use of copper sulphate in preventing sugarcane smut, referred to in last year’s report, has been published. Messrs. Ajrekar and Kulkarni have commenced the study of the rotting of stored potatoes. So far three rots have been distinguished: a dry rot due to Fusarium, another due to Rhizoctonia, and a wet rot, which is bacterial. Mr. Kulkarni has completed and submitted for publication his study of ~ the smuts of jowar (Sorghum) in Bombay. The fungi concerned are Sphace-. lotheca Sorghi, S. cruenta, Ustilago Reiliana, and Tolyposporium filiferum. A more detailed account of the work is deferred until next year. This officer has also continued the campaign against “ Koleroga ” disease of areca palms, 12,000 trees having been sprayed against 9,000 the previous year. A small plot has been taken up in Surat district for the selection of sugarcane against red rot. Mr. Patwardan was in charge of operations against grape-vine mildew, and has commenced work against vine anthracnose. The operations have been extended from Nasik to Satara and continue to give very satisfactory Central Provinces.—The work of this Department was carried ont, in the absence of a mycological staff, chiefly in the direction of identifying diseases with the assistance of Pusa, and in isolating disease-resisting varieties of crops. Much damage was done to rice by Sclerotium Oryzw and steps are being taken to find resistant varieties. Promising varieties of rustresisting wheats are now being tested at Jubbulpore. The destructive fungus, Cercospora beticola, was recorded for the first time in India and the perfect stage of the peach rust obtained, also for the first time. Citrus diseases wereobserved, the chief being an attack of Rhizoctonia on lemon seedlings and a disease of citrus stocks in the Nagpur nursery which may be due to Phoma macrophoma. “Foot rot” did slight damage at Tharsa.</p>
+<p>Indian Tea Association.—Mr. Tunstall, the Mycologist of this Department, has continued his investigation of the root diseases of tea. He has succeeded in obtaining the perfect stage of one species of Rosellinia parasitic on this plant and also in obtaining material and cultures of the red rot . disease, which permitted of the identification of the parasites at, Pusa as Rosellinia bothrina and Spherostilbe repens respectively, both new to India and the latter new for tea. The former is prevalent in Darjeeling, but is not the only Rosellinta attacking tea in India. It can be checked in early stages by liming and clean cultivation. Spherostilbe occurs in stiff, acid soils and can be checked by removing diseased bushes and liming the soil.</p>
+<p>A disease of tea stems in Darjeeling and the Terai has been found to be due to a Nectria which spreads from certain shade trees. It is a wound parasite of tea, entering at the wounds made by pluckers and extending down so as to kill the bush in two or three years. It can be stopped by pruning out diseased stems and applying lime-sulphur solution immediately. This treatment was successful on a large area in the Terai and is being widely adopted.</p>
+<p>The practical methods of blight prevention received much attention but progress was slow, owing to the war. A scheme for general co-operative blight treatment was favourably received by the Darjeeling Planters’ Association and experiments on a large scale have been arranged for.</p>
+<p>Other work included observations on the dissemination of blister blight, experiments on the effect of general spraying treatment on the yield of tea, -and an enquiry into the cause of deterioration of certain bheel gardens in -Cachar and Sylhet. C. M. HUTCHINSON, B.A., M.A.E.B.,</p>
+<p>Imperial Agricultural Bacteriologist.</p>
+<p><em>Scan pages 39–63 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663729">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p59-1">
+<p>ing the fruits but, as the fruits are produced over a long period, spraying, to be effective, has to be done several times.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geodesy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. GEODESY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. GEODESY
+</div>
+</div>
+</a>
+<a href="agricultural-bacteriology.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. AGRICULTURAL BACTERIOLOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. AGRICULTURAL BACTERIOLOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

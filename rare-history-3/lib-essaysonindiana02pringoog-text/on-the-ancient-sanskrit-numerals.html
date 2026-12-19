@@ -1,0 +1,734 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-essaysonindiana02pringoog-text/on-the-ancient-sanskrit-numerals.html">
+<link rel="prev" href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html">
+<link rel="next" href="new-method-of-block-printing-with-notices-of-unedited-coins.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. ON THE ANCIENT SANSKRIT NUMERALS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-on-the-ancient-sanskrit-numerals" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on Indian antiquities, historic, numismatic, and palæographic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essays-on-indian-antiquities.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSAYS ON INDIAN ANTIQUITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="numismatic-essays.html" class="md-nav__link">
+<span class="md-ellipsis">
+NUMISMATIC ESSAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-early-bhilsa-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE EARLY BHILSA ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="resume-of-indian-pali-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RESUME OF INDIAN PALI ALPHABETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-the-ancient-sanskrit-numerals.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-on-the-ancient-sanskrit-numerals" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="new-method-of-block-printing-with-notices-of-unedited-coins.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NEW METHOD OF BLOCK PRINTING; WITH NOTICES OF UNEDITED COINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-to-bactrian-numismatics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ADDITIONS TO BACTRIAN NUMISMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discovery-of-the-bactrian-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epochal-and-territorial-distribution-of-the-bactrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EPOCHAL AND TERRITORIAL DISTRIBUTION OF THE BACTRIAN MONARCHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coin-catalogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+COIN CATALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-on-the-ancient-sanskrit-numerals" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-on-the-ancient-sanskrit-numerals">Chapter 4: ON THE ANCIENT SANSKRIT NUMERALS<a class="headerlink" href="#chapter-4-on-the-ancient-sanskrit-numerals" title="Permanent link">&para;</a></h1>
+<h2 id="41-on-the-ancient-sanskrit-numerals">4.1 ON THE ANCIENT SANSKRIT NUMERALS<a class="headerlink" href="#41-on-the-ancient-sanskrit-numerals" title="Permanent link">&para;</a></h2>
+<p>very series of Surashtrian coins to which I have been just alluding. But here again I must solicit a little patience while I describe the grounds of this new assertion.</p>
+<p>ON THE ANCIENT SANSKRIT NUMERALS.</p>
+<p>The most ancient mode of denoting number in the Sanskrit languages, as in the Greek and Latin, was by the use of letters in alphabetical order. This system we find prevalent in all ancient Sanskrit works, as well as in the Pali, the Tibetan, and other derivate systems. There do not, indeed, appear to be any numerals peculiar to the Pali. In their sacred records the words are always written at length; they have also the symbolical words of the Sanskrit astronomical works, and what is called the Varna sankhya, or numeral classification of the alphabet. The numerals now employed in Ceylon, Ava, Cambodia, Siam, have hardly the slightest affinity to one another.</p>
+<p>When this system was exchanged for that of the decimal or cipher notation does not appear to be known, or to have been investigated by the learned. Up to the ninth or tenth century of our era, the Nagari numerals extant on numefous monuments do not differ materially from those now in use.</p>
+<p>In the Gupta class of inscriptions, as far as I know, no numerals had as yet been found until I noticed ant. xix] ON THE ANCIENT SANSKRIT NUMERALS. 71 some doubtful and unknown symbols on the Bhilsa monument. In the Buddhist pillar inscriptions the dates where they occurred were uniformly expressed at fall length.</p>
+<p>A few months ago I was engaged in transcribing and reading with my pandit some copper-plate grants supposed to be of the third century, found in Gujarat by Dr Burn, whose beautiful copies of them I hope shortly to make public. In one of these, the date was entered at full in the words qaat qwawtiegaaafa &amp; ‘in the semvat year three hundred and ninety-four.’ A few lines below this the word uae s again occurred, followed by three symbols,' d, m, f, which must, of course, be numerals: they are more exactly copied in pl. xl., and, according to the preceding statement, should be 394.</p>
+<p>On a second plate in the same manner, the date in words was dqay ya Wafyafas aria yareqeet, ‘in the 15th of Kartik, samvat 380,’ and in figures 4, d, J, arfie 3</p>
+<p>On a third plate the date in words was Wawaqer faufaa arf draare@, ‘Kartik full moon, samvat 385,’ and in figures d, /, 2, and 0, t, as before: in both of which the same symbols occur for 1, 3, 8, and 5; and the latter figure, much resembling the ancient letter na; but slightly altered, was again observed on a fourth plate sent me by Dr. Burn, from Gujarat, which did not contain the date in words, thus, #, d, %, h.<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">1</a></sup></p>
+<p>Much pleased with this new train of discovery, I turned to Mr. Wathen’s paper in the fourth volume of the Journal, in which I remembered his interpretation of the date on a similar grant by Sri Dhara Sena, as being in the ninth year of the Valabhi Samvat of Tod, corresponding with a.p. 328. Here the translator had no written entry to guide him, nor had he any clue whereby to recognize the numerals which followed the abbreviated Samvat, thus, d, c, which we now perceive to be 300, + some unknown unit. I immediately wrote to Mr. Wathen and to Dr. Burn, requesting them to examine carefully the dates of all other plates in their possession, and from them in return I received all the examples which are inserted in plate xl. From the whole series combined, we may venture to assign a certain value to the 1, the 3, the 4, the 5, the 8, and the 9.</p>
+<p>The last of these, I could not but remember as the symbol on one of the Bhilsa inscriptions, which led to so many conjectures a year ago. In the form of @ we have evidently our m, or the year 9, but the three strokes at the side would appear to modify its value, or to be themselves a numeral, perhaps the o. Then, as we find the preceding &amp; has not a dot above it, we may use that also as a numeral, and understand the whole k, m,# as 2 or 6, or 790 according to the value to be hereafter assigned to k.</p>
+<p>Again, in the second Bhilsa inscription (‘ Jour. As. Soc. Beng.,’ vol. vi., p. 458, pl. xxvi.), the fig. 3, with another, is perceived following the word wat, and the last letter may possibly be a numeral also. In Mr. Ommanney’s Multai inscription, two numerals of the</p>
+<p>12 8 #&amp;# &amp;§ 6 F 86 GY O tater roartgee «= CU RABYEOTE? Deanigart ¢Weomuy FR %*eBYU YMC YL ® Hepalase coins ditt 12ar~sSenca-: Tibetan 7 2AAXNBSVYAA? furmeseé 95JRBRIIGFTET CL? Coylonase GY Ge Cre C7 aw O GY GD GOV G1 Karnita and Telinga Oo3dYvrY XGDNYNS XO</p>
+<p>3 m2 7 w Cle OA &amp;Yy vw Pili Lecter neumerale © 3 seeglrete }</p>
+<p>Bumavdenie 12 8 2 2 Ble wo 6 modern Cc &amp; wz a Dede BRAT</p>
+<p>|r wer © HY VA 4</p>
+<p>Ancient Numerals on Copper-plate Grants. NW. Kaira, D! Burn. in words, NBM AHAWSY Ja 5) 8F (somver 3967 N° 2. Ie words and figures I CD" (360)-.N°3. Yo 10 (355) AT&amp; Dooly in figures NENG we5,d? TASH. WTO V°6_D? ayer ma qa= Samat 375? or 30 ardha puusha Bhilei, Irecription W°7. LAS titer sam OE FLU2 g Y. 79? Dhidrapada de. 54 DPV" 8, second, loss pater. NERA a] H PAY BA Aw</p>
+<p>Numerals on the Satrap Coins of Surashtra. Sire cins,9 ™ OB i c Yoo y LIOI 2YQ we Copper do. 13 (Stay) nKo? 14 (Conolly) “| WH 1 Lead do. COT 89M YB may whan date Be ANCIENT NUMERALS restored Qh Q J ye Y oN CO &amp; ee ee a, ae a a aa saw) ee 2 ART. x3x.] ON THE ANCIENT SANSKRIT NUMERALS. 73 same class were observed (‘Jour. As. Soc. Beng.,’ vol. vi. p. 869.)</p>
+<p>It may also be remembered that in my notice of the Surashtra coins (vol. i, p. 433), I remarked behind the head on the obverse, besides a legend in corrupted Greek characters, a few strange marks, not at all like either Greek or Sanskrit alphabetical characters; to these I now re-directed my attention, and was happy to perceive that they too were in fact numerals of the same forms, and of equal variety with those on the copper-plate grants.</p>
+<p>I have arranged at the foot of pl. xl. those specimens in my own cabinet, on which the figures are best developed.</p>
+<p>Upon bringing the subject to the notice of Dr. Burn, at Kaira, he wrote me that he had already remarked these symbols on another very numerous class of old coins, found in the ruins of the Gujarat towns. They are madé of lead or tin; and have on one side, in general, a bull, and, on the other, the triple pyramid which forms the central symbol of the silver hemidrachmas of the Surashtra satraps. I have not found space to introduce them into the present plate, but fig. 22, pl. xxxvii. will serve as a representative of the whole class. It is a finely preserved copper coin, most opportunely discovered and presented to me by Lieut. E. Conolly, from Ujem. It bears the numerical symbols d, k, very distinctly marked under the Chaitya symbol. Among the facsimiles of the leaden coins, I find d, J,:, and d, m,:, with barely room for a third figure, but in one the reading is d, 7, g, so that we may venture to 14 ON THE ANCIENT SANSKRIT NUMERALS. [aar. xrx. place them all in the fourth century of some yet unknown era.</p>
+<p>Among the silver coins the variety is greater : fig. 23, which I find by the reverses is a coin of Rudra Sah, has the year d, /, h.</p>
+<p>Another, fig. 26, also of Rudra 84h, has the third figure well developed d, {, a. Fig. 24, of the son of Rudra Dama (the repairer of the Girndr bridge), has apparently the numbers, d, m, :, or 390.</p>
+<p>Fig. 12, from Ujein, Rudra Sah IT. has d, d, 4, the first three rather faint. In a coin of Viswa Sah, given to me by Mr. Wathen, similar to fig. 9, of the plate, the date is d, b, g.</p>
+<p>Fig. 25, is a well brought out date d, 7,:, on a com of Atri Dama, son of Rudra Sah, in my cabinet: the coins of the same prince in Mr. Steuart’s plate, and one also of Aga Dama shew traces of the same second figure.</p>
+<p>Now, although the succession of the Satraps, or Sah family, as given in volume 1, p. 429, rests but on slender evidence in some points; still, where the names of father and son are consecutive, we may rest with confidence on it in fixing the priority of such of our newly found numerals as occur on them respectively.</p>
+<p>We must, for the sake of perspicuity, repeat the list, with the addition of the dates as far as we have traced them</p>
+<p>REGAL SATRAPS OF SURASHTRA. 1 K. Rudra Sah, gon of a private individual, Swami Jina Dama. 2K. Aga Dam, his son.</p>
+<p>(Here the connection is broken.) 8 MK. Dama Sah (no coins.) ant. xx.] ON THE ANCIENT SANSKRIT NUMERALS. 75 4 MK. Vijaya S4h, son of Dam’ Sth. 5 K. Vira D4mé, son of Damé Sah. 6 MK. Rudra Sah, son of Vira Damé, Samvat, 5, (9) I, a, and d, 4, :. 7K. Viswa Séh, another son of Vira Dimé ditto 4d, b, g. 8 K. Rudra Séh, son of M.K. Rudra Séh, ditto 4d, d, b. 9 MK. Atri Dimé, son of M. K. Rudra Sah ditto d,¥,:. 10 MK. Viswa Séh, son of Atri Dama.</p>
+<p>(Here the connection is broken.) 11 MK. Swami Rudra Dimi (no coins.)<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">2</a></sup> 76 ON THE ANCIENT SANSKRIT NUMERALS. _[apr. xx.</p>
+<p>fee: arerreafire serteaderart frat The name of visarga is ‘two ths,’ ‘ Swdhd,’ analapriya,—because the visarga has the form of the letter {4 (0). —</p>
+<p>This merely alludes to the modern form of the 4,<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">3</a></sup> agt. x1x.] ON THE ANCIENT SANSKRIT NUMERALS. 717</p>
+<p>Upon regarding attentively the forms of many of the: numerals, one cannot but be led to suppose that the initial letters of the written names were, many of them, adopted as their numerical symbols. Thus, in the Tibetan, 5 3, we see the % or p of the same alphabet, the initial of pancha. The same may be said of the Kashmirian, and the modern Hindi form 4, and indeed in some measure of the ancient forms / and 2.</p>
+<p>Again, the Tibetan 6 », resembles the ch = of that alphabet : the Ceylonese form is exactly the ch of its alphabet, and there is an equally marked connection between the Nagari ¢ and the @ chha, which is the common name of this numeral.</p>
+<p>On the same principle, in the absence of other argument, we may set down the &amp; of our new series as 7, being identical with %, the initial of sapéa.</p>
+<p>The modern 3 3, has no small likeness to the ¢r of the older Nagari alphabets ; nor does the 2 differ much from d; but these resemblances may be more ideal than real; for, by an equally facile process of comparison, they might be both derived from the Arabic figures, as might other members of the series, as 7 and 8, in the Nagari of the Nepalese coins particularly. °</p>
+<p>The 9 of the Tibetan, Bengali, Nepalese, and Burmese numerals is precisely the / of the ancient alphabets. Now, in the allotment of the vowels numerically, the 7 represents 9; but it would appear far-fetched to adopt one insulated example of derivation from such a source,</p>
+<p>The 9, however, of the Surdshtra grants arid coins is of a totally different order. It resembles the four-petalled flower of the be/, or Indian jasmine; and in the copper 78 ON THE ANCIENT SANSKRIT NUMERALS, [ant. xr. plates we find it absolutely represented with a stalk (see No. 1, of pl. xl). Seeking the name of this flower in Sanskrit, mallika, the pandit reminded me that one of its synonymes was nava mallika, which the dictionaries derive from nava, ‘ praised, excellent,’ but which may now re-celve a much more natural definition as the ‘jasmine flower resembling the figure 9.’!</p>
+<p>It is further to be remarked that, in many of the ancient systems, separate symbols were used to denote ten, twenty, etc. in combination with the nine units severally. The curious compound figure seemingly used for the<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">4</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">5</a></sup> akT. xix.) ON THE ANCIENT SANSKRIT NUMERALS. 79 coin of that early period, we must direct attention again to the monograms on the Bactrian, Indo-Scythic, and Kanauj coins, which may turn out to be also used numerically.</p>
+<p>The numbers, then, which, from comparison with foreign and modern native series, as well as the other considerations above given, I have finally adopted, are as follows :—</p>
+<p>1 2 3 4 5 6 7 8 9 10 0 a 6 d@d@ ff hk g k b&amp; m= 0 Varieties? @ g ¢ np</p>
+<p>Before concluding this division of my theme, I may be expected to explain in what era the dates of the Surashtra coins can be expressed, so as to place Swami Rudra Dama, whom we perceive in the inscription to have followed at some reasonable distance Asoka himself, at the end of the fourth century, or about the year 39Q, If the Vikramaditya or Samvat be here intended, he will fall after the close even of the Arsakian dynasty of Persia, when the Greek was disused, and the arts had greatly deteriorated ; when, moreover, the form of the Sanskrit ‘character had undergone considerable change. If we take the Seleucidan epoch, which might have been introduced in the provinces tributary to Syria, Rudra will have reigned in a.p. 89, If, lastly, out of deference to Asoka’s temporary supremacy in the Gujarat peninsula, we take the Buddhist era, then 543—390 will leave 153 B.c. about a century after Asoka, and in every respect the period I should like to adopt, were it possible to establish any more certain grounds for its preference. The most perplexing circumstance is that the grants of the 80 ON THE ANCIENT SANSKRIT NUMERALS. —_[anr. x1x. Balabhi dynasty are also dated in the third (or fourth) century, and that it is hardly possible to consider their dominion as contemporary with those of the satraps. For them, indeed, we must adopt the Vikramaditya era, whatever may be determined in regard to the one before . [Following out the view of the question suggested by Prinsep’s remarks at p. 77, in 1848 I succeeded in demonstrating that these signs were uniformly independent symbolical numerals, each denoting in itself a given number, irrespective of any relative collocation ;' and, therefore, that the d was equivalent to 300, wherever it might be found; and likewise, that the / and m stood for 80 and 90 respectively, whatever position theymight chance to occupy. I then proceeded to distinguish those symbols of the Sah coin dates that declared themselves severally units, tens, or hundreds, by their fixed place, in the order of value, which was always fitly maintained, notwithstanding that — the figures themselves clearly could not change their signification by any relative re-arrangement: Beyond this, I cannot claim to have advanced the enquiry in any essential degree. The important aid that otherwise might have served me in the sequent classification of the numbers—the test of their recurrence on the coins of the S&amp;h kings—was altogether wanting, from the fact that the order of succession of those princes was in itself undetermined.;</p>
+<p>A re-examination of the entire subject was therefore sufficiently called for; and it is possible that the new data, which have lately become available, may contribute materially to solve the general problem of the system under which the ancient Indian scheme of notation was primarily conceived.’<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">6</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">7</a></sup> akT. xIx.} ON THE ANCIENT SANSKRIT NUMERALS. 81</p>
+<p>The most important elucidation that this subject has received since Jas. Prinsep’s original discovery, consists in the ‘ Obeervations on the dates found in the cave inscriptions at Nasik,’ by the Rev. J. Stevenson." Among these records are to be found no less than twenty-eight figures, or combinations of figures, usually appended to the written exposition of the given value defined at length in the body of the text ;? the lower numbers are suflition. Ces chiffres sont appelés par nous chiffres Arabdes, et les Arabes les nomment chiffres indiens. Albyrouny s’exprime ainsi: Les Indiens, a la différence de nous, ne we servent pas des lettres de leur alphabet pour indiquer des nombres. Mais, deméme que l’alphabet varie suivant les provinces, les chi changent aussi; les indigénes les nomment anka (°.£}|. Les chiffres dont nous faisons usage sont emprantés A co qne Pon a trouvé de plus convenable chez eux. Du reste, les formes sont indif- €rentes, pourvu qu’on s’entende de part et d’autre. Dans le Cachemire, on ne se sert de traits particuliers pour exprimer les nombree; on a adopté les signes employ’ par les Chinois. Mais un point sur lequel tous les Indiens sont d’accord, c’est de procéder d’aprés le systéme décimal’ . . . . 1. 1) 1 e+ e+ we M. Reinaud continues: ‘Arrétons nous un moment sur les paroles d’Albyrouny: Les Indiens, a-t-il dit, ne se servent des lettres de leur alphabet pour exprimer des nombres. I] existe un traité sanscrit, composé par Aryabhatta, dans les premiers siécles de notre ére; et dans ce traité, comme cela se pratiquait chez les Grees, les Juifs, et plus tard chez les Arabes, les nombres sont exprimés par les lettres de l’alphabet ayant une valeur numérale.* Apparemment, le procédé employé</p>
+<p>Aryabhatta était tombé en désuétude au temps d’Albyrouny. Néanmoins, les traités scientifiques composés par Brahma-Gupta, au vii. siécle de notre ére, et par les écrivains postérieurs, ne supposent pes, en général, l’usage des chiffres ; les nombres sont exprimés par des mots susceptibles d’étre rattachés &amp; une quantité quelconque. Albyrouny ajoute qu’on ne pouvait se livrer A la lecture des traités consacrés a l’astronomie, si l’on ne s était d’abord rendu un compte exacte de cette maniére de compter.’ . . . M. Reinaud sums up his inferences to the following effect, ‘ Il semblerait résulter de Femplot des lettres, de l’alphabet per Aryabhatta, pour exprimer les nombres, que dans les premiers siécles de notre ére, les Indiens mémes, en employant ces lettres avec une valeur de position, n’avaient pas encore eu l’idée de recourir &amp; des signes particuliers. A |’égard de la méthode mise en par Brahma-Gupta, elle s’explique suffisamment, d’un c6té par l’habitude ou les indigénes ont été de tout temps de faire mystére de leur savoir; de l’autre, parce que des mots significatifs s’incorporent mieux un vers que des chiffres.’<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">8</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">9</a></sup><sup id="fnref:p101-3"><a class="footnote-ref" href="#fn:p101-3">10</a></sup> 82 ON THE ANCIENT SANSKRIT NUMERALS. [azt. xrx. ciently simple and obvious, and are only perplexing in the multiplicity of forms some of their exponents are seen to take; the larger sums on the other hand, are expressed by a crude and uncertain method, under which the amount has often to be read backwards in the current line of writing; thus, the generic symbol for ‘housands is ordinarily entered first, that for hundreds second, while the specific decimal, or unit cipher, which has to determine the value of the whole, is placed last in the order of alignment, followed by the rest of the inscription. At times again, the mark for hundreds is indifferently inserted before or after the figure which indicates the total.’ If, by any possibility, further argument were required to that end—this double system of arranging the ciphers would alone establish that they were incapable of having their value enhanced or diminished by change of place.</p>
+<p>Dr. Stevenson’s point of departure, like my own on a previous occasion, was from Jas. Prinsep’s investigations of April, 1838 (here reprinted); he does not seem to have seen my paper of 1848, and therefore expresses no opinion either for or against my position, but continues to follow Prinsep in reading % as three, in preference to three hundred; at the same time that he admits that the triple horizontal lines of the normal 3 fully suffice to express the lower number—for which indeed he has a second variant—and notwithstanding that his own materials contribute separate and independent signs for ten, twenty, thirty, and one hundred: the latter being specifically distinguished from the various generic signs for hundreds.</p>
+<p>The next item I have to advert to, is the idea advanced that the Satrap numerals owe their forms to the Bactrian alphabet.* This supposition I can scarcely bring myself to entertain. ‘It is difficult for me at present to eay whether the frequent omissions of the point for # and other anomalies, belong to the original, or are the faults of the facsimile.’<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">11</a></sup> art. xix.] ON THE ANCIENT SANSKRIT NUMERALS. 83 The assumption is chiefly based upon the similarity traced in certain forms of the figures to the original letters of the Arian writing ; in order to carry out the comparison however, very great liberties have to be taken with the normal forms of the characters themselvee—=still very incompletely ascertained —and even these, rather forced identifications, are confined to avery limited proportion of the entire suite of the numbers; while on the other hand many of the figures are clearly and indubitably composed of letters of the identical alphabet in which the inscriptions at large are expressed. That these ciphers in their original constitution actually were indigenous letter symbols seems to be further established by other more recent inscriptions, where such forms are frequently seen to follow the progressive modification of the associate alphabet. I omit the dry details incident to the verification of each symbol, referring my readers to the ‘Journal of the As. Soc, Beng.,’ in which the original paper is to be found.’ ing resemblance between the character denoting a thousand (Sahasra) and the Bectrian 8 reversed. This induced me to examine the rest of them, and I think it exceedingly probable that they are all derived from that source. The Bactrian Tz, pronounced in Sanskrit J or Dsch, will represent well the figure, which is first in 5 or 10 (Dasha). The sign for 5 (Pancha) is the P, or the old Indian WY inverted, The Bactrian double T also approaches very nearly to the 8 of our inscriptions, as if to denote @g. It would appear, then, that the Bactrian letters had been introduced Into the Satrap Indian inscriptions as numerical ciphers. The system, also, is the ancient Roman and Greek one, that in which there are different signs for the 1 in tens, hundreds, and thousands ; our present decimal notation being, as I have noticed elsewhere, a comparatively modern invention of the Scindian merchants of the middle ages (‘Jour. Roy. As. Soc. Bombay,’ vol. iv.) Further research will probably show, as Mr. Prinsep has done with a few of them already, that the old Indian numerals are also ancient letters.’ —Jour. Roy. As. Soc. Bombay, vol. v., p. 39.<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">12</a></sup> 84 COINAGE OF THE [aRt. xIXx.</p>
+<p>In conclusion, I sum up the results of the present state of the enquiry by the exhibition of the lithographed plate of figures [xl. a] regarding which I have merely to add, that the second compartment includes all such symbols, whether lapidary, numismatic or graven on metal, that I am generally prepared to recognise. The third column reproduces Prinsep’s primary conjectural arrangement of the ciphers and their supposed variants. The remaining spaces are filled in with the products of Dr. Stevenson’s investigations, but I must warn my readers, that I have taken a double liberty with that author’s materials ; on the one hand, I have copied my examples of each cipher from the transcripts of the original facsimiles of Lieut. Brett, which are lithographed at large in the Bombay Journal, _ in preference to following the outlines entered in the companion table of numbers given in that Journal, and supposed to be compiled from the same sources. On the other hand I have ventured to insert, subject to correction, two signs for 2, which Dr. Stevenson does not definitively acknowledge in his list; but which I obtain from his rendering of inscription No. vi." The third figure for hundreds, under the Satrap heading, is also of my introduction, under similar authority.—E.T.</p>
+<p>EXPLANATION OF PLATE XII.</p>
+<p>Fig. 1, (from Steuart’s plates), a silver hemidrachma.</p>
+<p>Fig. 11, a coin belonging to Mulla Feroz of Bombay.</p>
+<p>Fig. 13, a coin found by Capt. Prescott at Palhanpur in Gujarat, presented to me by Mr. Wathen.</p>
+<p>These three coins have all the same legend, but No. 11 exhibits the application of the vowel ¢ in two places, which the others want: the legend thus completed is,</p>
+<p>Rdjna Kshatrapasa Rudra Sdhasa, Swdmi Jina Ddmdputrasa,</p>
+<p>‘Of the Royal Satrap, Rudra Sh, the son of the lord Jina Damé.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">13</a></sup> i { ) - LA 2 |= G2 9O- = Ne 7 ye = “TA ) S| MYT] 4K yeyyay WY os TTY Fv “IXY PERS GAY} + |p ely OC 2! + rly yd N * ‘). ‘ic mM’ - 5 ier cam J” 3 - ‘leg 2d fe ccna |d dL » 1972 J “ {4 Gupta Numerals rly , Tms - OH NAY «law 0 Hndmie a i a U-Vastk of jadAk aan or Le a F I F WW lth attr S Prins aur. x1x.] SiH KINGS OF GUJARAT. 85</p>
+<p>The title of Jina Dam, ‘ votary of Buddha,’ is a better reading than Jina Dama, ‘ subduer of that sect, formerly adopted. [My No. 11].</p>
+<p>Fig. 2, (from Steuart’s plates), a coin of Aga Damé, son of Rudra Sah. [No. 10].</p>
+<p>Redjna Kshatrapasa Aga Ddmna, rdina Kshatrapasa Rudra Sdha putrasa.</p>
+<p>Fig 3, (ditto), a coin of Vijaya S4h, son of Damé Sah. [No. 9]. Réjna Kehatrapasa Vijaya Sdhasa, rdjno mahd Kshatrapasa Ddmd Sdha putrasa.</p>
+<p>Fig. 4, (ditto), a coin of Vira Démé, son of Dama Sah. [No. 7].</p>
+<p>Rdjna Kshatrapasa Viraddma, rdjno mahd Kshatrapasa Ddmd Sdhas putrasa.</p>
+<p>Fig. 5, (ditto), a coin of Rudra 84h, son of Vira Damé. [No. 18]. Rdjno mahd Kshatrapasa Rudra Sdhasa, rdjno Kehatrapasa Virdddmd putrasa.</p>
+<p>Another coin, apparently of this Rudra, in my possession, fig. 26, has a date which may be read 288; I find I have two coins of this prince (one given me by Mr. F. Stainforth). Colonel Stacy has also two of the same; they may be known by the epithet mahd.</p>
+<p>Fig. 6, (ditto), a coin of Viswa Sah, son of Rudra Sah. [No. 4]. Rdjna Kehatrapasa Viewa Sdhasa, rdjno mahd Kshatrapasa Rudra Sdha putrasa.</p>
+<p>Fig. 7, (ditto), a coin of Atri Dama, another son of Rudra Sah; behind the head, but more distinctly in my own coin (fig. 25), is the date 360? [No. 2]. Rdjno mahd Eshatrapasa Atri ddmna, rdjno mahd Kshatrapasa Rudra Sdha putrasa.</p>
+<p>This name is the nearest approach to the Ari Dama of the inscription, who, however, was the son of SwAmf Chastana. Colonel Stacy has also a coin of Atri Dama. . Fig. 8, (ditto), of the same prince, introduced as shewing more clearly the name of his father.</p>
+<p>Rdjna Kshatrapasa Atri... cee cece nee trapasa Rudra Sdha putraea.</p>
+<p>Fig. 9, a coin of Visva 84h, son of Bhatri Damé. [No. 3]. Rdjno Kshatrapasa Vieva Sdhasa, rdjno mahd Kehatrapasa Atrt Ddmd putrasa.</p>
+<p>This coin has a date, which may be read 323, in which case it must precede the last two: the father’s name was before read as Atri Dama, whence the misplacement.</p>
+<p>Fig. 10, a coin of Swam{ Rudra, son of Swamf Rudra Dama, in the obverse, the figures 39 (perhaps 390). Another has 385. [No. 12]. Rdjna mahd Keshatrapasa Swdmi Rudra Sdhas, rdjno mahd Kehatrapasa Swdai Rudra Ddmd putrasa. Fig. 12, a new name, or new as to the second title; Rudra Sah, son of the great Satrap Rudra Démé, was presented to me by Lieut. E. Conolly, from Ujein. Rdjna Kehatrapasa Rudra Sdhasa rdjna mahd Kehatrapasa Rudra Ddmd (?) Sdha putrasa.</p>
+<p>This is the only coin which bears the name of the repairer of the bridge, and that rather dubiously, as the father of the prince who 86 COINAGE OF THE (aur. xx. coined the piece. It has a date on the obverse, which I have interpreted 890, like the preceding.</p>
+<p>Fig. 15, a silver coin belonging to Mulla Feroz of Bombay, similar to Mr. Steuart’s coin, fig. 8. [No. 9]. Rdjna mahd Kehatrapasa Vijaya Sdhasa, rdjna mahd Kehatrapasa Ddmd Sdha putrasa, ig. 14, a‘copper coin, unique, discovered by Lieut. Conolly at Ujein, and placed in my cabinet through his kindness. Obverse, a bull, with a marginal legend, apparently Greek, some of the letters seeming to form the word Bassleus, etc.</p>
+<p>Rajno mahd Eshatra(pa) .... the remainder of the legend lost. The letters are larger and better formed on this than on the silver coins. Most copper coins of the series exactly resemble the silver ones with a head on the obverse. Col. Stacy has a good specimen, of which the obverse (fig. 27) has apparently a date.</p>
+<p>[ It is now time that I should advert to the epoch of the Séh kings and the position in which the somewhat difficult question involved at present stands. Prinsep’s opinions are reproduced above in their entirety. In continuation of these researches, I myself attempted, some years ago,’ to determine more precisely the period to which the rule of this dynasty should properly be ascribed; and I selected on that occasion, as the era best calculated, in general coincidences, for the due explanation of the figured dates extant on the coins, the cycle of Sri Harsha; a system of computation at that time only recently made known to us under the authority of Albirdni, whose work has already been largely referred to in these pages. In arriving at this determination, I did not neglect to consider the claims of other eras whose initial dates promised in any way to accord with the requisitions of the various historical and numismatic evidences derivable from independent sources. Notwithstanding certain leading re-commendations that offered themselves in favor of the Buddhist era, I saw cause to reject unconditionally all idea of its title to rule the recorded registers.? The Seleucidan era was also tested<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">14</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">15</a></sup> ART. xrx.] SAH KINGS OF GUJARAT. 87 in its more obvious applicability to the local or epochal demands; and though many arguments were seen to be suggested in support of its selection, which have since been even strengthened by fresh combinations,! I am constrained to declare—apart from the slightest desire to adhere to first impressions—that I still give the preference to the Sri Harsha era ! °</p>
+<p>Albirini’s account of this cycle will be found quoted at large, p. 166, ‘Useful Tables’; and though it will be seen that he himself confesses to doubts and difficulties in regard to its origin and true initial date, I am, for the moment, content to take the fact that some such scheme of chronological admeasurement, reckoning from an event proximate to 457 B.c. or 400 before Vikramaditya,’ was actually once in use in India, and that the memory thereof, whether distinct and definite, or jumbled and perverted, remained current in the land till the 11th century a.p.</p>
+<p>We are not yet in a condition to discuss exact annual or days of Huen Thsang, who, in his own words, shows how important, and yet how iBeult of determination, this point was held to be among the Buddhist communities f India when he sojourned amongst them. ]<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">16</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">17</a></sup> 88 COINAGE OF THE (apr. x1. monthly dates; an approach to the truth is all we need be concerned with for the time being; for, while the arguments pro and con extend to questions of centuries, we can afford to leave @ very open margin for discretional modifications among the units and tens. I do not propose to recapitulate at any length my original spéculations in regard to the correct epochal position of the Séh kings, but it is needful that I should notice any confirmation my opinions may since have received, as well as any flaws, real or imaginary, that may have been detected by others in my reasoning or inferences.</p>
+<p>Amongst other questions that arose during the course of my examination of the materials then available for the illustration of the history of these administrators, was that of their partial or complete independence ; and it will be seen that though the balance of evidence appeared to favor the latter supposition as regarded the later members of the dynasty, yet that I reserved a full option for the recognition of the subjection of the earlier rulers of the line to Greek supremacy."</p>
+<p>In addition to this, in the detail of the coins themselves, while speaking of the obverse legend on a coin of Rudra Séh, son of Jiwa Démé, as ‘a possible corruption of alonyzioy,’ I _ added, ‘there is a king of this name among the Bactran Greeks, made known to us by his coins, which, in their types, seem to connect him with Apollodotus.’*? This notion has been improved upon by Prof. Lassen to an extent that I am scarcely prepared to follow him in. His theory seems to be, that Fswara Datta was invested with the office of Satrap about the commencement of the 4th century of the era made use of on the ceins (i.e. circd 157 3B.c.), and that, about this timé, Apollodotus must have been king; hence it is inferred that he was the Suzerain who raised Fswara to his local honours. It is further added, ‘ Dionysios, whose name appears sufficiently clear on<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">18</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">19</a></sup> ART. x1x.] SAH KINGS OF GUJARAT. 89 Rudra Sinha’s money, reigned circé 113 B.c.’* And, finally, the Professor imagines he detects the imperfect orthography of the name of Hippostratus on the obverse of the coins of Rudra Sinha III.* Suffice it to say, that the author, so far from contesting my dates or their attribution, introduces us unintentionally to a new feature regarding them, in a purpose their originators could but little have contemplated—a rectification, by their means, of the epoch of the Greek Suzerains, under whose auspices the coins are supposed to have been issued.</p>
+<p>I next pass to Major Cunningham’s review of the S&amp;h period; and, as he contests my inferences, 1 permit him to state his case, in some detail, in his own way :— ‘3rd. The independence of the native princes of Gujrat between 157 and 57 3.c. is completely at variance with the Greek accounts of Menander’s conquest of Sarioustos or Surfshtra, between 160 and 130 B.c., which is further authenticated by the long protracted currency of his coins at Barygfza or Baroch.</p>
+<p>‘4th. The alphabetical characters of the Surfshtran coins are so widely different from those of the Pillar and Rock Inscriptions, and, at the same time, are so much similar to those of the Guptas, that it is impossible not to conclude that there must have been a long interval between Asoka and the independent S4h Kings and an almost immediate succession of the S4h kings by the Guptas. ..</p>
+<p>‘Sth. The author of the Periplus of the Erythroan sea, who lived between 117 and 180 a.p., states that ancient drachmas of Apollodotus and of Menander were then current at Barygaza (Hudson, ‘ Geog. Min.’, i. 87); this prolonged currency of the Greek drachmas points directly to the period of the Indo-Scythian rule; for though we have some hundreds of their gold coins, and many thousands of their copper coins, yet only one solitary specimen of their silver coinage has yet been discovered. [A mistake: the coin is copperplated over ; see infra, Catalogue, under Kadphises]. The Indo-Grecian silver probably continued current until after 222 a.p. when the Indo- Scythian power began to decline. From this period, about 250 a.p., I would date the independence of the S&amp;h kings, and the issue of their silver coinage, which was a direct copy in weight, and partly in type, from the Philopater drachmas of Apollodotus.’—‘ Bhilsa Topes,’ p. 149.</p>
+<p>In regard to the criticism in paragraph 3, I have only to observe that, had I exclusively argued for the absolute and continuous independence of the Sah kings of Gujarat, the objections therein advanced might be held to be fairly stated. But even Major Cunningham’s own date of 160-130 B.c., if admitted, need not interfere with the concession of a subsequent assertion<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">20</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">21</a></sup> 90 OOINAGE OF (amr. xix. of independence on the part of the local governors ; and the concluding argument, though the author seems indisposed to allow it, has been refuted in anticipation by Vincent’s observations,' to which I had given every prominence in my paper which formed the subject of Major Cunningham’s comment: had the author printed or even noticed the gist of my argument on the opposite side, and then replied to it, I should have been anxious to have treated his reasoning with more respect than I am able to accord to a mere reiteration of a fact which bears, at the best, an alternative interpretation.</p>
+<p>With reference to the ratiocination embodied in the fourth paragraph, I may remark that I have already replied to the chief points involved ;* but as Major Cunningham and myself differ so completely in our fundamental tests of the progress of writing, and as I am therefore equally unprepared to accept his estimates of similitudes, it would be a sheer waste of time my arguing up from minor details, or attempting to reconcile them, when I have other and less fallacious means of arriving at a judgment.</p>
+<p>In respect to the data and inferences embodied in the fifth paragraph, I would simply quote Major Cunningham’s own words in regard to the general question between us—‘ We agree as to the facts, but differ in our deductions.’ *</p>
+<p>My original proposition for the emplacement of the Séhs contemplated the inclusion of all their dated coins within the fourth century of the Sri Harsha era, and inferentially confined the thirteen kings, whose numismatic testimonies had thus supplied us with epochal records, between B.c. 157 and 57. Among other pure and avowed speculations, which the open nature of<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">22</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">23</a></sup> anv. xix.) SAH KINGS OF GUJARAT. 91 the question and the absence of positive information to a certain extent invited, I was led to remark, in referring to the well-ascertained average of the length of Indian reigns, that the thirteen accessions in question ‘should, under ordinary circumstances, be represented by a sum of more than two centuries instead of being compressed into less than one ;’' and I further added, ‘ the almost unvarying similitude that pervades the entire suite of the S4h coins, in its simple mechanical indication, implies &amp; comparatively speedy sequence of fabrication.’ In endeavouring to account for the brief duration of the sway of these potentates, I conjectured a possible republican form of government under which ‘two or more rfjas were simultaneously invested with a share in the conduct of the state, or, if elected as sole rulers for the time being, the periods of retention of authority were limited directly and definitively by law, or terminable at the will of the majority.’* However, these difficulties are certainly more simply and satisfactorily explained by the supposition of a nomination of another description originally emanating from some Suzerain authority to delegated Satraps or governors of provinces.</p>
+<p>As regards the consecutive succession of these princes, we have hitherto been compelled to rely upon patronymics and other indeterminate vouchers; and, though it is a question whether our power of defining the values of the date ciphers is sufficiently advanced to authorise our following a serial arrangement based upon their interpretation, we may still profitably test the process with this reservation. The fairly deciphered and reasonably congruous dates determine the order of succession as follows :—</p>
+<p>LIST OF SAH KINGS. DATES,</p>
+<p>1. Yswara Datta, son of Varsha’..............- None.</p>
+<p>2. Atri Démé, son of Rudra Séh .........06 311, 312.</p>
+<p>3. Viswa Séh, son of Atri Damé ............. 320, 335.</p>
+<p>4. Viswa Sinha, son of Rudra Séh............ 323, 328, 335.</p>
+<p>5. Rudra Séh, son of Rudra Sé4h.............. 330. 92 COINAGE OF THE [amr xrx.</p>
+<p>LIST OF SAH KINGS. DATES.</p>
+<p>6. },4mé Jata Sriyah, son of Dam4 Séh..... 344.</p>
+<p>7. Vira Démé, son of Dama Sah........ (no date deciphered).</p>
+<p>8. Dém4 Séh, son of Rudra Séh............... 345.</p>
+<p>9. Vijaya Sah, son of Démé Sah.............. 358, 354, 355. 10. Asa D&amp;mé, son of Rudra Séh.............. 370. 11. Rudra Sinha, son of Swami Jiwa Dém&amp;! 374, 375. 12. Swami Rudra Séh, son of Swami Rudra 13. Rudra Séh, son of Vira Démé............. 387.</p>
+<p>It results from these dates, however imperfect in their'comprehensive series, that either there was a double appointment of simultaneous effect, or an indeterminate periodical supersession and interchange of office-bearers, obeying the fiat of the feodal lord, in the one case; or, following the constitutional order occasionally interrupted by the revolutionary convulsions of independent government, in the other. We are still unable to identify the Swami Rudra Dama, son. of Sw4mi Chandana, of the Girnér inscription, with any of those monarchs whose mints have supplied us with records of their rule; but looking to the delayed introduction of the extra title of Sw4m{i—as now defined by the list adapted to the dates—we may, for the present, conjecture the individual to have been the father of Swémf Rudra Séh; and may even, with but slight stretch of imagination, shadow forth an association of the dubious inscription date of *72, with his fitting place in the order of succession and the independence then achieved, to which he lays claim in his monumental writing.</p>
+<p>I next proceed to notice such numismatic novelties of this series as have come to light since Prinsep wrote.</p>
+<p>Foremost and most important among these are the coins of Yswara Datta, the son of Varsha, the first Raja of my list.</p>
+<p>The obverse legends of the three specimens I have had an opportunity of inspecting are, like the rest, couched in imper-<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">24</a></sup> anr. xrx.] SAH KINGS OF GUJARAT. 93 feet Greek letters, the best representation of which is as follows: SEV OSE YA COLO. ~=—s The exergue is, however, remarkable in its contrast with the subsequent series, in having no cipher date, which would seem to indicate that the system of marking the year of issue was not as yet introduced. The reverse bears the subjoined legend</p>
+<p>TWh ay ware tat ca ae ge’</p>
+<p>Rdjno mahd Kshatrapasa [swara Datiasa Varsha putha—</p>
+<p>The coins of Dam4 Jata Sriyah are also among our later discoveries. Dr. Stevenson first published a notice of a coin of this prince from the Junir hoard (August, 1846)’ I have since met with two or three further specimens of these rare coins.</p>
+<p>The reverse legend runs—</p>
+<p>TH ae Was TaN Bla: TH AE WIT TH aE Wa Rdjno mahd Kshatrapasa Ddmdjata Sriyah Rdjno mahd Kehatrapasa Ddmét Sdha putrasa.</p>
+<p>The following readings of the coin legends of Damé Séh, the son of Rudra Séh, are given on the authority of Dr. Bird, who transcribed them for me from the originals in his own possession in 1848.</p>
+<p>Cet AE TITS TH VET THl AE Wars Uz Gea FwWE Rdyno mahd Kshatrapasa Démd Sdhasa Rdjno mahd Kshatrapasa Rudra Sdhasa putrasa.</p>
+<p>Finally, I have to advert to the unpublished coins of another Sw4mi Rudra Séh, whose patronymic is only imperfectly retained on the surfaces of the limited number of specimens that have come within my cognisance.? CW ag Fag Wat Uz ATT CW ay TA Aa Aa aE IAT Rdyno mahd Kshatrapasa Swdmi Rudra Sdhasa Rdjno mahd Kehatrapasa Swami</p>
+<p>Satya Sdha putrasa.</p>
+<p>These coins are chiefly remarkable in their accordance, in the style and fashion of their Sanskrit legends, with the approximate specimens from the mint of Sw4mi Rudra Séh, No. 12; and the more extensive debasement of the Greek exergue on the obverse.—E.T.<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">25</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">26</a></sup> 94 SILVER COINAGE OF [arr. xrx.</p>
+<p>Fig. 16. In this silver coin found in Katch in 1837, and presented to me by Mr. Wathen, the central emblem of the reverse is changed to a kind of trident; the legend is also altered from that of a Satrap to one of a paramount sovereign</p>
+<p>OCH TGA Trarfacra St HATTA ACS</p>
+<p>Parama Bhanuvira Rdjdahirdja Sri Kumara Gupta Mahendrasya. ‘Of the paramount sovereign the heroic king of kings Sri Kumara Gupta Mahendra.’</p>
+<p>Fig. 17, another of the same kind, having the same Sanskrit legend, but, behind the head, the Greek letters may be read ONONOT, or RAO NANO? it was presented to me with the last by Mr. Wathen.</p>
+<p>Figs. 18, 19, 20, and 21, have the same symbol, but the workmanship is very much deteriorated. The legend on them all has at length been deciphered by the collation of several specimens presented to me by Mr. Wathen, and found in various parts of Katch, Kattywar, and Gujarat, by Capt Prescott, Capt. Burnes, Dr. Burn; as well as the few inserted in the plates of Mr. Steuart’s coins.!</p>
+<p>UCH AATAA TAMA QIN WALT</p>
+<p>Parama Bhagadata ma (ha) Rdja Sri Skanda Gupta (vi) kramaditya.</p>
+<p>But as I have a larger assortment of the coins of the same king to introduce into a future plate, I will postpone further mention of this series for the present.</p>
+<p>[I append to this essay my latest classification of such silver coins of the Guptas as are associated with the types last adverted to by Prinsep.</p>
+<p>Sar Gupta.</p>
+<p>Crass A: Silver, weight 31 grains. Mr. G. H. Freeling, Bengal Civil Service. Unique.</p>
+<p>OsversE :—Device, the original type of the Sah head, apparently unchanged in outline or details.</p>
+<p>LxzeenD, as usual, in imperfect Greek characters, the concluding six letters of which alone are visible, thuua—ac¢c x 0 EZ O</p>
+<p>ReversE :—Device, a singular figure that may possibly represent the early design of the Gupta peacock as rendered by the local artists, beneath which is a linear scroll of three semi-circles similar to that<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">27</a></sup> aT. xIx.] THE GUPTA DYNASTY. 95 seen in continued use on certain silver coins of Skanda Gupta ;' above the main device are retained the S&amp;h cluster of stars and a minute half-moon seemingly borrowed from the same source. Lrezxp—</p>
+<p>PPETATS *TIS OS OSU ft aqquemnge digrewex — — —</p>
+<p>Prof. Fitz Edward Hall proposes to amend my transcript, thussitvragaa frmaara siya Stereer — — —</p>
+<p>To this he assigns the following translation: “ The auspicious, Kilélendra Sri Gupta, son of the auspicious Nanda Gupta, an Indra in prowess.”</p>
+<p>If this should eventually prove to be a piece of the Sri Gupta, the founder of the dynasty known by his name, it will establish a claim on our attention, altogether apart from its novelty as the unique representative of the money of that king —in the evidence of the close and direct imitation of the technic art of the Sah coinages, which it develops in so much more distinct a degree than the local issues of the Gupta family of a later date. Indeed, this association is so striking that I was, at first sight, almost inclined to modify my original impression of a deferred revival of the Sah coinage by the Guptas, on their possessing themselves of the province of Sauréhstra, and to doubt whether it would not be necessary to approximate the two races more closely in point of time, in order to explain with any plausibility the mechanical coincidences of the coinage; but, though these will be seen to be strongly marked in the case of the obverse, or conventional portion of the die, the reverse, or dynastic stamp, is materially changed, both in the leading device and, more important still, in the shape of the lettersso that, in this respect, all my early arguments still hold good ;*<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">28</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">29</a></sup> 96 SILVER. COINAGE OF [an, xr. and, in regard to the barbarized Greek, the inheritance of Séh imperfections, there need be no diffitulty in recognising thus much of the power of imitation of its letters, when we know that on other mintages the Gupta artists were able to achieve fully intelligible Greek adaptations of Eastern names.</p>
+<p>Kumara Gurta.. - Crass B: Pl. xxxvii., figs. 16, 17; ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii, figs. 39, 40, 41, 42; ‘ Ariana Antiqua,’ pl. xv., figs. 17, 18.</p>
+<p>OnversE :—Head of the king in profile : the outline and design are nearly identical with the Surdshtran prototype—the mintage of the Séh kings—at the back of the head is ordinarily to be seen a mutilated portion of the Scythian title PAO NANO. This important legend affords another link in the direct association of the Guptas with the Indo-Scythians, which is here the more marked, in that, while the device itself is servilely copied from the Sahs, their obverse Greek legends are superseded by this new title.</p>
+<p>REveErsE:—lIt is difficult to determine satisfactorily what the emblem occupying the reverse field may be intended to typify, but the most plausible supposition seems to be that it displays an advance upon the conventional representation of the peacock under Western treatment, following out the artistic notion of that bird given in Srf Gupta’s coin.</p>
+<p>LEGEND :—</p>
+<p>UH ATT TAFIACTS ALHATT FH AVA</p>
+<p>Parama Bhagavcata Rdjddhirdja Srf Kumdra Gupta Mahendrasya.</p>
+<p>The second word of this legend is the only portion of the whole that is at all open to question ; it has been read Bhdnuvira by Prinsep,’ but this is not by any means a satisfactory interpretation. The first and third letters are fixed and constant in the various examples, and are properly rendered in each case as Wand 4; the second and fourth letters vary considerably in outline on the different specimens; the second letter I have never yet met with in its perfect shape as 4 when tried by the test of the Win Gupta, indeed the majority of the coins display it more after the form of a 4, as that consonant is found later in<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">30</a></sup> art. xx] THE GUPTA DYNASTY. 97 the legend in Mahendrasya. The same remark also applies to the final @. I see that Prof. Mill has conjecturally supplied the word Bhagavata in the prefix to Kuméra Gupta’s titles on the Bhitéri L&amp;t (‘Jour. As. Soc. Beng.,’ vol. vi., p.4), but Prinsep’s facsimile of the inscription, though it accords the needful space for the exact number of letters, gives the final as a manifiest %; in saying this, however, I must remind my readers, that in the alphabet in question, the slightest possible inflection and continuation of a line constitutes the essential difference between the two letters Wand @, and on the other hand the local copper plates of the Valabhis render the % very much after the shape of the Eastern @, while the indigenous @ is but little different from the 4 of the coins under reference. And finally as the words Parama Bhagavcata appear in all their indubitable orthography on the © succeeding coins of Skanda Gupta, we may fairly assume a mere imperfection in the expression of the individual letters and leave the word as it has been entered in the legend above.</p>
+<p>The coins under notice are not always complete in the Sanskrit legends; for instance, an otherwise very perfect piece in the cabinet of the Royal Asiatic Society has the word &lt;Taface abbreviated into TTATH; and No. 39, pl. ii., ‘Jour. Roy. As. Soc.,’ vol. xii., has the same word contracted to TTaTfac.</p>
+<p>SKANDA GUPTA.</p>
+<p>Crass C: Pl. xxxvii., figs. 18, 19; ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii., figs. 43, 44; ‘ Ariana Antiqua,’ pl. xv., fig. 20.</p>
+<p>Osverse, as in class B, Kumara Gupta, but the execution has greatly deteriorated ; on some specimens traces of the word NANO are still to be seen.</p>
+<p>Reverse:—The device in this class of money, appears to offer a more direct imitation of that of the Sri Gupta pieces, than did the intermediate Kumara reverse types, these latter are seen to reject the foot scrolls and to vary the details of the centre figure to a considerable extent.</p>
+<p>Lzounp :-—UCH ATTA At QT FH WATS,</p>
+<p>Perama Bhagavate Srf Skanda Gupta Kramdditya,</p>
+<p>VOI. II. 7 98 SILVER COINAGE OF (ant. XIX.</p>
+<p>Prinsep, in his collated reading of the legends on these coins adopted the letter ® (for WT) as occurring after the word waaa [or Wea as he made it], which he found to be followed by the title of &lt;{T8, which precedes the name of the monarch. This rendering, he would seem to have drawn from fig. 29, pl. ii., Steuart (‘Jour. Roy. As. Soc.,’ 1837); but as the like letters do not generally recur, I have marked this as the exception rather than the rule.</p>
+<p>The weights of these coins vary from 28 to 29 grains.</p>
+<p>Crass D: ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii., figs. 45, 46; ‘Ariana Antiqua,’ pl. xv., fig. 19.</p>
+<p>Osvense :—Crudely outlined head, with traces of the title NANO - in front of the profile.</p>
+<p>REVERSE :—Figure of Nand{ identical in form and position with the emblem on the seal of the Valabhi family as found attached to their copper-plate grants. (‘Jour. As. Soc. Beng.,’ vol. iv., pl. xl., and p. 487).</p>
+<p>LzaEnp :—[ Restored.</p>
+<p>Uta ara Bt Sree YH wales</p>
+<p>Parama Bhagavata Srf Skanda Gupta Kramdditya.</p>
+<p>These legends are frequently very incomplete, varying in the number of letters in each.</p>
+<p>The standard of these coins is very uncertain, rising from a weight of 21 to 30 grains.</p>
+<p>Crasses E, F, G. [The references are prefixed to each variety.</p>
+<p>OsveRsE :—The usual head, generally ill-defined, but still identical in many respects with the original device on the obverse of the Séh medals; it is occasionally also accompanied by distinct traces of the word NANO.</p>
+<p>ReEveRsE :—Central symbol in the form of an altar, which is supposed to represent the common altar-shaped receptacle of the sacred Tulsf{ tree of the Hindis. Legends restored.</p>
+<p>Crass E: ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii, fig. 49.</p>
+<p>Uta wazaa sft</p>
+<p>Parama Bhagavata Srt Skanda Gupta Kramdditya. aRT, xix.] THE GUPTA DYNASTY. 99</p>
+<p>Crass F: ‘Jour. Roy. As. Soc.,’ vol. xii., pl. i, fig. 50.</p>
+<p>UU HATA At NS FH Wags</p>
+<p>Parama Bhagavata Sri Skanda Gupta Paraméditya.</p>
+<p>Crass G: ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii., fig. 51.</p>
+<p>Uta aaa At amare MT TH</p>
+<p>Parama Bhagavata Sri Vikramdditya Skanda Gupta.</p>
+<p>The irregularity in the completion of the legend, noted as occurring on Skanda Gupta’s coins with the bull reverse, appears in a still greater degree in those of the present class.</p>
+<p>The weight of these coins is more than ordinarily unequal, rising from 224 to 33 grains.</p>
+<p>Though not properly susceptible of classification with any Gupta series of coins, it is as well to take this opportunity of noticing in connexion therewith a species of money which seems to constitute an independent derivative from the same Saurfshtran type that served as a model for the local currency of the Guptas in certain western provinces of their empire.</p>
+<p>I advert to the pieces figured as Nos. 6 to 8 and 9, pl. xxvii.! Prinsep, at the moment of their publication (December, 1835), scarcely attempted any decipherment of the certainly very unpromising legends, and was equally at fault in regard to the reverse device which he described as ‘a symbol in the form of a trident ;” when, subsequently, he came to take up the general subject of the S4h and Gupta silver coinage in full detail, he still essayed no advance upon the attribution of this offshoot of their common prototype. In my paper on the Séh kings,* I made some slight progress towards the determination of the purport of the legends; and, apart from the typical coincidences, I was able to demonstrate more precisely the Séh association in the decipherment of the words (TWY AT WIA on the margin of the best preserved specimen of the series.<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">31</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">32</a></sup> 100 SILVER COINAGE OF [amr. xmx.</p>
+<p>A coin of Mr. Freeling’s, of an early date in the serial issue, presenting a well defined and nearly complete legend, materially advances the inquiry, and furnishes a key to the strangely distorted letters stamped on the later emanations from the parent mint, though it leaves us still far from any conclusive assignment of the class of money to which it belongs. I proceed to describe the piece in the ordinary detail.</p>
+<p>Silver, weight 27 grains.</p>
+<p>OsvERsE :—The usual Sah head, apparently but little modified. This surface of the coin is damaged, but fully one-half the marginal space, around the profile, remains uninjured, and in the total absence of any sign of a letter confirms my previous supposition,' that the use of the Greek legend was not extended to this class of coin.</p>
+<p>ReEveRsE :—Device, a barbarized imitation of the Minerva Promachos of the Bactrian coinage.</p>
+<p>I was once disposed to look upon the singular figure on the reverse of these coins as the Buddhist device of a man: I was led to this conclusion by the similarity of the form of the figure sketched by Jas. Prinsep, in fig. 21, pl. iv., to that occurring on the Behat type of coins;? but I now observe that Prinsep, in his second engraving of the same coin (fig. 9, pl. xxvii.), omits the left arm, in its downward position, which constituted the most essential point of Behat identity.</p>
+<p>LueEn :-—UY YAR CAACY ACT CATA Aaa</p>
+<p>Ormnvines Ate LF</p>
+<p>The configuration of certain letters in these legends demands a passing notice. The character which Prinsep took for pr, etc., is now satisfactorily proved to be an #: the form is peculiar, but still it bears sufficient affinity to the general idea of the Gupta @. In the later specimens of the coinage, its upper section is<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">33</a></sup> amr. x1x,] THE GUPTA DYNASTY. 101 squared at the base. The nearest approach to identity with this numismatic @ is to be found in the outline of that character as expressed on the Udayagiri Inscription; but it must be remarked that this similitude affords but little aid towards determining geographical limitation, as the majority of the letters of the inscription itself are exceptional, and do not accord with the characters of the other writings of the same locality. The ¥ of these coins takes the same shape as those on Kumara’s silver coins, Class B, above adverted to. The remaining letters, as far as they have been definitively identified, seem to follow the ordinary Séh style.—E.T.]</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0092.jpg" alt="Page 92 of the scan: a picture, a plate or a page with little text." loading="lazy" width="861" height="1400">
+<figcaption><strong>Scan page 92.</strong> Page 92 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0106.jpg" alt="Page 106 of the scan: a picture, a plate or a page with little text." loading="lazy" width="857" height="1400">
+<figcaption><strong>Scan page 106.</strong> Page 106 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="857" height="1400">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="857" height="1400">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 88–125 of the <a href="https://archive.org/details/essaysonindiana02pringoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p89-1">
+<p>[In the original text of the ‘Jour. As. Soc. Beng.,’ fac-similes of these numerals are inserted in each place; as these are repeated in full in Prinsep’s own Plates No. x1. of the present series, and are re-copied and classified iff my supplemental Lithograph, pl. xl. @, I have not thought it necessary to have these types re-cut, but have supplied their places by italic letters, whose several correspondents are duly defined in the new transcript of pl. xl. a.]&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>MK. Swami Rudra Séh, his son, Samvat, d, I, h, and d, m,:°.</p>
+<p>The two last names being insulated from the rest, were on the former occasion placed by me before Dama Sah, because the form of the letter 7 seemed of the earlier type. Since, then, I have learnt that the turning up of the central stroke of the 7 constitutes a vowel inflection. I now, therefore, bring the two Swamis to the foot of the list, on the plea that all figures must have precedence of the 9 orm. In the same manner we may how argue that 4 precedes d, this figure 7, and the latter again J,</p>
+<p>To aid in prosecuting my inquiry, I begged Kamalakanta to point out any allusions to the forms of the ancient numerals he might have met with in grammars or other works; but he could produce but very few instances to the point. One of these is to be met with in the Katentra Vyakarana, a work of Beldla Sena’s time, where the conformation of the four is alluded to in these words,</p>
+<p>wm garafraguyy frate</p>
+<p>Like a woman’s breast is the figure four, and like the visarga; and the visarga is further explained by a passage in the Tantra-bhidhdna, a more modern work still, dated in 1460 Saka. which exactly resembles the Bengali visarga. The oldest allusion he could furnish, was the following on the form of the 6, from Pingala’s ‘ Prakrit Grammar.’ SIC [Skt.] FaUAT Wet ‘The guru mark! is like the figure 6, crooked, and of two strokes; it is called also /ahu (laghu), it is also denoted by one stroke or one minute.” This passage evidently alludes to a form of 6 more resembling the Bengali than the present Nagari type. Another channel through which I was in hopes of tracing the ancient cyphers, was the numerical system of those Indian alphabets which bear most resemblance to the forms of the earlier centuries, such as those of Kashmir, etc. In the specimens of these, which I have introduced into the plate for the purpose of comparison, it will be seen that’ the three has certainly considerable affinity to our d; while the one and five approach nearly to ouraand’. There is a faint resemblance in others of the group; but some again are totally changed. The Tibetan numerals (of the seventh century) do not yield much more insight into the matter. They are, we may say, one remove backwards from the Bengali numbers—the 1, 2, 3, and 5, only agreeing better with the Nagari forms. The 1, however, agrees exactly with one of the ancient figures on the coins, and this has been my inducement to consider the latter as 1.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>[Skt.] The mark used to denote a short quantity in prosody and in music, which is formed Y.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>of 15 in the two cases quoted above o may be of this sort: indeed it somewhat resembles the Ceylonese ten (see plate). On this point, however, I can offer no de- _monstration, nor any other argument, save that we have already more than nine symbols to find accommodation for as numerals.</p>
+<p>With all these helps, and analogies, I have endeavoured to arrange the nine old numerical symbols in their proper order in the accompanying plate, so as also to meet the conditions of the succession of dates on the coins of the satraps of Suradshtra. In this I am far from being confident of having succeeded ;’ but haying once, as it were, broken the ice, we may soon hope for a more perfect solution of the curious problem, through the multitude of new, or rather old, monuments which seem to emerge from oblivion just at the time they are wanted, under the united efforts of the Society’s associates in central India. Once having proved that it was customary to date the&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>[Prinsep’s usually quick perception seems to have failed him here, as the Lantea Numerals, in vol. xvi., ‘ Asiatic Researches,’ p. 420, give almost the exact normal forms of 80 and 90, as found in the inscriptions and coin legends. ]&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>‘Jour. Roy. As. Soc.’, vol. xii., p. 83.]&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>[M. Reinaud’s ‘ Mémoire sur ]’Inde’ was published after the appearance of m Essay in 1838. I therefore transcribe the information contributed by that wor towards the general subject. ‘ Albyrouny a consacré un passage de son Traité sur PInde aux chi employés de son temps, chez les Indiens, avec une yaleur de posi-&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>‘Jour. Bombay branch, Roy. As. Soc.’, July, 1853, p. 35. ‘Jour. As. Soc. Beng.’ 1854, Note, p. 407.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>I could have desired that the facsimiles of these inscriptions should have been more calculated to command our faith in their exact rendering of the originals, but I observe that Dr. Stevenson himself does not place any great reliance upon the transcripts, as he remarks, ‘I trust also to be able to compare all the published copies of the facsimiles with the inscriptions themselves, which, in respect to those at Nasik, I have been unable as yet to do, so as at least to get as perfect a copy of them as can be obtained in the present state of the rocks. the facsimiles are the property of Government, and executed by another gentleman (Lieut. P. F. Brett), I have done nothing more to the best of my ability, see that the lithographer executed his task faithfally..—Bombay Journal, 1853, p. 57. And again, p. 50, Dr. 8. observes,&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-3">
+<p>Voy. un mémoire de fen M. Whish, intitulé, On the alphabetical notation of the Hindus (‘ Transactions of the Literary Society of Madras,’ London, 1827).</p>
+<p>VOL If. 6 } Nasik Inscription, No. 2, plate 7.&#160;<a class="footnote-backref" href="#fnref:p101-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Dr. Stevenson remarks, ‘In the Satrap inscriptions, the numerals used to exthe different sums of money there mentioned are peculiar. At first I could etermine nothing about their origin, but on a careful examination I found a strik-&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>The Gupta units vary somewhat from the S&amp;h exemplars, and hence demand a</p>
+<p>ing notice. As yet I have only been able to discover three definite and complete</p>
+<p>-—the one, which is shaped as an ordinary hyphep, the Y= fowr, and the curious that occurs on coin No. 57, pl. ii., ‘Jour. Roy. As. Soc.’ vol. xii., Which in its outline follows the design of an alphabetical g. But, in treating of Gupta numbers, I must fairly warn my readers of a preliminary difficulty that I have experienced in regard to the correct point from whence their exponents should be viewed. The Nasik insori iptions display the symbol for one hundred written perpendicularly ; and if that be the correct direction of the cipher in the general alignment, the Gupta dates running in front of the profile of the King ought to be read Mongol fashion, like the parallel names of the monarchs of the Gupta race, as usually expressed on the field of their gold currency. On the silver pieces of the Kumara</p>
+<p>however, whether the sign for 100 may be reversed or not, the arrangement of the tens and units clearly demonstrates that the whole must be read as consecutive rather than as superposed figures, while, strange to say, the dates on the Skanda Gupta and Buddha Gupta coins seem to necessitate a supposition of a contrary mode of distribution. I have entered the outlines of the Gupta numerals, both tens and units, in accordance with this somewhat arbitrary arrangement, leaving the point fairly open to correction, when more numerous and more perfect specimens of this coinage may decisively instruct us on the general question.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>‘Jour. Roy. As. Soc. of Bombay,’ vol. v. p. 53.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>[* Jour. Roy. As. Soc.,’ vol. xii., p. 1 (1848).]&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>My present conclusion is that the date of the death of Sakya was never geneused in ancient times either for civil or religious computations, otherwise it would be hard to account for the impossibility of fixing its correct epoch, even in the&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>[ I allude prominently to the concession of Greek sup , Which, it will be seen, I have admitted more definitely since I last wrote on the subject,—though the abnegation of the employment of dates on the Bactrian coins, from whose types the Séh money was copi ts somewhat from the value of the inference. One of the previous obstacles to the admission of the dependence of the S4h kings, was the doubt respecting the absolute import of the term way, suggested by Prof. Wilson, who remarked, ‘ Ariana Antiqua,’ . 205, ‘ Kshatrapa admits, etymologically of its being explained chief or protector of the Kshatriya, or martial race, and may possibly be the origin of the Persian title Satrap, as Prinsep supposes, although there is some incompatibility in the assignment of the titles of K&amp;ja and Satrap to the same individual.’ reconsideration, I do not quite admit the force of the latter reason, and the identification of the , as the titular equivalent of the Greek [Skt.] seems now to be set at rest by the recurrence of the term in the Bactrian P&amp;lf as [Skt.] (Inseriptions, vol. i., pp. 99-146, Bactrian coins s#frd) ; and in Indian Pali as LAUd&gt; 4 v., fig. 14.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>[ Major Cunningham has originated a speculative date of 477 3.c. as ‘the era‘of the Nivéee of Sekya Sinha, not as established in 543 B.c., but as generally believed in by the early Buddhists for a period of several centuries.’ This scheme is based on the of Asoka’s conversion to Buddhism falling 218 years after the Nirvdna, the former being fixed from other sources at 259 B.c.; hence the Nirvana itself is assigned to 3.0. 477 (259+ 218). A subordinate section of the argument is grounded</p>
+<p>nm Kanishkas having ‘flourished’ an even 400 years after the Nirvana, and yet ajor Cunningham, in the same page, while objecting to my inferences, naively remarks—‘ The difference of exactly 400 years between the dates of Srf Harsha and of Vikramaditya is, to say the least, very suspicious.’—‘ Jour. As. Soo. Beng.’, vol. vii. of 1854, p. 704. ]&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>by our. Roy. As. Soc.,’ vol. xii., pp. 39, 82, 465, 46.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>[* Jour. Roy. As. Soc.,’ vo]. xii., p. 62. See also Catalogue tnfrd; Dionysius Hemidrachma. No. 1.]&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>(‘ Indische Alterthumskunde,’ vol. ii., p. 794.]&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>{ Rudra S4h, son of Rudra 84h. (My No. 5, p. 91, tafrd.)]&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>(‘That the coins of these prin Princes should pase current at Barughza is no more uncommon than that the Venctian sequin and the imperial dollar should be at this day current in Arabia, or that the Spanis h piaatre iastre should pass in every part of India and the East; that is, round the F orld, om Mexico to Manilla, and in some in-</p>
+<p>Con, perhaps, ps, from Manilla to Mexico —Vincent, ‘ Commerce, etc.’ ii. 204. mat our. As. Soc. Beng.,’ vol. xxiv. 1855), p. 90; also ‘Jour. Roy. As. Soc.,&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>[Bhi ile ‘hopes, opes,’ p. 145.] &gt; feJour Roy. As. Soc.,’ vol. xii., p. sof ‘Jour. Roy. As. Boe.,’ vol. xii., p. 40 3 [A private individual. }&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>[ A private individual.]&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>[ The concluding letter is defective in all the three specimens, the lower portion only being visible in each. What remains seems to form a portion of an ordinary y, with a second line below the ordinary subjunctive sign of that tener.)&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>[ Lieut.-Colonel Bush, Bengal Army—one silver piece. G. H. Freeling, Esq., Bengal Civil Service—one silver and one plated coin.]&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>By a letter from Prof. Wilson I learn that Mr. Steuart’s plate is to appear in the Royal Asiatic Society's Journal; but that it had time to journey to India and back before the outcoming number went to press! I 1 regret I am thus deprived of the power of adding to this note the observations of the learned in England on the Surfshtra coins.—J.P.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>(‘ Jour. As. Soc. Beng.,’ vol. iv., pl. xlix., figs. 4, 5; vol. vii., pl. xii., fig. 19; ‘Jour. Roy. As. Soc.,’ vol. xii., pl. ii., figs. 43, 44; ‘ Ariana Antiqua,’ pl. xv,, fig. 20. Prof. Wilson, in speaking of the reverse device of this particular coin, describes it as ‘an ornament like a disintegrated Chaitya.’&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>[* Jour. Roy. As. Soc.,’ vol. xii., Ry 16, 17.]&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>[ Prof. Wilson (‘Ariana Antiqna,’) has suggested Bhatteraka (?) which the Udayagiri inscription (‘ Bhilsa Topes,’ p. 151) rather recommends to our notice. }&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>( Other examples of this currency will be found delineated in ‘ Jour. Roy. As. Soc.,’ vol. iv., pl. ii., fig. 30; vol. xii., pl. ii., figs. 35 to 38.]&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>( ‘Jour. Roy. As. Soc.,’ vol. xii., p. 64, 16th April, 1848.] distinguished from the ordinary 4 by the rounding off of the lower portion of the first down-stroke, while the W itself is . 9 One item seems safely deducible from the unoccupied margin, to be found around the byst in the broader coins, viz., that the use of Greek or its attempted representation was here discontinued.’—‘ Jour. Roy. As. Soc.,’ vol. xii., p. 63.]&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>(Pl. xix., fig. 16; pl. xx., figs. 45, 47, etc.]&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT
+</div>
+</div>
+</a>
+<a href="new-method-of-block-printing-with-notices-of-unedited-coins.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. NEW METHOD OF BLOCK PRINTING; WITH NOTICES OF UNEDITED COINS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. NEW METHOD OF BLOCK PRINTING; WITH NOTICES OF UNEDITED COINS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

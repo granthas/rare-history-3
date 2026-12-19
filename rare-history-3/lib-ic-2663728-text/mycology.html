@@ -1,0 +1,534 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663728-text/mycology.html">
+<link rel="prev" href="economic-botanyforest.html">
+<link rel="next" href="agricultural-bacteriology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. MYCOLOGY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-mycology" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. MYCOLOGY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-for-1915-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT FOR 1915-16
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. APPLIED CHEMISTRY—AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APPLIED CHEMISTRY—FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. METEOROLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TERRESTRIAL MAGNETISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geodesy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GEODESY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BOTANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-botanyagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ECONOMIC BOTANY—AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-botanyforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ECONOMIC BOTANY—FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. MYCOLOGY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mycology.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. MYCOLOGY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-mycology" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 MYCOLOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-bacteriology.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. AGRICULTURAL BACTERIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sylviculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SYLVICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="economic-forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ECONOMIC FOREST PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ZOOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoologyeconomic.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ZOOLOGY—ECONOMIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MEDICAL RESEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-mycology" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 MYCOLOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-mycology">Chapter 11: MYCOLOGY<a class="headerlink" href="#chapter-11-mycology" title="Permanent link">&para;</a></h1>
+<h2 id="111-mycology">11.1 MYCOLOGY<a class="headerlink" href="#111-mycology" title="Permanent link">&para;</a></h2>
+<p>E. J. BUTLER, MB., F.LS.,</p>
+<p>Imperial Mycologist.</p>
+<p>PLANT PATHOLOGY.</p>
+<p>Agricultural Research Institute, Pusa.—The following is an account of the chief investigations at Pusa during the year.</p>
+<p>Rice.—The most important disease at present under investigation is that known locally as “ ufra,” which continues to extend and is causing widespread alarm in Eastern Bengal. Practically the whole of the districts of Noakhali, Tippera and Dacca is now infected and extension is going on into Mymensingh and probably Sylhet. The loss caused in those areas—and they are many—where the main crop is deep-water paddy and little else will grow, is very great. Estimates are difficult to obtain, but it has been calculated ‘that in a small portion of the Bhowal Pargana of Dacca District over 24 lakhs -of rupees, worth of paddy is annually destroyed, and there have been many reports of the misery to which the people of some of the villages have been reduced. Conclusive evidence has been obtained that the cause of the disease is the microscopic eelworm Tylenchus angustus Butl., described in 1913. ‘The parasite hibernates in the dried stubble which covers the fields after the harvest of the main crop in November-December, and renews activity with the coming of the floods and high humidity of the rains. It is a semi-aquatic species, surviving for some weeks in water but unable to grow or moult under such conditions. It is actively motile in water and can travel both with and against the stream to reach its host plant. On a dry surface it is unable to move, unless the humidity of the surrounding air is high, but tends to coil up and pass into a dormant condition. Hence extension is limited to the period of high humidity and flooding, and the first patches of disease are not usually seen before July. On reaching the host plant, the worm ascends, if the humidity be sufficient to permit movement, moving in a minute drop of condensed moisture around the body. It makes its way as rapidly as possible to such parts of the plant as have unthickened epidermal walls, penetrating especially into the folded leaf-bud to reach the youngest leaves in the centre of the shoot, but liking also the flexible stem region just above the upper nodes, and the young ear and florets. Feeding and consequent injury to the plant is limited to these regions, as the feeding apparatus is unable to penetrate the more solid parts. At no period is the worm found actually to enter the tissues ; it lies on the surface and sucks out the juices through perforations made by a fine spine. Artificial inoculations on small seedlings may give visible results in a week, while on full-grown plants the first symptoms may take a month to appear. If the number of worms is large, death may occur within a couple of months, but in very many cases the plant is only weakened, not killed. Complete or partial sterility, failure of the ear to emerge from the sheath and failure of the grains to mature, are common consequences of the attack. It was found possible this year to carry the worm in an actively parasitic condition through its normal period of dormancy (say from December to April) by supplying it with continually renewed young paddy seedlings, kept surrounded by moist air. In dry air, however, the inoculations failed. So far the experiments at Pusa indicate that if the aboveground parts of the plant are dry, extension does not occur, and this explains the comparative immunity of the early (“aus”) crop, and of the main (“ aman’’y crop in its earlier stages. It is probable also that the spring (“boro”) crop is not liable to injury, but this point has not yet been settled and the crop is, in any case, of relatively minor importance. Experiments show that a diseased plot will inevitable give a diseased crop: the following season if the stubble is allowed to rot on the ground as is the usual practice in the infected area, but if all the stubble is destroyed a healthy crop can be grown. Several experiments have been carried out to test the ability of the worm to remain alive in the soil, but it does not seem able to survive in this way between successive crops. -Hence the treatment resolves. itself into dealing with the stubble, and work is in progress in collaboration with the Bengal Department of Agriculture to test the best way of removing or destroying this. Thorough burning has been proved to be effective on small plots ; ploughing in the debris of the crop as soon as possible after harvest may prove equally satisfactory ; or a combination of the two may be found most: convenient. The transplanted “ aman ” fields are rarely damaged, owing: probably to the practice of harvesting this crop with most of the straw, but: there is scarcely any other part of India where the stubble is left to rot in such quantity as on the lower class of land in the eastern districts of Bengal. The: Bengal Department is carrying out extensive experiments and has commenced demonstrations in destroying stubble ; early ripening varieties, which suffer less than the later kinds, are being tested ; and an detailed survey of the: infected tracts is also in hand.</p>
+<p>Orobanche on tobacco and mustard.—The work of the past two seasons. has established that the parasitic species of Orobanche in Bihar are 0. indica Ham. and O. cernua Leefil. The species O. cernua is the common parasite: of solanaceous crops in Bihar, but does not appear to attack Crucifer@ save in very exceptional circumstances. In a crop of mustard, grown in a field known to be badly infected with both species of Orobanche, only four cases of 0. cernua were found among many thousands of O. indica. The parasitism of O. cernua therefore is more restricted than is that of Oz ndica which, while being a serious parasite of Crucifer@, does occur to a not inconsiderable extent on Solanacew. The life histories of the two species seem to be identical, the tokras ” appearing a few weeks after the host crop is well established and rising to flower and fruit along with it. Both species rely on the production of countless millions of minute seeds for their dissemination and perennation. These seeds are present all over the cultivated lands of Bihar, their number and minute size being extremely favourable to their dispersal in the strong winds of February and March when the fruits of Orobanche are ripe.</p>
+<p>Experiments were carried out during the year with a view to discovering whether the addition of quantities of sodium nitrate to crops of mustard and tobacco had any influence on the number of tokras which occurred in the crops. Plots of equal size were selected in land which was known to be infected with both species of Orobanche, and the numbers of tokras occurring in plots to which sodium nitrate had been added were compared with the num~- bers of tokras in plots which had not received any nitrate. A difficulty which renders the results of the first season’s work on these lines somewhat inconclusive is that the number of tokras appearing in a plot will depend, apart from any influence of artificial manures, on the amount of tokra seed which the plot contained. This factor appeared in many cases to mask any effect which might have been due to the addition of sodium nitrate. The work will be continued for another year in order to eliminate this source of error but the results obtained to date do not lend any support to the view that sodium nitrate will be found a specific remedy for tokras.</p>
+<p>Black thread of rubber—Work on the “ black thread ” disease of Hevea in Burma was continued. A popular account was published as a bulletin of the Burma Department of Agriculture and a more technical memoir is in the press. The disease first breaks out soon after the rains begin and completely disappears after the close of the monsoon. It is not fatal to the tree but does much damage by attacking the tapped area of the bark. Infected areas do not yield latex and severely diseased trees have to be excluded from the tapping round. In 1914 the loss of rubber on one estate was 2-3,000 Its and in 1915, 8-9,000Ibs., there being 12,000 trees affected in 1914 and 42,000 in 1915, out of 77,000 in tapping. The cut surface of the tapped bark becomes marked by vertical cracks, from which latex occasionally exudes ; sometimes a thick cushion of coagulated latex forms below the renewing bark, causing the latter to bulge out and ultimately fall off, so as to leave an open wound. The renewal of the bark is irregular, masses of callus appear on the cut surface and further tapping is hindered.</p>
+<p>The cause of this damage is a species of Phytophthora, differing from the well-known canker fungus, Phytophthora Faberi, to which it had been attributed in the Dutch Indies. It seems to occur in Ceylon also but has been there supposed to result from climatic conditions. In South India the same fungus is believed to be responsible for considerable damage and is at present under study by the Madras Department.</p>
+<p>The fungus is found both in the diseased bark and also on the fruits. It has been grown in pure culture and an extensive series of inoculations carried out both on rubber and on numerous other plants known to be attacked by species of Phytophthora. On rubber it is a wound parasite, being unable to infect the undamaged bark ; through wounds it infects readily and produces the characteristic symptoms of the disease. Of the other plants tried, the ordinary hosts of Phytophthora infestans, Ph. parasitica and Ph. Colocasie, the three species most commonly found in Northern India, are immune, as also is cacao, one of the chief hosts of Ph. Faberi, and many other plants known to be liable to Phytophthora attack. Only on seedlings of the garden plants, Gilia and Salpiglossus, were successful infections secured.</p>
+<p>The disease is favoured by excessive humidity and shade and is, therefore, worst in thickly planted rubber estates. The free admission of sunlight ‘and air checks its progress, and good results may be obtained from judicious prunning and thinning. The chief source of infection seems to be the fruits, ‘and as these have practically no value and develop in the rains a copious growth of the parasite, ftom which spores are shed on the bark, it is recommended that all fruits be carefully picked and destroyed before the monsoon breaks, in infected plantations.</p>
+<p>In continuation of the studies on allied species of this genus which have been carried on at Pusa in recent years, an account of a form of Phytophthora parasitica found on Vinea rosea has been recently submitted for publication. Germination of the durable type of spore (the oospore) has been obtained and was found to correspond in essentials with that described for Ph. erythroseptica in Ireland. Opium poppy blight.—The investigation of this disease has led to the conclusion that while Peronospora arborescens is a normal parasite present in almost every poppy field and probably, like most of its, tribe, only epidemic under favourable climatic conditions for its spread, Rhizoctonia develops chiefly in fields in which the drainage is defective. The Economic Botanist, United Provinces, has discovered certain varieties which appear to be almost immune to Peronospora and in the growth of these and improved cultivation and drainage lies the best hope of preventing loss of the crop. Rhizoctonia.—A joint paper on this genus was published by Mr. Shaw, Officiating Imperial Mycologist, and Mr. Ajrekar, Assistant Professor of Mycology, Agricultural College, Poona. The species dealt with are R. Napi West, an omnivorous parasite first observed in India in 1914, and R. destruens Tassi, which attacks potato, betle vine, lucerne, groundnut and suran (Amorphophallus). Evidence was obtained that the genus as at present defined is an artificial one, including representatives of at least two distinct classes of fungi; occurring as they do usually in the vegetative condition only, identification is difficult, and the difficulty is increased by their omnivorous tendencies, groundnut, for instance, being liable to attack by at least three species. The biology of the forms, especially R. destruens, was studied and suggestions for treatment are given. _ Samples of jute seed from Dacca were found to contain the sclerotia of Rhizoctonia Solani Kiihn adhering to the seed. The parasitism of this fungus upon jute has been the subject of a previous publication, but up to the present ' R. Solani has been a source of damage in the region of the “ collar ” and has not been known to infect seed. It is not clear how this comes about and the matter will receive further investigation.</p>
+<p>Specimens of sugarcane received from the Central Provinces were found to ‘be infected with a sclerotial fungus. The fungus was obtained in pure culture and strongly resembled Rhizoctonia destruens Tassi. ; moreover inoculations upon Delphinium (the original host of R. destruens) and upon betle vine were successful. Further infections upon sugarcane resulted in the death of the outer leaves and of the young shoots at the base of the plant ; the infections are still progressing at the moment of writing. In the field the fungus causes a bright red spot on the leaf sheath and this is the first noticeable result in artificial infections. In badly diseased specimens the leaf bases are a dark. red and have a fibrous appearance as if the parenchyma had been rotted away leaving the vascular bundles. On stripping the leaf bases the stem ‘has a pale pink colour under the epidermis, and in section the interior shows a generally diffused salmon pink colour, partly obscured by a thick white felt of hyphe. The mycelium shows a tendency to form strands of hyphe in a manner suggestive of R. destruens. Further research is in progress.</p>
+<p>Anthracnose of peppers.—The disease of betle pepper referred to in previous reports as being probably due to an anthracnose fungus, has proved more difficult to elucidate than was anticipated. All attempts to produce it artificially by inoculating with cultures of the suspected fungi have failed. In the absence of definite knowledge of the cause no “useful recommendations for treatment can be offered.</p>
+<p>The chilli anthracnose (due to Colletotrichum nigrum) is a serious disease of this crop in several parts of India. It was prevalent in Bihar last year and ‘some spraying experiments were tried. Later on it appeared that a more hopeful line of treatment lay in the use of disease-free seed and investigations are in progress to test this method. It has been found that, as in the allied bean anthracnose, the parasite penetrates the pod and reaches the seed. If such seed be sown the following season a certain number germinate and give seedlings on which the fungus may be found. Such seedlings must serve as asource of infection to their neighbours and it seems probable that this is one of the main ways by which the disease is perpetuated. If seed only from healthy pods be used this source of infection can be eliminated and further experiments are in progress to test the effect of this on the subsequent crop.</p>
+<p>Plaintain diseases.—An account of a plantain disease prevalent at Pusa was published early in the year. It is a wilt, caused by a species of Fusarium allied to, but distinct from, that which causes the dreaded “‘ Panama”’ disease _of the New World. The parasite was grown in pure culture and successful’ jnoculations with it secured. In mild attacks the growth of the plant is not. checked but in more severe cases the rot reaches the stem and may kill the whole crown. Much loss is also caused when the stalk of the fruit bunch. - becomes attacked as this may lead to total destruction of the bunch. Nomethod of treatment has been found.. A second plantain disease, familiar in India, is the fruit rot caused by Gloeosporium musarum. Attempts to check this by spraying have been in. progress for a considerable time. It has been found that early spraying with Burgundy mixture, beginning in June and repeated every fortnight until the fruit is nearly ripe, when ammoniacal copper carbonate should be used, issuccessful in preserving the fruit from the disease. An account of the method has been published.</p>
+<p>Sal tree disease.—The disease of sal trees, mentioned for the first time in. the last annual report has appeared again this yearin the forest of Buxa Duars and is also reported in the Gorakhpur division. The symptoms of the disease and the fungus which occurs on diseased trees are exactly the same as in the previous description. Specimens of the fungus sent to Kew have been identified as Polyporus Shorew Wakefield —a species new to science—- and the description published in the Kew Bulletin. The fungus is said tobe readily distinguished from other species by the hard but brittle texture of the pileus, especially of the pores when dry, and the wrinkled deeply cracked dark crust. In living specimens the soft swollen whitish margin of the pileus. is a distinctive feature. The basidia are normal and each bears fine hyaline spores from 2°5 to 3°5 u in diameter.</p>
+<p>In culture the fungus grows well on a variety of media. On glucose agar the mycelium is largely submerged and produces a dense brown pigment; the hyphm very often segment into spores. On sterile corn meal the fungus. nearly always produces structures which suggest fructifications ; so far however they have not produced any basidia or spores. The excretion of a yellowish liquid is a feature common to these structures in culture and to the pileus. in the field.</p>
+<p>Inoculations were carried out in the jungle at Rajabhatkhawa in September of last year but defects in the method of this preliminary experiment, combined with the lateness of the season at the time of making the infection,. proved unfavourable and no conclusive results have so far been obtained.. The inoculations were repeated this June with modifications suggested by the: previous experiment and a further series of infections is about to be carried. out at Dehra Dun in co-operation with the Forest Botanist ; it is hoped that these will yield decisive results.</p>
+<p>Wilt -diseases.—Wilts of cotton, til, gram, chillies and other crops havecontinued to engage attention. Nothing has been found to support the suggestion made by other investigators that this class of disease is due todefective physical conditions in the soil, especially to interference with thesupply of air to the roots. On the contrary our experience is in harmony with that in other countries such as Germany and the United States, that the principal factor involved is the presence of the parasite (Fusarium). As stated by Orton in the United States, “ the plants are attacked when otherwise healthy and growing in soil, which, previous to its infection by this fungus, was ideal for their best development. The disease occurs in fields that are: neither too dry nor too wet.” “‘ If anything, wiltis worse on highly cultivated and well fertilized fields.” ‘‘ Wilt occurs principally in sand, sandy loam,,. and light alluvial soils.”</p>
+<p>Miscellaneous.—The question of legislation for the prevention of the spread of plant diseases is one that is attracting much attention at the present time, and in 1914 a draft International Convention for the purpose secured wide support, being signed by the delegates of some 30 States. The writer has carried out a detailed examination of the facts on which international legislation of the kind should be based and especially of the means of dissemination of parasitic fungi, and has recently submitted some papers on the subject forpublication.</p>
+<p>OTHER SCIENTIFIC DEPARTMENTS.</p>
+<p>The following are the chief items of mycological work carried out by other’ scientific departments, chiefly the Provincial Departments of Agriculture.</p>
+<p>Madras.—The Government of Madras have issued a report on the operations for eradicating palm bud-rot in Godavari, Kistna and Malabar during the half-year ending 30th June, 1915. The method at present in force is a detailed examination of every palmyra palm in every known centre of disease, so as to detect the early stages of the attack. The diseased areas of the crown are cut out and burnt, in many cases without subsequent injury to the tree. In Kistna the total number of trees examined was 161,500, of which 0°26 per cent. were found to be dead, 0°5 per cent. had external signs of infection, and 6°2 per cent. had only internal signs visible on stripping off the outer leaves. The effect of this treatment is already visible, the total number of new infections being apparently halved as a result of the first year’s work. In one holding, out of 375 trees, 247 were found to be infected and the owner had abandoned working it, because of the virulence of the disease. After treatment all recovered and when again examined the following season only "90 new cases were found. These were dealt with and it is hoped to renew working the trees shortly. In Godavari 57,835 trees were examined in certain tracts, of which 8°6 per cent. were diseased. In addition the work of cutting out dead trees was continued in the rest of the area, about 22,000 being cut. This is the lowest figure in any half-year since 1911, and is a hopeful sign that the campaign is at last beginning to tell on the disease within the infected area. It hasbeen very fairly successful in preventing extension outside this area, but has not hitherto had any marked effect in reducing the: virulence of the epidemic. In Malabar, where the coconut is chiefly attacked -and the disease is sporadic, cases have been found in 102 villages in the last ‘two years and the total number of trees cut and burnt in the half-year was 4,428, out of 4,503 reported infected. As the number of cases is relatively small, the coconut being much more resistant than the palmyra, it is proposed to suspend the campaign in Malabar and rely on propaganda to get the people themselves to deal with the disease.</p>
+<p>The Madras Mycologist is engaged on the study of a disease of Hevea rubber which, as already noted, seems to be identical with the “ black-thread” disease of Burma. The cause has been determined to be a species of Phytophthora, of which the biology and life-history have been worked out. The results of the investigation will, it is hoped, be published shortly, together with a description of the parasite, which is believed to be new to science, Amongst other diseases studied by the same officer are one of paddy -caused by Ephelis Oryza Syd. ; a root disease of coffee associated with Fomes australis Fr, ; a chilli disease caused by Vermicularia Capsici Syd., which can be prevented by spraying with weak Bordeaux Mixture ; and a leaf disease of ‘turmeric caused by Vermicularia Curcume Syd.</p>
+<p>The Deputy Director for Planting Districts has been carrying out experiments in collaboration with the Director of Agriculture, Mysore, and the Madras Mycologist, in the treatment of the diseases of certain plantation -crops. With Dr. Coleman a large measure of success has been achieved in checking black rot (“ koleroga’’) and leaf disease of coffee by spraying with Bordeaux Mixture. The results so far obtained point to the probability of the efficacious control of these diseases, the cost, approximately Rs. 15 per acre, being by no means prohibitory, in view of the heavy monetary loss annually incurred from them. With Mr. McRae observations on the secondary leaf-fall of Hevea (believed to be due to the same parasite as that causing “ black thread ” ) have been made, and field experiments have been carried out to ascertain the cost of removing dead branches from attacked trees. The “brown blight” of tea has also been jointly studied and spraying with Bordeaux Mixture has proved successful in restoring attacked nursery plants to vigour. The parasite (Colletotrichum Camellia Mass.) has been grown in pure -culture and the effect of fungicides on it tested. The recommendations for its treatment are as yet tentative, but further experience should allow of a satisfactory control of this troublesome.disease. Notes on these and other diseases of tea, coffee, — and the like have been published in the “ Planters’ Chronicle.” Mysore.—Dr. Coleman’s work on spraying coffee, in collaboration with Mr. Anstead, has been referred to in the last paragraph. He has also completed his investigation on “ koleroga ” of coffee sufficiently to allpw of publication. The full paper has not yet appeared, but from a note in the Planters’ Chronicle it is evident that Dr. Coleman has independently discovered the true nature of this parasite, announced some years ago by von Héhnel in Vienna from the examination of herbarium material. Von Héhnel’s study was necessarily restricted from want of material and Coleman’s full paper will be awaited with interest and should throw light on a very obscure class. of parasites. Other diseases of coffee are also being investigated. The measures to control the “ koleroga ” of the Areca palm have been described in a paper in the “Agricultural Journal of India” in April, 1915. Further work has. given evidence to indicate that the disease (due to Phytophthora Arece: (Colem.) Pethy.) can be definitely stamped out from isolated areas. One garden situated in an unfavourable area has had no disease for the past four years,. though before treatment was adopted, it was always badly affected. During the past year it has remained untreated without getting the disease. Measures. - to enforce treatment are being considered which, if adopted, will enable: the Department to extend these operations to a very great degree in the future.. Dr. Coleman has also taken up the study of the obscure disease of the. sandal-wood tree known as “ spike disease,” apparently an enzymatic affection. It has been definitely proved that the disease is communicable and a preliminary report will be published shortly. Other work includes studies on a Fusarium disease of potatoes and on mango mildew. Bombay.—Mr. Ajrekar’s work on Rhizoctonia, in collaboration with Mr. Shaw of Pusa, has already been referred to. He has also carried out an investigation of sugarcane smut, examining particularly the mode of infection and the effect of treatment by steeping the setts in copper sulphate solutions. The latter was found to be useless in preventing smut and injurious to the cane. A note on the work has been submitted for publication. A disease of fruit trees caused by a species of Nectria is under study and observations have also been made on several other diseases of cultivated plants and on the life history of a jasmine rust. Mr. Kulkarni, Assistant Mycologist, has completed a detailed study of the smuts of jowar in Bombay, part of the work being done at Pusa, The results are not yet published, but the presence of four distinct smuts in this crop, two of which can be readily prevented, has been demonstrated. The Department is carrying out an extensive campaign against these diseases, with considerable success. Arrangements have been made with a local agency for the sale of 1 anna packets of copper sulphate, each sufficient to treat the seed for 4 acres and containing full directions for use. Some 40,000 of these packets were sold and it is calculated that, if all were properly used, a saving of about 3 lakhs of rupees to the cultivators must have resulted. As the annual loss probably exceeds a million sterling in the Presidency, and as the treatment is simple and likely to appeal to the people, the Bombay Department seems to have a very fair chance of repaying to the countity in a single year more than the whole cost of the Department up to date. In other directions the Department is also showing activities of a distinctly practical kind. The spraying of Areca palms against “ koleroga,” based on the work started in Mysore some years previously, is rapidly extending in the southern districts, over 9,000 having been treated, against less than 9,000 the previous year. The owners are now taking up spraying for themselves, with excellent results. Spraying grape-vine mildew has also been taken up by the vine growers at Nasik, a recently introduced modification, which keeps the fruit free from stains, having increased the popularity of the treatment.</p>
+<p>Central Provinces.—In this area also the smuts of jowar cause great ‘annual loss and the copper sulphate treatment has been demonstrated with success for several years. One of the smuts appears to be less readily prevented than the commoner forms and experiments with this variety have been commenced. The loose smut of wheat is prevalent in the north of the Provinces and is difficult.to check by any of the usual steeping methods. An important feature of the year’s work has been the isolation of a rust-resisting cross-bred wheat.</p>
+<p>United Provinces.—The Economic Botanist has been investigating the poppy blight prevalent in opium-producing districts and has ‘come to the following conclusion. Of the two affections which combine to damage the -crop, the root rot (due to Rhizoctonia) is largely dependent on cultivation -conditions and where these are good the disease will not be serious. The _disease caused by Peronospora falls in a different category and its incidence -depends on the climatic conditions. The different races of poppy show great divergence in power of resistance to the disease and the best results in minimising the ravages will be found in the selection of pure races of poppy which is now in progress.</p>
+<p>Bengal.—The work of this Department in connection with ufra disease -of rice has already been referred to. Some demonstrations on spraying for potato disease were made at Rangpur and Narayanganj.</p>
+<p>Indian Tea Association Mr. Tunstall, the Mycologist of this Department, has continued his investigation of the fungi which attack the roots of tea and has published the first part of a pamphlet on tea roots. A key to -the identification of the root parasites, with plates, has been included. A second part of this pamphlet is in preparation. The fungi causing leaf diseases have also received attention. Grey blight has been found to be due, not to Pestalozzia palmarum, as often stated, but to an allied species. The brown blight fungus, Colletotrichum Camellie Mass., has been shown to be distinct from the Gleosporium which attacks tea leaves and stems, causing die-back. “Rim-blight is still obscure, but a species of Alternaria is suspected to be the cause. Much time has been given to the practical questions of checking these blights and especially to spraying. The types of machines most suitable are beige enquired into, Knapsack sprayers worked on the battery system by compressed air have given the best results, but a more automatic method would be an improvement and is being sought for. The Mycologist has ‘published several notes in the Quarterly Journal of the Association.</p>
+<p>SYSTEMATIC MYCOLOGY.</p>
+<p>Thé fifth part of the series “‘ Fungi Indiw Orientalis ” by the writer, in -conjunction with Messrs. H. and P. Sydow of Berlin, has been published. It js based on material sent to Germany before the war and was probably almost ready for press before communications were severed. It contains the first part of the collections of Deuteromycetes in the Pusa Herbarium, comprising the Spheeroidew (173 species), Nectrioidee (7 species), Excipulacee (4 species), Leptostromatacece (3 species) and M elanconiacee (8 species). Seven new genera and 97 new species are described, the large proportion (nearly 50 per cent.) of new forms being an indication of the little attention previously given to this group in the East. Many of,them are crop parasites but they are not, on the whole, responsible for as much damage as the mildews, rusts and smuts. A few other miscellaneous Indian fungi from previous collections have been named during the year. The writer also took an opportunity while on leave, of checking the nomenclature and establishing the identity of several Indian parasitic fungi, by comparison with the collections at Kew.</p>
+<p>List of Publications. ‘Anprews, E. A. &amp; Notesonthe spraying of Tea. (Indian Tea Assoc., TunstTatt, A. C. Pamphlet, No. 1, 1915.) ANONYMOUS . ‘ . Fungi Exotici, XX. (Kew Bull. 1916, No. 3, p. 71.) Annual Reports of the Agricultural Research Institute, Pusa, and of Provincial</p>
+<p>Departments of Agriculture. Dasrvr, J. F. . . A Rot of Bananas. (Agric. Journ., India, x, 278,</p>
+<p>1915.)</p>
+<p>Spraying for Ripe-rot of the Plantain Fruit.</p>
+<p>(Agric. Journ., India, xi, 142, 1916.)</p>
+<p>Black-thread disease of Heveain Burma. (Burma</p>
+<p>Dept. Agric., Bull. No. 14 of 1916.) MacRar, W. &amp; Ansteap, Brown Blight of Tea (Colletotrichum Camellia). R. D. (Planters’ Chron., wi, 2, 1916.) McRar, W. &amp;Sunpara- _Leaf-fall in Hevea. (Planters’ Chron., a, 452, RAMAN, 8. 1915.) Suaw, F. J. F. &amp; Asre- The genus Rhizoctonia in India. (Mem. Dept. of KAR, 8. L. Agric., India, Bot. Ser. vii, No. 4 1915.) Sypow, H&amp;P. . . Nove fungorum species, XIV. (Ann. Mycol., riv,</p>
+<p>256 1916.) Sypow, H. &amp;.P.&amp; Bur- Fungi Indiz Orientalis. Pars. V. (Ann. Mycol., zr, E. J. wiv, 177, 1916.) “‘TunstaLt, A.C. . _ Tea Roots, Pt. 1. (Indian Tea Assoc. Pamphlet,</p>
+<p>No. 1, 1916.)</p>
+<p>Fungi parasitic on the Tea plant in North-east</p>
+<p>India. (Quarterly Journ. Ind, Tea Assoc., 1916,</p>
+<p>Pt. 3.) AGRICULTURAL BACTERIOLOGY. ©. M. HUTCHINSON, B.A., M.A. E.B.,</p>
+<p>Imperial Agricultural Bacteriologist.</p>
+<p><em>Scan pages 110–120 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663728">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="economic-botanyforest.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. ECONOMIC BOTANY—FOREST">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. ECONOMIC BOTANY—FOREST
+</div>
+</div>
+</a>
+<a href="agricultural-bacteriology.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. AGRICULTURAL BACTERIOLOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. AGRICULTURAL BACTERIOLOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,610 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-essaysonindiana02pringoog-text/resume-of-indian-pali-alphabets.html">
+<link rel="prev" href="the-early-bhilsa-alphabet.html">
+<link rel="next" href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. RESUME OF INDIAN PALI ALPHABETS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-resume-of-indian-pali-alphabets" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. RESUME OF INDIAN PALI ALPHABETS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on Indian antiquities, historic, numismatic, and palæographic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essays-on-indian-antiquities.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSAYS ON INDIAN ANTIQUITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="numismatic-essays.html" class="md-nav__link">
+<span class="md-ellipsis">
+NUMISMATIC ESSAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-early-bhilsa-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE EARLY BHILSA ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. RESUME OF INDIAN PALI ALPHABETS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="resume-of-indian-pali-alphabets.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. RESUME OF INDIAN PALI ALPHABETS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-resume-of-indian-pali-alphabets" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 RESUME OF INDIAN PALI ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-ancient-sanskrit-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ON THE ANCIENT SANSKRIT NUMERALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-method-of-block-printing-with-notices-of-unedited-coins.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NEW METHOD OF BLOCK PRINTING; WITH NOTICES OF UNEDITED COINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-to-bactrian-numismatics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ADDITIONS TO BACTRIAN NUMISMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discovery-of-the-bactrian-alphabet.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOVERY OF THE BACTRIAN ALPHABET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epochal-and-territorial-distribution-of-the-bactrian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EPOCHAL AND TERRITORIAL DISTRIBUTION OF THE BACTRIAN MONARCHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coin-catalogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+COIN CATALOGUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-resume-of-indian-pali-alphabets" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 RESUME OF INDIAN PALI ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-resume-of-indian-pali-alphabets">Chapter 2: RESUME OF INDIAN PALI ALPHABETS<a class="headerlink" href="#chapter-2-resume-of-indian-pali-alphabets" title="Permanent link">&para;</a></h1>
+<h2 id="21-resume-of-indian-pali-alphabets">2.1 RESUME OF INDIAN PALI ALPHABETS<a class="headerlink" href="#21-resume-of-indian-pali-alphabets" title="Permanent link">&para;</a></h2>
+<p>the Girnér text of the edicts of Asoka enabled him to verify. ]</p>
+<p>First, however, I must take a review of the Girndr alphabet, for it is evident that it contains many additions to the more simple elements of the pillars. These additions, to which only I have time to allude, will be found to complete the alphabet to the existing standard of the Palf of Ceylon.</p>
+<p>The most remarkable change observable in the alphabet has already been noticed in my paper of last June, namely, the substitution of the letter for y in all words now written with an r in Sanskrit, but on the pillars spelt with an J, a8 ye edO, etc., now corrected to [€-b410 rdja, dasaratha, etc. Although there are many words in the Sanskrit in which the use of the / and r is indifferent, still the invariable employment of the former liquid, does not appear to have been ascribed to any of the numerous Prakrits or even the Apabhrinsas, by the Sanskrit grammarians.</p>
+<p>Of other letters made known by the Girnér tablets, we may notice first in order the or gh, which can no longer be denied a place, or be confounded with any other letter, because it now occurs in the well known word gharistdns (S. grihastdnt), and in megha, ghara, ghdta, etc., of the Kalinga and Sainhadri inscriptions. These words, it must be observed, occur only in those tablets of the Katak inscription wherein the letter is used, and which so far resemble in dialect those of Girnér. The orthography of grihastdnt on the pillars is girtthant. It does not therefore follow necessarily, though there is every probability thereof, that the g is never used for gh ; but when we find the aspirate 36 INDIAN PALI ALPHABETS. (arr. xvull. present in other words of the same monuments, such as ghants, sanghathasi, etc., we are bound not unnecessarily to aspirate the simple g, where it can be read without doing so.</p>
+<p>The nasal of the first class of consonants, or gutterals, has not been yet recovered, because ifs place is generally supplied by the anustwara; but in one or two plages I think the @ may be traced in its primitive form of C: at any rate it may be safely constructed so, from the analogy of the form in No. 2 alphabet &amp; also found on the coins in the name Simha vtkrama (written sometimes stngha), and from the more modern form of the Tibetan &amp; ng.</p>
+<p>The letter yh YY, is of rare occurrence, even in the Sanskrit. It is not therefore to be wondered at, that we should be tardy of discovering it in the ancient alphabet. Yet in Pal{ this letter takes the place of the Sanskrit wy in madhya, madhyama, ‘ middle,’ and perhaps of #7 in nirjita and of rdy and ryy and other similar compounds which in pronunciation assimilate to yh; and it is thus more likely to be found in a Pal{ than a Sanskrit monument. On my first review of the pillar alphabet, I was inclined to look upon the letter P as jh, from its occurrence in the word yry majhimd, coupled with wkasd and gevayd, domestics and ascetics, but it seemed better explained by r¢ in other places. A similar expression in one of the Girndr tablets again leads me to consider it us jh, viz.: ‘ sankhttena, majhamena, vistitena,’ where the central word is written 8? UL both in the Girndér and in the Dhauli versions of the concluding paragraph. Again, in the pillars it is generally inflected with the ¢ or the d vowel mark, which could not be the case with r+; and lastly, it bears considerable affinity to the Bengal{f @ sh which also resembles the ri of the same alphabet; I therefore now pronounce F without hesitation to be a jh; and I must modify former readings accordingly.'</p>
+<p>The » of the second class, or palatials, is an acquisition upon which there is no room to doubt. Itis a peculiarity in the Paélf language that this letter, which has the pronunciation of ny, both supplies the place of the Sanskrit compound letter jn in such words as rdjnah (TQ:<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">1</a></sup> agr. xvi] INDIAN PALI ALPHABETS. 37 of a prince, and WIT djnd, ‘ order’—and of @, or ny in such words as Waa: anyatah, else, Wata anydas, others; and in waa manyate, Pal{ marinate, deems. Now these and many other examples occur most opportunely in the Girnar inscriptions—the letter 4, with the necessary vowel inflections h #6, % nd, or % no, being invariably employed in all such cases; as in the sixth tablet above quoted, HhA WALUT+8L anata agena pardkamena: whereas in the Dihlf{ pillars the word anata, for instance, is written NL-A annata, with the dental a, the only one there made known to us, doubled by the anuswara.</p>
+<p>The next form of n, belonging to the cerebral series, has already been made known to us from the Sainhadri cave inscriptions, I; and the modern derivative forms were on that occasion described (see page 1045 of volume vi.) In the present inscription this » invariably follows the letter r, as in Sanskrit; ex. gr. D-¥diZ- Dhammacharanam “the progress of religion.’ The vowel affixes are united to the central perpendicular stroke as [EF ne, nd, no. A few words written in Sanskrit with the dental , are found in the inscription written with I, as janasa, dasanam (7th and 8th tab.) and the same holds good of the grammatical Palf of books. It should be remembered that, in the regular Prakrit, this is the only » which ever stands singly in a word.</p>
+<p>The only letter of the labial series which was yet wanting to us, the ph, 1s most fortunately recovered through the indubitable expression mdldni cha phaldni cha in the second tablet of Girnar—“ both roots and fruits’—written HJifd vid. In the letter 14 we at once perceive the prototype of the ph of No. 2, and the 4% of the Tibetan alphabet : and we see the reason why this was departed from in the Nagari form, G, by turning the stroke outward, lest by turning inwards it should be confounded with the q or sh, a letter unknown in our old alphabet. With reference to my former remark on the duplication of alphabetic forms to produce the aspirates, it may be adduced as an additional argument for such an assumption that in the oldest of three plates from Kaira with copies of which I have been lately favoured by Dr. A. Burn, the ph of the word phala is twice written pp in lieu of yh, which is the augmented or aspirated form used in the other plates, and which is more consistent with the original type now disclosed to our knowledge.</p>
+<p>Of the 54 1 would merely take this opportunity of noticing that I have discovered the period and cause of the two very opposite forms of this letter which are found in later alphabets, as for instance the Mahratta bh and the Tibetan 5A (which agrees with the Devanagari or Kutila of the 10th century) and have proved them both to descend from the original od; the Mahratta may be said to follow naturally 38 INDIAN PALi ALPHABETS. (ane. xvorfrom the Sainhadri form; the other I have traced on the Saurashtra coins of Skanda and Kumara Gupta, where sometimes the one and sometimes the other form is employed, the latter being the natural course followed by the pen in imitating the sculptured letter a, beginning at the top, viz.: @, whence would gradually follow &amp; and # with the headstrokg, common to all the modern characters. The Palf contains but one s. We cannot, therefore, expect to find in our ancient alphabet the prototype of either the Sanskrit ¥f or W. Of these letters I only notice the early forms, because I have inserted them in the accompanying lithographed plate. The modern form of @ would seem to be derived from the GY of the Samudragupta, or No. 2 alphabet, where again it might be presumed that it was introduced as a trifling modification of the letter NJ, or #,—in fact, by closing the outer stroke or doing the same thing to this as was done to the y, to have the effect of duplication or aspiration. Or, it may be more proper to consider it a written modification of the more ancient form 6 found on the copper-plate grants of the third century dug up in the Gujar&amp;t peninsula, whence the transition is more evident and palpable to the various Pél{ and Sinhalese forms, the Cashmere form and even the modern Nagar{ and Bengalf.</p>
+<p>It is not so easy to trace the origin of the ¢dliba sha, Wf, in the old alphabet, but there is plausible reason to suppose that this was originally merely the murdina or cerebral s 4, turned in an opposite direction, invented to denote another modification of the sibilant required in the refinement of the Sanskrit alphabet. In the oldest Gujarati plates, these are written with simple linear marks in the middle, and exactly the same structure is retained in the square Palf alphabet or stone letter of Barma, except that the stroke in the centre 18 contracted into a dot; further, they are merely rounded in the modern Burmese for the facility of writing. In no other alphabets that I know of are the analogies to the original type so faithfully preserved as to shew that these two sibilants were originally the same letter reversed in position, a mode frequently adopted, as I have had occasion to notice before, in Indian alphabets, to represent slight modifications in sound (see vol. vi. p. 475-6.)</p>
+<p>The most ancient Sanskrit form, however, of the taliba sh is one I have just discovered on a genuine inscription of the time of Chandragupta [S4h Inscription]. This type is evidently the original of the form so common on early Hindu coins and inscriptions, whence are directly descended the Tibetan 4, the Bengal{ *f, and the modern Nagarf WY, which heretofore presented a kind of anomaly in the derivation of our alphabetical symbols. aBT. XVII} INDIAN PALI ALPHABETS. 39</p>
+<p>Having thus recovered the complete, and, as I consider it, the primeval alphabet of the Indian languages, I have arranged in the accompanying plate the changes each letter has undergone in successive centuries, as deduced from absolute records on copper or stone. The table furnishes a curious species of paleographic chronometer, by which any ancient monument may be assigned with considerable accuracy to the period at which it was written, even though it possess no actual date.</p>
+<p>I begin with the sixth century before the Christian era, because I suppose that the alphabet which we possess, as used by the Buddhists of a couple of centuries later, was that in which their sacred works had been written by the contemporaries of Buddha himself, who died in the year 043 B.c.</p>
+<p>What in some measure confirms this hypothesis is, that the Sanskrit character of the third century before Christ (of which I have introduced a specimen in the plate from the genuine document above alluded to), differs only so much from the original form as the habits of a class of writers distinct in religion and more refined in language might naturally introduce ;—just as we afterwards find an-.equal degree of modification from the type of Asoka’s time, in the Sanskrit alphabet of five centuries later, on the pillars.</p>
+<p>The Asoka alphabet (the Sanskrit one) agrees very closely with that of our Saurashtra coms, which may thence be pronounced to be anterior to the Gupta series. The Gujarat plates, dated in the third century of the Samvat era, differ but little from the Allahabad pillar or 40 INDIAN PALI ALPHABETS. [anr. xvut. Samudragupta inscription, but that little is all in favour of their superior antiquity.</p>
+<p>Of the more recent alphabets it is unnecessary to say anything. The Tibetan is acknowledged to he of the seventh century. The Kutila alphabet is taken from the inscription sent down in facsimile by Col. Stacy from Bareii ;—we learn thence that the artist was of Kanauj; and we see that the Bengali, which was drawn from the same focus of learning nearly a century afterwards, does not differ more from it than the modifications it has undergone since it was domiciled in the lower provinces will explain ;—indeed, all old Sanskrit inscriptions from Benares to Katak differ only from the Kutila type in having the triangular loop 2, instead of the round one ¥.</p>
+<p>A hundred other modifications of the primitive character might be easily introduced were I to travel southward or to cross to Ava or Ceylon ; but I purposely avoid - swelling the table, and include only those epochas of the Indian alphabet which can now be proved from undeniable monuments. On a former occasion,' the Amaravati, Hala Canara, and Talinga alphabets were traced to the Gupta as their prototype, and thus might others be deduced ; but gnother opportunity must be sought of placing the whole in a comprehensive table.</p>
+<p>In conclusion, I may again regret that our printers did not take for their standard the form that would have served to blend the Bengali and the Hindi into a common system I</p>
+<p>[Prinsep’s observations introductory to his Chronological<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">2</a></sup></p>
+<p>[Mammon bmearcoansosmuowe &amp; 9 3 AF CRU B Us ssevnsv mya are ees cs yradQpe Luyg wWiuwryr&gt;uyppe itu Yylypp iy Yb yy</p>
+<p>VIOLPITRYOAVITACOYLIPLOILA ZPPINV LHe ‘Sv O02 SC —9'8 Sg wous L3GVHd1IVY LIYNSNYS aut 30 SNOILVOISIGOW</p>
+<p>UL OV Win asatuao</p>
+<p>Msvup dng gp</p>
+<p>TLUIIVT: WEY POND ysmbo uty’ 026 p d OV G90] IT</p>
+<p>POUT BO Mt MOU SB us ahs put Ou wp ap uy mppinp yb 16 wy yp uy mds 0 09 Wty n ar?atn ey</p>
+<p>4 ACS &#36;POVsit . «dd LD eS KK oense wsarat</p>
+<p>® Le * bm ys £ » kaa 7 Reve 2 nine fe big pow a BUELL awn "STaMOA 6° LAGWHd IW OLIMNMSNYS (344) 490 SNOILVOISIGOW</p>
+<p>Sivia3w SIVILING</p>
+<p>“aap ay “wneiiy wands 4 puywng™./ at. xvin.] INDIAN PALI ALPHABETS. 41 Table of Alphabets appear to have been designedly brief, as the several series had already been freely examined and descanted upon in the occasional Essays which had from time to time been devoted to the independent illustration of each. The definition of almost every letter was now an accepted fact, and under the treatment of Prinsep’s practised eye and ready hand, each form might be compared in its multiple transitions and ramifications, by the veriest tyro in Indian Palwography. I have copied, /iferatim—in pl. xxxvii., xxxviii. —his original synopsis; but as his labours in elucidation of these, and other cognate alphabets, were detached and scattered over many volumes and numbers of the Journal he so long and efficiently edited, I have taken advantage of the facilities afforded by the imitative faculty of our German neighbours, who have reproduced, in movable types, these and some further varieties of the local characters first deciphered by my author,— to introduce into a printed table many of the older forms omitted in the lithograph; and I have further profited by the progress of type-founding, to add to the general series certain provincial alphabets, which illustrate the literal changes incident to independent naturalization, as well as those due to epochal departure from the parent stock.</p>
+<p>It will be seen from this observation, that I have ventured to differ from my elsewhere usually accepted authority; but in this case, his unvarying frankness and candour have of themselves paved the way for my justification, and I doubt not that, had his intellect been spared to us, he would himself have been prompt to reduce to a more consistent and mature theory, the imperfect hypothesis somewhat hastily enunciated on the initiatory publication of these fac-similes.</p>
+<p>The general subject of the rise and transitional development of Indian alphabets spreads itself over various sections of research, and requires to be considered from different points of view, the more prominent of which I will endeavour to recanitulate as concisely as possible. 42 INDIAN PALI ALPHABETS. (arr. xvirt.</p>
+<p>I. Regarding the probable date of the earliest use of the type of character, of which Asoka’s edicts present us with the first extant example, Prinsep hazarded an opinion that two centuries of anterior currency might fairly be assigned to that style of writing. This idea pre-supposed somewhat of an exclusively sacred character, as pertaining to the alphabet; but by no means implied that the literal series did not pre-exist in an earlier or less perfect form. A conjectural limit of this description may of course be indefinitely extended or contracted, but I myself should be disposed to enlarge considerably the period of the previous culture of so perfect and widely-spread a system of alphabetical expression.'</p>
+<p>II. As respects the derivation of the literal series, Prinsep had clearly a leaning towards associating it with the Greek, grounded upon the similarity and almost identity of some of the forms of each, the phonetic values even of which fell into appropriate accord. That these similitudes exist there can be no doubt, but not in sufficient numbers or degree to authorize an inference that the one system borrowed directly from the other. Prof. Weber, following out Prinsep’s idea in another direction, has sought to establish a Phoenician origin for the Indian alphabets.? . This theory I regard as altogether untenable, for we not only have to get rid of the inversion of the direction of the writing—sufficiently intelligible in the case of the Greek derivative from that stock—but we have to concede a much larger amount of faith to fanciful identities of form; and lastly, we have to place this excellently contrived alphabet in juxtaposition 1 Huen Thsang gives the following account of the origin and of the Indian alphabet :—‘‘ Les caractéres de l’écriture ont été inventés par le dieu Fan (Brahma) et, depuis l’origine, leur forme s’est transmise de siécle en siécle. Elle se compose de quarante-sept signes, qui s’assemblent et ee combinent suivant l'objet ou la chose qu’on veut exprimer. Elle s’est répandue et s’est divisée en diverses branches. Sa source, s’étant élargie par degrés, elle s’est acoommodée aux usages des pays et aux beaoins des hommes, et n’a ¢prouvé que de légéres modifications. En général, elle ne s'est pas sensiblement écartée de son origine. C’est surtout dans )’Inde centrale qu’elle est nette et correcte.”——‘ Mémoires, etc.,’ p. 72.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">3</a></sup> ART. xvi] INDIAN PALI ALPHABETS. 43 and contrast with a system of writing manifestly claiming a quasi-Semitic parentage, but as imperfect and ill-adapted for the expression of Indian languages as it is possible to conceive, which we find in concurrent use in the contiguous provinces of Northern India. Certainly, to judge by internal evidence, the P&amp;li alphabet of Asoka’s day bears every impress of indigenous organization and local maturation under the special needs and requirements of the speech it was designed to convey. Though, amid the marvels that are daily coming to light in regard to the march of languages and the varieties of the symbols employed to record the ancient tongues, it might be possible to concede so much of identity to the two sets of characters as a common but indefinitely remote starting point might be held to imply.’</p>
+<p>ITI. Was the P&amp;li alphabet sacred or profane? classic or vernacular? monumental or popular? The answer to these queries must, I think, be decidedly against its exclusive devotion to the former, in any case; it will be safer to say that, up to a certain period, it was employed both for one and the other, and stood as the sole medium of graphic communication. This primitive character may well have proved sufficient for all purposes of record, so long as the language it was. called upon to embody remained as simple as that for expression of which we may suppose it to have been originally designed<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup> 44 INDIAN PALI ALPHABETS. (arr, xvin, and adapted. On the introduction of the Sanskrit element, it was necessarily subjected to previously-needless combinations, and under this and other processes perhaps lost some of the stiffness of outline, which it may, nevertheless, have retained together with its original literal simplicity among the vulgar,' even in the presence of an improved style of writing, suited for more polished ~ literature; as in the existing orthography of Hindi, contrasted with the elaboration of Sanskrit alphabetical definitions.? Prinsep<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">5</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">6</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">7</a></sup><sup id="fnref:p62-4"><a class="footnote-ref" href="#fn:p62-4">8</a></sup><sup id="fnref:p62-5"><a class="footnote-ref" href="#fn:p62-5">9</a></sup><sup id="fnref:p62-6"><a class="footnote-ref" href="#fn:p62-6">10</a></sup><sup id="fnref:p62-7"><a class="footnote-ref" href="#fn:p62-7">11</a></sup><sup id="fnref:p62-8"><a class="footnote-ref" href="#fn:p62-8">12</a></sup> ant. xvit.] INDIAN PALI ALPHABETS. 45 himself has originated the inquiry as to how much a change of alphabetical symbols might be incident to the use of a more perfect language as compared with the necessities of the local P&li; and to this I am disposed to attach even more weight than he apparently contemplated; the leading conception was suggested to him by the advance displayed in this direction by the S4h inscription at Girnér, which, because it contained the name of Asoka, he conceived should be attributed to the reign of that monarch. He was content, therefore, to accept this system of writing as absolutely contemporaneous with that employed in the public edicts of the early patron of Buddhism. However, we need not now claim so distinct a concession as this, as Asoka’s name is only made use of in the subsequent monument, as a whilom benefactor in a similar cause, for which the Sah king claims credit at a later day.</p>
+<p>IV. Among other causes that are liable to have affected the march of alphabetical divergence from the one fixed model, may be noted the cursive departure from the older form, which though not exclusively monumental, was evidently better suited for lapidary purposes than for facility and rapidity of expression by the amanuensis;! and, under this aspect, there would arise dhist relics do little towards elucidating the expansive spread of this style of writing ;* but—if rightly interpreted—they illustrate in a striking manner the antiquity of its ordinary employment in its even then fixed form.’ (‘This inference, however, does not necessarily militate against my conclusion that, at a subsequent period, and in exceptional localities, the Pali language and the Pali letters did not become the special sectarian vehicles of the’ Buddhist faith, as opposed to the Sanskrit tongue and its More copious alphabet, whose use was affected by the Brahmans.] Dr. Stevenson remarks, in speaking of the Nasik cave inscriptions, ‘On the whole, we find that Bréhmans and Buddhists, in these early days of our era, lived in peace with one another, and were both favoured and protected by the reigning sovereigns ; and that, among the former, the Sanskrit language was used in writing, and the Prakrit by the latter; the two languages, probably, holding the same place to one another that the Sanskrit and the vernaculars do at present.’—‘ Jour. Bomb. Br. Roy. As. Soc.’, July, 1863, p. 41.]<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">13</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">14</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">15</a></sup> 46 INDIAN PALI ALPHABETS. [aRT. XVII. a still more obvious reason for the rounding off of angularities as the complex orthography of the Sanskrit gained head upon the simple letters of the local Pali." singularly well fitted for easy expression on tablets of Babylonian clay, and equall suited to rock inscriptions, while the written hand, executed only on a smoo surface, presented no difficulties to any series of curves or complicated lines, In addition to leather*® and other materials , the ancient Persians, we also learn, wrote upon Z%s&gt; (Birch-bark). The Indians, we know, adapted this substance to the same uses,” and possibly the Indian Vedas are indebted for their preservation to this very material; whether its employment was limited to the population whose dialects were expressed in the Arian character we have no means of saying, but in all probability, if the Northern Indian races knew of its use, the Magadhis would not have remained long deprived of it, or some suitable substitute; that they also wrote with ink is amply established by the discovery ‘of letters so written on the relic caskets at Sanchi.*’ Since the above was written, I have met with a most apposite illustration of the justice of my opening remark, in the shape of a Babylonian clay-tablet-—now in the British Museum—ot about 600 8.c., which is impressed with cuneiform characters on the one face, and inscribed with Phoenician letters on the other. The Babylonian character is not very perfect, but the Phonician has evidently been difficult to execute, in comparison to the simple lines of the associate inscription ; the curves of the letters, and the depth it was necessary to give the lines, to ensure permanence, have clearly puzzled the stile of the artist, whose knowledge of, and aptitude in, the formation of the letters, are otherwise sufficiently apparent. While adverting to these subjects, I would further draw attention to the double system of writing in use in ancient times, as exhibited in the concurrent record of spoils, etc., almost uniformly depicted in the Konyunjik marbles, where the one scribe uses a broad stile with a clay cylinder or book-tablet ; and the other appears to be writing with a more pointed instrument, on some pliable material.—See Layard, ii. 184, ‘Monuments of Nineveh,’ pl. 58; as well as Nos. 69 and 15® British Museum. To revert, however, to the Indian question, I may remark, in conclusion, that the tradition in Huen Thsang’s time, evidently went to the effect, that the early Buddhist scriptures of Kfsyapa’s council were written ‘sur des. feuilles de tdla almier),’ and that, in such form, (il) ‘les répandit dans. |’Inde entiére.’— ‘Histoire,’ p. 158. Albiruni, in speaking of his own experience in the eleventh century, notices the use of paper ( del), and the local employment, ‘dans le midi de I'Inde,’ of the leaves of the Téré (V5 533); to which he adds, ‘mais dans les provinces du centre et du nord de 1'Inde, on employe I'écorce intérieure d’un arbre appelé touz Cj 9 ). C'est avec l’écorce d’un arbre du méme genre qu’on recouvre les ares: celle-ci se nomme bhouj”’ (e3#)-— Reinaud Mémoire sur I’Inde,’ p. 3065. Farther references are given to ‘ Arrian,’ 1. viii., c. ix.; Foe-koue-ki,’ p. 392, etc.]<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">16</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">17</a></sup><sup id="fnref:p64-3"><a class="footnote-ref" href="#fn:p64-3">18</a></sup><sup id="fnref:p64-4"><a class="footnote-ref" href="#fn:p64-4">19</a></sup> ART. xviu.] INDIAN PALI ALPHABETS. 47</p>
+<p>This Sanskrit action upon the indigenous form need not be limited to the date at which we are now able to cite extant examples of the P4éli letters; and, as I have claimed for the latter an antiquity very inadequately represented by their use under Asoka, so I may assume an independent process of maturation under the influence of the former language, in written documents, which is not necessarily restricted in its point of departure to the date of the lapidary models of which that monarch has left us examples. Indeed, these very monuments, in their bearing upon each other, already exhibit the early phase of an irregular advance beyond the limitation of the normal letters, in the greater amount of compound consonants to be found in use in the Girnér edict, as contrasted with the Dhaulf transcript, and the still more simple records of the Eastern pillars, which, in point of time, are absolutely subsequent to the two former inscriptions. And this alone is sufficient to form a justifiable basis for a line of argument I have elsewhere adopted in replybeing able to determine the initial method of writing in India by the definition of the primary meaning of the words employed to describe the endorsement of the edicts of Asoka. Followmg out the Greek and Latin analogy of the derivation of the art of writing, implied in the ypdde, ‘to grave,’ and sertéo, ‘to scratch,’ he contrasts the inflections from the roots faq and f@@q, which occur in the opening passage of these inscriptions; the one signifying ‘to smear,’ and also ‘ to write;’ the other, he affirms, meaning primarily ‘to scratch into,’ and, secondarily, ‘to write.’ Any exclu- Bive induction, however, from these materials is denicd to us in the fact that the two words occur in absolute juxtaposition, and almost as if they were convertible terms; there can be no difficulty in admitting that the one root exists with almost a leading meaning for writing in the South (and in Bengal f@f); while in the north it has retained a nearly exclusive signification for smearing, plastering, etc. The f@*, on the other hand, whether its primary intention was to scratch into, or, more robably, to draw a line, holds its position to a much greater extent in the dialects of dia as the special indication of writing. However, these comparisons, incomplete and unsatisfactory as they must needs be, are complicated by a doubt as to the original derivation of the word /ipi. In the P&amp;li transcripts of Asoka’s edicts the orthophy is assured; but in the Kapur di Giri text, in spite of Professor Wilson’s most Setermined conversion of the initial letter, in the numerous instances in which it occurs, the word is palpably and uniformly dips (dipttam, dipikitam, etc.), which, as Mr. Norris has shewn, finds a counterpart in position and meaning in the Persian Cuneiform Inscription (‘Jour. Roy. As. Soc.’, vol. x., p. 247, 250, lines 48, 55 of Tablet); and in the Scythic version it appears as dips, with the same signification vol. xv., pp. 19, 24, 187). The legitimate Arian /tkAsta, occurs in one p as the co ndent of the Pali Mkhitdti (Girnfr, 1, 10); but usually the dip of the northern alphabet answers to the (skh of the south (iv. 11, v. 9). ing to those who follow too implicitly Prinsep’s first idea of the progress of writing, and who seem Disposed to admit of but one single element, as liable to affect the march of alphabetical development—that of time. To show how fallacious any notion of a necessarily progressive change would be, I may call attention to the very<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">20</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">21</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">22</a></sup> ant. xvu] INDIAN PALI ALPHABETS. . 49 be placed on a judgment which did not take this element into consideration, for he assigns, on the mere ground of forms of letters, a higher antiquity to the Gujarat copper-plates, than he does to the Gupta inscriptions; whereas, we now know, that the Guptas preceded the Vallabhis ! Had he confined himself to tracing the alphabetical advances made by these different sections of Indian races, instead of comparing two series of literal signs that had been thus far matured by different hands, he would have worked upon surer ground. To support my assertion, I would direct attention to the varieties of types of letters to be found on the nearly contemporaneous inscriptions of the Gupta dynasty. If we examine the Allah4b4d writing,! and contrast it with that on the Bhitari L&amp;t,? we discover considerable difference between the general configurations of the majority of the characters in each—varying from scarcely perceptible modifications to an absolute difference of form in others; for instance, the @, @, W, Y, and y are virtually the came characters in both inscriptions, but their outlines are by no means identical, while the signs W; a © and @ are, so to speak, different letters. To carry out the contrast, let us refer to the Bhilsa? inscription. Here again we find a general change in the aspect of the letters and most distinct modification or absolute divergence from the Allah4b4d type in the following characters—eqq, HY, @, W&gt; WY W&gt; a TT Y W q, and q.-</p>
+<p>V. As to the possible influence of the Semitic character of Northern India on the collateral Péli; I should reduce this to the very minimum under its direct Paleographic aspect," and should even prefer to advocate the converse proposition. There are here also some singular alphabetical coincidences which, however, had better be reserved for examination under the notes on the Arian character. A point which adds materially to the difficulty of instituting any useful comparisons in regard to this division of the subject is our ignorance of the date of the introduction of the Arian branch of the Semitic tree into the regions south of the Hindi Kush and its extension into the sub-Himalayan belt towards Hastinapir. For, as in the case of the Southern alphabet, ita<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">23</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">24</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">25</a></sup> 50 INDIAN PALI ALPHABETS. (ART. xvImI. earliest appearance, within our ken, is in the counterpart edict of Asoka at Kapur di Giri in the Pesh4wur valley. Two items, however, suggest themselves as important in the general inquiry. (1) The greater amount of pure Sanskrit the Kapur di Giri inscription’ carries in its text, as illustrating the descending course of that language’; and (2) the ultimate and not very long delayed extinction of all trace of the once extensively prevalent Arian character, and its supersession by the more exact and appropriate system of writing indigenous to the south ! ?<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">26</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">27</a></sup><sup id="fnref:p68-3"><a class="footnote-ref" href="#fn:p68-3">28</a></sup><sup id="fnref:p68-4"><a class="footnote-ref" href="#fn:p68-4">29</a></sup><sup id="fnref:p68-5"><a class="footnote-ref" href="#fn:p68-5">30</a></sup> ART. xvitt.] INDIAN PALI ALPHABETS. 51</p>
+<p>In this indeterminate state, I am content, for the present, to leave the general question of the progressive development of the writing of India proper; being convinced, that no uniform or absolute law can be enunciated applicable to the varied circumstances of the whole circle of the palwography of the 2, Telugu; 3, Canarese; 4, Malay&lam; 5, Tulu—{the remaining four are] entirely uncultivated, destitute of written characters, and comparatively little known— 6, Toda or Tudara; 7, Kota; 8, Gond or Goand ; 9, Khond or Kund, or, more properly, the Ku. The proportionable numbers of the several races by whom the languages and dialects mentioned above are spoken appear to be as follows</p>
+<p>1 SSESONSOSOHOHHSSCESOSEHEESECOHSOSCHEEOCOECS eeeeee@ 10,000,000</p>
+<p>@ on cccccceccusecccestecsesseceeuee ceccce 14,000,000</p>
+<p>3 esese @eeaee eeeaeenvse Gesove eGeoeaeeenseecess ';4 000 000 he ooeccnccecs s ccccecsutecsecseotee eeee 2,600,000 ( 22,150,000</p>
+<p>6 eseeaeces Seeseecoeecoaaooaesoseeeeone *eeeeee 160,000</p>
+<p>6 to 9 eeeuuece SoSHseveeosesesseesoevnagavees e 500,000</p>
+<p>‘Whilst I regard the grammatical structure and prevailing characteristics of the Dravidian idioms as ian, I claim for them a position in the Scythian Pp which is independent of its other members, as a distinct family or genus, or, at least, as a distinct subgenus of tongues. They belong not to the Turkish family, or to the Ugrian, or to the Mongolian, or to the Tungusian, . . . but to the group or class in which all these families are comprised. On the whole, the Drfvidian a guages may be regarded as most near. ied to the Finnish or Ugrian family, wi special affinities, as it appears, to the Ostiak.'—p: 46. ° y</p>
+<p>The conclusions arrived at with regard to the Northern Indian languages are summed up thus—‘ It is admitted that before the arrival of the Aryans, or Sanskrit ing colony of Brahmans, Kshatriyas, and Vaisyas, the greater part of Northern ndia was peopled by rude aboriginal tribes, called by Sanskrit writers Mléchchas, Dasyus, Nish etc.; and it is the received opinion that those aboriginal tribes were of Scythian, or, at least, of non-Aryan origin. On the irruption of the Aryans, it would naturally happen that the copious and expressive Sanskrit of the conquering race would almost overwhelm the vocabulary of the rude Scythian tongue which was ken by the aboriginal tribes. Nevertheless, as the grammatical structure of the Seythian tongues possesses peculiar stability and persistency ; and as the pre- Aryan who were probably more numerous than the Aryans, were not onl reduced to a dependent posi d tuall inoorpor ted only redu a ent position, and even , 1 most instances, incorpora in the Aryan community, the large Sanskrit addition which the Scythian vermaculars received would not necessarily alter their essential structure, or deprive them of the power of influencing and assimilating the speech of the conquering race. A i to this , the grammatical structure of the spoken idioms of Northern India was from the and always continued to be, in the main, Scythian; and the chan which took place when krit acquired the predominance, as the Aryans y extended their conquests and their colonies, was rather a change of vocab than of grammar,—a change not so much in the arrangement and vital spirit as in the matériel of the language. This hypothesis seems to have the merit of according better than any other with existing phenomena. Seeing that the Northern vernaculars with the words of the krit, a grammatical structure which in the main a to be Scythian, it seems more correct to represent those languages as having a ian basis, with a and almoet overwhelming Sanskrit addition, than as “The Gehan eh basis, with a small admixture of a Scythian element.’—&gt;p. 38. ‘The ian substratum of the North-Indian idioms presents a greater number of O2 INDIAN PALI ALPHABETS. (ART. XvumT. multifarious languages and nationalities embraced amid the indigenous or intrusive races, who in succession may have peopled portions of that land.</p>
+<p>I now insert the type Table of transitions of the Indian Alphabet referred to at page 41. This, like Prinsep’s lithographed synopsis, requires but little introductory notice, as it should be sufficiently explanatory in itself, but it may be necessary to mention, that I have modified some of the headings of the earlier alphabets, which I have felt bound to retain unaltered in the artist’s copy of Prinsep’s original fac-similes.*</p>
+<p>The derivations of the six leading or epochal series of the general table may ordinarily be gathered from the notices and translations of the original texts of each, inserted in various parts of this publication.’</p>
+<p>The so-entitled Nerbudda character is taken from a set of copper-plate grants, of uncertain date, found at Seonf{ in the Saugor and Nerbudda territories;* and the Kistna alphabet,<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">31</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">32</a></sup><sup id="fnref:p70-3"><a class="footnote-ref" href="#fn:p70-3">33</a></sup><sup id="fnref:p70-4"><a class="footnote-ref" href="#fn:p70-4">34</a></sup> ART. xvut] INDIAN PALI ALPHABETS. 03 which follows, was obtained from inscriptions at Amarévati in Berar.! For the more modern alphabets, which are arranged irrespective of their relative antiquity, I have had to rely upon such<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">35</a></sup> 54 INDIAN PALI ALPHABETS. [ant xvi, type as chanced to be available, amid which may be found some isolated forms that might stand but indifferently the test of local</p>
+<p>ART. X1x ] ay)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0055.jpg" alt="Page 55 of the scan: a picture, a plate or a page with little text." loading="lazy" width="861" height="1400">
+<figcaption><strong>Scan page 55.</strong> Page 55 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="861" height="1400">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 49–72 of the <a href="https://archive.org/details/essaysonindiana02pringoog">original scan</a>.</em></p>
+<p>[I am not at all certain, however, that the Arian alphabet did not contribute the letter , the equivalent of @ in its own series, to serve in the S&amp;h inscription as W- The original character has, to my perception, more of mechanical coincidence with the general tendency of the Arian formation of letters, than of homogeneity with the alphabet of the South; and it is curious to observe how soon the perpendicular centre stroke of the original became horizontal under local treatment. The proper Indian b = W, on the contrary, seems to have been of indigenous adaptation. ]</p>
+<div class="language-text highlight"><pre><span></span><code>VoL I.
+</code></pre></div>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p50-1">
+<p>This it is not difficult to accomplish: ex. gr. in the western tablet of the Feroz lat, sdsantan niyhipayitd ddnamdahanti, may be Sanskritized as follows: warstaferear afaart art state, ‘expelling the murderer (from the town or community) they shall give him an alms.’ And in the edict regarding animals,— ta se sajive nojhdpayitaviye—‘such while life remains shall not be abandoned,’</p>
+<p>; and, in the last tablet, for dhamma niyame nijhayitd bhuye, read farser ete ‘ the rules of dharma shall be invincible.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>[Skt.] Jour. As. Soc., Beng.’, vol. vi., p. 219 (March, 1837),&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Ueber den Semitischen Ursprung des indischen Alphabetes.—&lt;‘ Zeitschrift,’ 1856, p. 389.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>[ M. Barthélmy St. Hilaire, in a review (‘ Journal des Savants,’ January, 1857), of the valuable work of M. E. Renan, on the Semitic Languages (Faris, 1855), enters into an examination of the relative claims to priority of the Indian and Phoenician alphabets. His remarks on the remote antiquity and independent and spotitaneous elaboration of the Indian alphabet are sound, but the general argument is marred by a want of due discrimination between the Pali and Sanskrit influences, and is deficient in all reference to the co-existent Semitic system of writing of the northern provinces. Though I do not concur in any conclusion that one alphabet must necessarily have been derived from the other, I append M. St. Hilaire’s opinion on the question as it stands between the two :—‘‘ Je ne vois pas qu’il rep a la raison que le systéme le plus parfait de l’alphabet soit aussi le plus ancien. L’alphabet sémitique n’cst pas</p>
+<p>isément plus simple, quoique moitié plus court; il est, &amp; vrai dire, moins complet. Pour ma Je com rends mioux les Sémites recevant de troisiéme ou</p>
+<p>ime main l’alphabet indien, et l’adaptant a leur usage, en le réduisant de moitié et en le mutilant, que je ne comprends les Indiens recevant cet alphabet informe et confus et le portant &amp; la perfection que nous savons.’—p, 62.]&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Major Cunningham speaks of ‘ the extremely rare use of compound letters’ in the Buddhist legends engraved on the Bhilsa Topes. He remarks, ‘only three instances occur throughout all these inscriptions; and they are certainly exceptions to the common practice of Asoka’s age, which adhered to the simplest P&amp;li forms.’ —&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Bhilsa Topes,’ p. 268.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>[I have elsewhere noticed certain evidences bearing on this question, which I may append in further illustration of my present gument]: ‘I imagine’it must be conceded, whether on the indications afforded by inscriptions, coins, or Buddhist relics, that the ancient Pali or Magadhi alphabet had once a very extended currency, and likewise that for a lengthened period it retained its separate identity. It occurs in Asoka’s edicts at Dihli,* Allah4bad, Matia, Bakra, Dhaul{, and Girnar; its appearance in these several [Skt.] would, prima facte, imply, either that it was intelligible to the people at large throughout the circle embraced within these geographical boundaries, or that it was the recognized sacred alphabet of Buddhism opposed entirely to the latter supposition is the departure from its use in the Kapur di Giri text of the edict itself, and the modification the language is seen to have been subjected to in some of the P&amp;lf transcripts, to meet apparently the local dialects of each site.’ [I do not imply from this that the edicts were ordinarily designed to be within reach of the vision of the people, as was the case with the Greek tables, even if it was expected that the literary cultivation of the population at large was sufficient to create many readers.] ‘On coins, the characters can scarcely be thought to hold any religious signification, but the available medallic testimony contributes largely to the inference that these characters formed the ordinary medium of record in the majority of the states included within the limits above adverted to. In this alphabet exclusively are expressed the legends of numerous series of coins of purely local type, its characters are found associated on the one part with the Greck of Agathocles and Pantaleon,‘ and its phonetic signs are con- Joined with counterpart Arian legends on certain classes of the Behat coins.» The Bud-&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-4">
+<p>Of the two stone pillars at Dihli, one was moved down from near Khizr&amp;b4d, at the foot of the Himalayas—the other was taken from Mirat—‘ Jour. Arch. Soc. Delhi,’ p. 70, 1860 [vol. i., p. 324.]&#160;<a class="footnote-backref" href="#fnref:p62-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-5">
+<p>Other inscriptions in this character occur at-—-1. Sanchi—‘ Jour. As. Soc. Beng.’, vol. vi., pl. xxvii., p. 461, and vol. vii. pl. lxxiii., p. 562; 2. Gya—Caves, ‘Jour. As. Soc. ng. vol, vi., pl. xxxv., Nos. 2 and 3, p. 676; these are of the h of Dasaratha, who followed Suyasa, the immediate successor of Asoka! 3. Katak— Udayagiri Caves, ‘Jour. As. Soc. Beng.’, vol. vi., pl. liv., p. 1072; 4. Katak—Khandagiri k, ‘Jour. As. Soc. Beng.’, vol. vi., pl. lviii., p. 1080. And we may now add a buat slightly modified form of writing as discovered in the Mehentélé inscription in Ceylon. ‘Jour. Roy. As. Soo.’, vol. xui., p. 175.&#160;<a class="footnote-backref" href="#fnref:p62-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-6">
+<p>‘Jour. As. Soc., Beng.’, vol. iv., pl. x. and xxxv., and vol. vii., pl. lx. and lxi.&#160;<a class="footnote-backref" href="#fnref:p62-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-7">
+<p>‘Jour. As. Soc., Beng.’, vol. v., pl. xxxv., p. 8 and 9; ‘Ariana Antiqua,’ pl. vi., pp. 7, 8, 9, and 11.&#160;<a class="footnote-backref" href="#fnref:p62-7" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-8">
+<p>‘Jour. As. Soc., Bong.’, vol. vii., pl. xxxii, fi. 203.1&#160;<a class="footnote-backref" href="#fnref:p62-8" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>[In my last paper on this subject I remarked, ‘ We have evidence, in sufficient abundance, to prove that the eastern nations often availed themselves of a cursive hand, in common with the more formal character reserved for inscriptions. These would each be naturally affected, in the ultimate determination of forms—by the material which had to receive the writing.</p>
+<p>‘Thus, the straight wedge-shaped elements of the cuneiform alphabet* were -&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>“Jour. Roy. As. Soc.’, vol. xiii., p. 108; ‘ Bhilsa Topes,’ p. 299, etc.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>Layard, ‘ Discoveries,’ etc., 346 and 601, etc., ‘Jour. Bomb. As. Soc.*, vol. xvi. p- 218.&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>(Dr. Weber has instituted certain philological comparisons, in the hope of</p>
+<p>a Assyria—P. H. Gosse, London, 18382, p. 646.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>Hamzw Ispahini ged! 2,5 CoS, p. 961, and xxv. ‘Libri inventi sunt, in quibus deposite erant varia eorum discipline, omnes lingua Persica antiqua scripti in cortice tiz.’—See also ‘ Ayin-i Akbari,’ vol. ii., 126.&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-3">
+<p>Masson in A. A. p. 60 and 84. See also fig. 11, pl. iii. Zdid. Masson continues his remarks on substances used to receive writing: ‘In one or two instances I have met with inscriptions ; one scratched with a stylet, or sharp-pointed implement around a steatite vase, extracted from a Tope at Darunta; another written in ink, around an earthen vessel, found in a Tope at Hidda; and a third dotted on a brass vessel.’—See also ‘Reinaud Memoire sur l’Inde,’ p. 306.&#160;<a class="footnote-backref" href="#fnref:p64-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-4">
+<p>‘Jour. Roy. As. Soc.’, vol. xiii, p. 110; ‘Bhilsa Topes,’ 299; ‘Jour. As. Soc. Beng.’, vol. xxiv., p. 394.&#160;<a class="footnote-backref" href="#fnref:p64-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>slight modification that is seen to have taken place in the local alphabets of Gujarat, etc., during several centuries; and I would inquire, if this argument is to hold good, how much of difference ought we to be able to detect between the alphabet of the Vallabhi copper-plates, which they would date in the sixth century a.p.,! and the style of writing in use in the Western Caves, which is almost identical with the characters in prevalent use among the Buddhists in the 8rd century B.c. And yet, a reference to the facsimiles in pl. xxxvii. will demonstrate how essentially limited the alterations effected by this lapse of ages really were! Prinsep, as we have seen, was prepared — with his usual fairness—to concede that there were other causes likely to influence these alphabetical mutations, though his original idea had clearly been to assign all impulse in this direction to the effect of time. Had he lived to perfect his theory, I doubt not that he would have accepted other agencies as playing an important part in the results to be accounted for: prominent among these would, I think, have to be placed, the advance or retardation due to nationality or other local influences; otherwise it would be difficult indeed to account for the various separate alphabets that we find in all their independent diversity at a later period of Indian rogress.? . Prinsep’s own impression, above reprinted, will display how little reliance could&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>[Skt.] Topes,’ p. 149.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>As my readers may be glad to learn what Albiruni says on the state of the distributive varieties of writing current in his day, I append M. Reinaud’s version of the entire passage :—‘ On compte plusieurs écritures dans [Skt.] La plus répandue est celle qui porte le nom de siddha-matraca (55 Le ow) ou substance parfaite; elle est usitée dans le Cachemire et 4 Benarés, qui sont maintenant les deux principaux foyers scientifiques du pays. Ou se sert également de cette écriture dans le Madhya- Dega, appelé aussi du nom d’Aryavartta. Dans le Malva, on fait usage d’une écriture appelée nagara ( os ) : celle-ci est disposée de la méme maniére que la premiére; mais les formes en sont différentes. Une troisiéme écriture, nomée arddha-nagary (Ve s G 1), cest-a-dire &amp; moitié nagari, et qui participe des deux premiéres, est usitée dans le Bhatia (403g) et dans une partie du Sind. Parmi les autres écritures, on peut citer le malciry (LD! usité dans Malcascheva ( pte) au midi du Sind, prds de la céte; le besandiba (Xu), employé &amp; Bahmanava, ville appelée aussi Mansoura; le karnata (oS), usité dans le Karnate, pays qui donne naissance aux personnes appelées, dans les armées, du nom de Kannara (3S )3 Yandri, employé dans ]’ Andra-Deca ou pays d’ Andra (( 4) pl) - le dravidi, usité dans le Dravida ou Dravira; le lari, dans le Lar-Decga ou pays de Lar; le gaura (&lt;3), dans le Purab-Dega (_j4)) 9) ou région orientale (le Bengale); et le bikchaka (SiS) ) dans le Oudan-Pourahandka [Skt.] Lad yai0yl), La dernidre écriture est celle dont se servent les bouddhists (d-S)"—M. Reinaud, ‘Mémoire sur 'Inde,’ p. 298.&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>‘Jour, As. Soc. Beng.,’ vol. vi., p. 969.—See Translation, vol. i., p. 283.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>‘Jour. As. Soc. Beng.,’ vol. vi., p. 1.—English Version, vol. i., p. 240.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>‘Jour. As. Soc. Beng.,’ vol. vi., p. 455.—Noticed at p. 245.&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>[ ‘Jour. Roy. As. Soc.,’ vol. xii., p. 236.]&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>[ Prinsep had already noticed this fact in connexion with other data then at his command—‘ The vernacular language of India at that period, then, varied in different rovinces ;—-it approached more to the Sanskrit in the N.W.,’ etc.—vol. vii., p. 280. e@ possession of several letters requisite for the due definition of Sanskrit orthography, but unneeded in P&amp;lf writing, is also important. ]</p>
+<p>I have usually avoided complicating the simple Paleographic inquiry—on which alone my data entitle me to speak—with any reference to the important light philology must be expected to throw upon the general questions I depart from my rule in this instance, in citing the original and highly valuable remarks of the author of the ‘ Drfvidian Grammar, * regardin the existing state and probable early course of certain Indian languages. Mr. Caldwell’s position may be stated in his own words :-— ‘That the Drf&amp;vidian languages are to be affiliated, not with the Indo-European, but with the Scythian ou of tongues ; and that the Scythian family to which they appear to be most closely allied is the Finnish or Ugrian.’» [The scope of the term f&amp;vidian is defined by the author as follows:] ‘The idioms which are included in this work under the general term ‘ Dr&amp;vidian’ constitute the vernacular speech of the great majority of the inhabitants of Southern India. With the exception of Orissa and those districts of Western India, and the Dekhan, in which the Gujarfthi and the Marfthi are spoken, the whole of the peninsular portion of India, from the Vindhya mountains and the river Nerbudda (Narmad4) to Cape Cormorin, is peopled, and from the earliest period appears to have been peopled, by different branches of one and the same race, speaking different dialects of one and the same lang the</p>
+<p>to which the term ‘ Drfvidian’ is here applied ; and scattered offshoots from the same stem may be traced still further north as far as the Rajmahal hills, and even as far as the mountain fastnesses of Beluchistan. The Gujar&amp;that, the Mar&amp;thi (with its offshoot the Konkan{), and the Uriya, or the language of Orissa, idioms which are derived in the main from the decomposition of the Sanskrit, form the vernacular speech of the Hindi population within their respective limits: besides which, and besides the Dr&amp;vidian languages, various idioms which cannot be termed indigenous or vernacular are spoken or occasionally used by particular classes resident in Peninsular India” . . ...</p>
+<p>‘The idioms which I designate as ‘ Dr&amp;vidian’ are nine in number, exclusive of the Rajmahal, the Uréon, and the Brahui.: They are as follows: 1, Tamil;&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-3">
+<p>‘A comparative Grammar of the Dr&amp;vidian or South Indian Family of Languages, by the Rev. R. Caldwell, B.A. London, Harrison, 1856.’ Soe of. also Norris’ Scythian text of the inscriptions at Behistun.—‘ Jour. Roy. As.&#160;<a class="footnote-backref" href="#fnref:p68-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-4">
+<p>Vol. Xv.&#160;<a class="footnote-backref" href="#fnref:p68-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-5">
+<p>The discovery of this Dr&amp;vidian element in a language spoken beyond the Indus oves that the Dr&amp;vidians, like the Aryans, the Greco-Scythians, and the Turco ongolians, entered India by the North- Western route.—p. 23. ints of agreement with the Oriental Turkish, or with that Scythian tongue or Famail ly of tongues of which the new Persian has been modified, than with any of the Dr&amp;vidian languages.’—p. 39..&#160;<a class="footnote-backref" href="#fnref:p68-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>[ As the accompanying Table of Alphabets has lately appeared, under a slightly varied form, in the work of another author, it is nec or me to explain how it comes to be inserted in this place without the usual acknowledgment, My Publisher, in making his preparations for the present reprint, imported, at my request, from Germany, such of the Sanskrit types, based upon Prinsep’s originals, as were deemed requisite for the illustration of the Paleeographic history of Indian writing. As some ifficulties presented themselves, on the arrival of this foreign type, in regard to its justification and assimilation with our own, it was determined to set up the entire table before it was required in the order of the consecutive articles, This was done, and the first rough proof had been submitted to me, when Mr. Austin’s managing superintendent intimated that if I had no objection he intended to lend the table for publication in Mr. Monier Williams’ 8 it Grammar. I of course assented willingly to this arrangement, merely stipulating, in the most distinct manner, for the due acknowledgment of the derivation. I heard nothing further on the subject till the work in question appeared, under the auspices of the Oxford University Press, when I naturally looked for the expected recognition of the use of my materials. However, to my surprise, I could discover no notice whatever of obligations to my publisher or myself. Upon making inquiries, I discovered that there had been some misapprehension as to the terms under which these materials had been permitted to be used; and Mr. Williams assures me that he was not in any wa made aware of my interest or concern in the synopsis, and therefore necessarily failed to acknowledge the merely secondary title I claim in its reproduction. ]&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>(No. 1, vol. ii. p. 8, ef seg. of this publication; No. 2, ‘Jour. As. Soc. Beng.,’ vol. vi., p. 1042; see also Stevenson, ‘ Bombay Journal,’ Yaly, 1858, and January, 1864 ; No. 3, Art. xix. infrd; No. 4, vol. i., p. 283; No. 5, vol. i, p. 262; No. 6, vol, i, p. 821.]&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-3">
+<p>[See p. 726 ‘Jour. As. Soc. Beng.’ vol. v. (1836), and also Prof. Wilson on&#160;<a class="footnote-backref" href="#fnref:p70-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-4">
+<p>Chattisgarh Inscriptions,’ ‘ Asiatic Researches, vol. xv., p. 507.]&#160;<a class="footnote-backref" href="#fnref:p70-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>[Prinsep explains the source from whence he derived the materials for this alphabet in the following remarks :}—‘ In the library of the Asiatic Society are ten manuscript volumes of drawings of sculpture, i architecture, and inscriptions, formin part of the celebrated collection of the late Colonel Mackenzie. The greater portion of these are as yet unknown and undescribed. None of the series, as far as we can ascertain, have been published, nor are we aware of any attempt having been made to decipher the inscriptions. Itis greatly to be wished that the whole of these interesting documents could be di in some convenient arrangement and made accessible to the learned world, cially now that the invention of lithography offers a cheap and expeditions means of effecting such an object. We were in hopes of combining their publication in the form of a volume or two of plates, with the digest of the Mackenzie manuscripts, which, at the recommendation of the Society, the Government has latel entrusted to the Rev. W. Taylor at Madras, the author of ‘ Oriental Historica Manuscripts.’ As a specimen of the contents of these curious volumes, Captain</p>
+<p>I has kindly favored me with the two litho aphs numbered as pls. x. and xi., vol. vi., ‘Jour. As. Soc. Beng.’ He has selected the two longest inscriptions from the volume, No. 18, entitled ‘ Antiquities at Amarfvati,’ a town in the Berfr province, situated on the Kistna river to the west of N&amp;gpur.</p>
+<p>‘The majorit of the sculptures of Amarfvatf seem to belong toa ificent dehgopa, or Buddhist shrine; but there is an admixture towards the end of the volume of objects of the linga worship. An accurate map of the town is prefixed, whence it appears that the ruined dehgopa, whence the relics are taken, was on a mound of 150 feet diameter, now converted into a tank. It is called Dipaldinna (translated by Colonel Mackenzie ‘the mound of lights’), which so resembles the name of a similar place of Buddhist celebrity in Ceylon (Dambadinna), that we imagi on seeing the inscription from the east side of the gateway, some mistake must have been committed; for on comparing the characters with pl. xxviii. of the ‘Jour. As. Soc. Beng.’, vol. v., p. 554, their perfect identity with the Ceylonese type of old Nf&amp;gari was manifest: indeed the three initial letters appear to form the same word ‘sugske’ .... and the same combination there recognined as ‘ Mahdrdja’.... drew Captain Cunningham’s attention while copying the penultimate line of the present inscription.</p>
+<p>‘The second inscription, occupying the two sides of pl. xi., ‘Jour. As. Soc. Beng.,’ vol. vi. [the Kistna alphabet], is altogether of a different class, although the book states it to have been procured from the same town, Amarfvati.</p>
+<p>‘The character has much resemblance to that of some of the cave inscriptions at MahSbalipur and other places to the westward; the essential portion of each letter also assimilates very closely to the alphabets of the Chattisgarh and Seonf inscriptions, and this has served as the ey by which I have effected the transcription of the whole.</p>
+<p>‘It is worthy of remark, that in this alphabet, which we may aptly denominate the Andhra character, from its locality, may be traced the ual transition from the more simple Devanfgarf of Northern India (No. 2 of Abad, Gaya and Gujarat) to the complicated or florid writing of the Southern Peninsula. On comparing it with the Hala Kanara, or ancient ‘Karnatic, the letters n, t, y, r, J, kh, th, dh, bh, which may be regarded in some degree as test letters, because they have undergone more variation than others in the modern writing of different provinces, are nearly identical. There is also an incipient loop in the lower line of man of the letters which becomes afterwards more developed in the west and south. The Telinga or Telugu character is one step further removed, but it springs directly from the Hala Kanara, and retains many of the Andhra letters still unchanged, particularly the dh and th. In the accompanying plate (‘ Jour. As. Soc. Beng.,’ vol. vi. pl. xii) we have thought it worth while to exhibit these resemblances, and point out the peculiarities noted, that no means may be neglected of facilitating the examination of other inscriptions that may link on naturally at either end of this fragment of the chain of our Indian palwography.’&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-early-bhilsa-alphabet.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE EARLY BHILSA ALPHABET">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE EARLY BHILSA ALPHABET
+</div>
+</div>
+</a>
+<a href="examination-of-the-sah-inscription-from-girnar-in-gujarat.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. EXAMINATION OF THE SAH INSCRIPTION FROM GIRNAR IN GUJARAT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

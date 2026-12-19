@@ -1,0 +1,886 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-in-gov-ignca-22444-text/introduction.html">
+<link rel="prev" href="bibliography-2.html">
+<link rel="next" href="catalogue.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Catalogue of the Archaeological Museum at Mathura (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="catalogue-of-the-archaeological-museum-mathura.html" class="md-nav__link">
+<span class="md-ellipsis">
+CATALOGUE OF THE ARCHAEOLOGICAL MUSEUM MATHURA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="catalogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CATALOGUE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-jina-and-tirthankara-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. B. JINA AND TIRTHANKARA IMAGES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-yaksha-and-naga-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. C. YAKSHA AND NAGA IMAGES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-images-of-brahmanical-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. D. IMAGES OF BRAHMANICAL DEITIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-miscellaneous-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. E.—MISCELLANEOUS IMAGES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="f-female-images.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. F.—FEMALE IMAGES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="g-miscellaneous-fragmentary-figures.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. G.—MISCELLANEOUS FRAGMENTARY FIGURES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hi-basreliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. H—I.—BAS—RELIEFS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-decorative-bas-reliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. I. Decorative Bas-RELIEFS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jp-and-rsarchitectural-sculptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. J—P AND R—S—ARCHITECTURAL SCULPTURES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="k-railing-coping-stones.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. K.—RAILING COPING-STONES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="l-railing-cross-bars.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. L.—RAILING CROSS-BARS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="m-torana-traves-and-brackets.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. M.—TORANA TRAVES AND BRACKETS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="n-stupas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. N.—STUPAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="o-lion-figures.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. O.—LION FIGURES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="p-miscellaneous-architectural-sculptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. P.—Miscellaneous Architectural Sculptures.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="q-inscribed-slabs-and-tablets.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Q. Inscribed Slabs and Tablets.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="r-brahmanical-architectural-sculptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. R. BRAHMANICAL ARCHITECTURAL SCULPTURES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="s-mughal-architectural-remains.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. S. MUGHAL ARCHITECTURAL REMAINS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="t-terra-cottas-and-miscellaneous-antiquities.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. T.—TERRA-COTTAS AND MISCELLANEOUS ANTIQUITIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="u-sculptures-excavated-from-the-sitehr-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. U. SCULPTURES EXCAVATED FROM THE SITEHR AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-ancient-brasswork.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. V. ANCIENT BRASSWORK.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="w-miscellaneous-objects.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. W.—MISCELLANEOUS OBJECTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mediaeval-and-later-inscriptions.html" class="md-nav__link">
+<span class="md-ellipsis">
+MEDIAEVAL AND LATER INSCRIPTIONS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION.<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION.<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I.—The Mathura Museum. The history of the building in which the Mathura collection of sculptures is preserved, is given by Mr. Growse* in the following passage ¢ “It was commenced by Mr. Thornhill, the Magistrate and Collector of the district, who raised the money for the purpose by public subscription, intending to make of it a rest-hovse for the reception of native gentlemen of rank, whenever they had occasioa to visit head quarters. Though close to the Courts, which would be a convenience, it is too far from the bazar to suit native tastes, and eyen if it had been completed according to the original design, itis not probable that it would ever have been occupied. After an expenditure of Rs. 30,000,} the work was interrupted by the Mutiny. When order had been restored, the new Collector, Mr, Best, with a perversity by no means uncommon in the records of Indian local administration, set himself at once, not to complete, but to mutilate, his predecessor’s handiwork, It was intended that-the building should stand in extensive grounds of its own, where it would certainly have had avery pleasing architectural effect ; but instead of this the high road was brought immediately in front of it, so as to cut it off entirely from the new public garden ; the offices of the Tehsildar were built on one side, and on the other was run up, at &amp; most awkward angle, a high masonry wall ; a rough thatched roof was thrown over its centre court; doorways were introduced in different places, where they were not wanted and only served as disfigurements and the unfortunate building was then nick-named ‘ Thornhill’s Folly’ and abandoned to utter neglect,”</p>
+<p>‘Jt remained thus till 1874, when the idea of converting it into a Museum received the support of Sir John Strachey, who sanctioned from provincial funds a grant-in-aid of Rs. 3,500.”</p>
+<p>“The first step taken was to raise the centre court by the addition of a clerestory, with windows of reticulated stone tracery, and to cover it with a stone vault, in which (so far as constructional peculiarities are<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup> concerned), 1 reproduced the roof of the now ruined temple of Harideva at Gobardhan. The cost amounted to Rs. 5,336. A porch was afterwards added at a further outlay of Rs. 8,494; but for this 1 am not responsible. It is a beantiful design, well executed, and so fur it reflects great credit on Yiisuf, the Municipal architect; but it is too delicate for an exterior fagade on the side of a dusty road. Something plainer would have answered the purpose as well, besides having a more harmonione effect; and money would then have been available for the completion of the doors and windows, without which the building ean scarcely be used, and for which there is now no provision, nor likely to be.’</p>
+<p>“Though the cost of the building has been so very considerable, nearly Rs, 44,000, it is only of small dimensions; but the whole wall surface in the central court is a mags of geometric and flowered decorations of tle most artistic character. The bands of natural folinge, a feature introduced by Mr. Thorabill’s own fancy, are very boldly cut and in themselves decidedly handsome, but they are not altogether in accord with the conventional designs of native style by which they are surrounded,”</p>
+<p>“The following Urdi inscription is worked into the cornice of the central hall??:—</p>
+<p>‘The State having thought good to promote the ease of its subjects, gave intimation to the Magistrate and Collector; who. then, by tle co-operation of the chief men of Mathura, had this house for travellers built, with the choicest carved work *,</p>
+<p>Its doors and walls are polished like a mirror; in its sculpture every kind of flower-bed appears in view; its width and height were assigned in harmonious proportion;</p>
+<p>from top to bottom it is well shaped and well balanced. It may very properly be compared to the dome of A frasydb, or it may justly be styled the palace of an emperor. One who saw its magnificence (or the poet Shaukat-on seeing it) composed this t@rikh: So elegant a reat-house makes even the flower garden envious.</p>
+<p>“As the building afforded such very_scant acdomimédation, I proposed to make it nota general, but simply an architectural and antiquarian museum, arranging in it, in chronological series, speciméns of all the different styles that have prevailed in the neighbourhood, from the reign. of the Indo-Seythian Kanishka, in the century immediately before. Christ, down to the Victorian period, which would be illustrated in perfection by the building itself.” ‘</p>
+<p>A vernucular record of Accounts in the Municipal Office shows that in the year 1875 Mr. Vigram, the then Magistrate and Collector of Mathura, received from the Raises and Zamindars of the Mathura district a sum of Rs, 6,096 in the shape of subscriptions; and the money so. raised was spent on the completion of the building. The work was done under the management of the Superintendent of the Mathuri Manicipality and was finished in the year 1878. It appears, however, that in reality the whole work was not completed until 1851. For Mr. Growse notes the following in the introduction to the second edition of his *Mathuri” which is dated Bulandshahr, June 29, 1880. “The Museum has again been taken in hand, and in the course of a year or so will, I trust, be ready for use. Noticing in one of my recent visits to Mathura that the collection of antiquities which I had left behind me was utterly uncared for, and that some of the valuable inscriptions had disappeared, though it is possible General Cunningham may have taken them, I represented the matter to the loval Government, and was thereupon allowed to submit plans for the completion of the building which have been accepted and are now being carried ont.” It seems, therefore, that 1851 is the year in which the Museum was opened to the public. In March 1882, when Cunningham visited Mathura for the last time, he found the Maseai established.</p>
+<p>From Municipal records I have been able to gather only the following additional information: “In the year 1889,” it is said,* “on the report of the Tehsildar of Muttra, the Municipal Boord appointed a farrdsh on Rs. 3a month to look after the building and keep the rooms and the images in the Museum clean and in proper order. It was from this time éhat the Museum building came under the control and supervision of the Municipal Board. All the expenditure incurred on repaira &amp;ec. to the building sioce that year has been borne by the Municipality.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup></p>
+<p>Cia) Tn 1900 it was decided by the Local Government * that the senlptures contained in the Museum also should be formally made over to the Mathuri Municipal Board “on condition that they are properly looked after2? It was also stipulated that “a list of the relics should be kept in the building and a copy recorded in the Collector's Office.” It is much to be regretted that the necessity for such a list was only recognised at a time when the find-place of most of the sculptures could no longer be ascertained. Tet us hope that in the future all new acquisitions will be registered and that an exact record will be kept of the circumstances of each find. Up to 1908 there wa no officer specially appointed to look after the Mathura Museum, The whole personnel consisted of the above-mentioned farrash on Rs. 3 a month, whose appointment apparently led to the building having come under the control of the Municipal Board.</p>
+<p>In January, 1908, the Museum was visited by Sir John and Lady Hewett. In the same month, previous to the Lieutenant-Govyernor’s visit, Lieutenant-Colonel W. Vost, I.M.S., had consented to act as an Honorary Curator of the Museum for the period he will be stationed at Mathura, and Pandit Radha Krishna had declared himself willing to devote his energies to the Museum in the honorary capacity of Assistant Curator. This double appointment has proved of the greatest benefit, and there is every reason to hope that in future district officers will take a more active interest in the antiquarian tressures entrusted to their care. The value of the sculptures in the Museum has not always been fully recognised even by Government officials, as appears from the following marginal notes which I fuund on an official letter dating back to the time when the question of their ownership had been raised. Query: “To whom do the relics lelong? If they were sold, who would take the proceeds?” Reply: “The relics were collected by Mr. Growse and Dr. Fahrer by digging a tila in the city. They belong to Government, I think, and no one would bay them as they are mostly broken.”</p>
+<p>What I have been able to gather from previous publications regarding the origin of the sen] ptures, I wish to discuss in a following section dealing with the archaeological explorations carried on at Mathura, Here it will suffice to cay that the bulk of the original collection consisis of sculptures<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">3</a></sup> and inscriptions excavated by Mr. Growse from different mounds round the city. Several of them are described by him in the various papers which he devoted to the antiquities of Mathuri. I am not aware that any of the sculptures excavated by Dr. Fibrer from the Kankali Tila have been placed in the Museum. All his acquisitions have gone to Lucknow.</p>
+<p>It would seem that since the days of Mr. Growse, the collection remained stationery, Of late years I have been able to add to it four Mathura sculptures and inscriptions which Cunningham had placed in the Lahore Museum, the female statue of the Saptarshi Tila and three inscribed Jaina sculptares which I found ia the Delhi Museum and which likewise originate from Mathuri. In December, 1907, a collection of nearly a hundred Mathura soulptures, which for many years had been lying in the Public Library at Allahabad, were, at my request, returned to the place of their origin. They belong to the sou! ptures excavated in 1860 from the Jamilpur (or Jail) mound.*</p>
+<p>It is hoped that, in the course of time, other sculptures also which originate from those early excavations and haye become scattered will be returned. The Mathara sculptures which are preserved in the Calcutta and Lucknow Museums, it will be advisable to leave where they are, except in case a piece can be shown to belong to a monument of which other portions are in the Mathura Museum, ‘This, for instance, would apply to the Bhitésar railing pillars. ‘The bulk of sculptures in the Lucknow Museum are from one site, namely, the Kankali Tilé; and there is, therefore, less reason for returning them to Mathura. But the cage ‘; different with the sculptures which reached Lucknow vid Agra and Allahabad and which, like the Allahabad collection, are the produce of the excavation of the Jamalpar eile.</p>
+<p>At present, however, the limited space available in the Mathura Museum, does not allow of any considerable increase of the exhibits. We ean only hope that the principle will be adopted and adhered to, that all sculptures acquired in future will be kept in the local Museum. If systematic excavations at Mathura are ever resumed and prove fruitful in their results, the question of extending the present building will have to be considered. Recently, I have made certain proposals for the improvement of the Museum building, which are intended to remedy the want of light and render it more snitable for its present purpose. OF late i i i ly extended by purchases<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">4</a></sup> years ii has been the policy of the Government to establish local Museums in important archaeological centres, such as Sirnith, Delhi and Peshawar. For the study of Indian archaeology such Museums are eminently useful, as their contents can be studied in connection with the topography of the find-places ; and in the eyes of the general public, the vicinity of their place of origin will lend the sculptures an additional interest. The existence of a local Museum, moreover, minimises the risk of occasional finds being lost, and of valuable antiquities becoming damaged in transit. Finally a local museum commends itself to the practical mind on account of the saving of money and labour it involyes. The sums spent in past years on the removal of large numbers of bulky stones from Mathura to Agra, Lucknow, Allahibid and Caleutta would have been better used for the benefit of the local collection.</p>
+<p>I]. Explorations,</p>
+<p>The first discovery of sculptures recorded at Mathura was that of the so-called Silenns* now preserved in the Indian Museum at Caleutta, It was acquired by Colonel L. R. Stacy and presented by him to the Asiatic Society of Bengal. The same officer presented to the Society a railing pillart which likewise has reached the Calentta Museum. It has on one side a female figure standing on the back ef a dwarf and holding in her right hand a small wicker cage, the bird from which is perched on her left shoulder, On the reverse are three panels with scenes which, according to Cunningham, refer to the miracle of Rajagriha—Buddha subduing the elephant Nalagiri let loose against him by his malicious cousin Devadatia, This pillar must have belonged to the same railing as the two in the Mathuri Museum (nos. J, 4 and J, 5). In January, 1853, General Sir A, Cunningham noticed some capitals and pillars in the Katri enclosure. The first sculpture obtained by him on this site was a fragment of a railing pillar with part of a female figure standing under a tree, which he erroneously identified with Miya standing under the sal tree. At the same time he discovered a fragmentary _ inscription containing the genealogy of the Gupta Emperors down to Samudragupta, and which may be assigned to the reign of Chandracal gupta IL (c. A. D, 400). Both these objects were first deposited in the Lahore Museum, but have, at my request, been returned to Mathura</p>
+<p>*J. 4. §. B. Vol. V (1886) p. 507 ff. (plate). Anderson, Cafafoyue. Part 1, p. 169 ff. no, M, 1. Burgess, decient Monuments, plates 60-61.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">5</a></sup></p>
+<p>1: Ht.</p>
+<p>Pee 1</p>
+<p>Jick,</p>
+<p>210% No, FP, wry</p>
+<p>FRAGMENTS. ARCHITECTURAL</p>
+<p>Caey) and are now placed in the local Museum (nos, J, 40 and Q, 5). Cunningham mentions, moreover, “ two large capitals of columns, one of them being no less than 3 feet in diameter, with a shaft of 23 inches diameter.” These evidently were left in the Kafri square, and have since disappeared. *</p>
+<p>In 1862 Cunningham resumed his exploration of the Katri site and oltained a “ peculiarly curved architrave of a Buddhist gateway richly sculptured on both sides with buildings, figures and trees including a reprecentation of a gateway itself.” This is evidently no. M, 1 of the Museum, which was among the sculptures returned to Mathura from Allahibid in December 1907. (Cf. pl. XXV). The most important discovery made here wasthat of a standing Buddha image (height 4’ 3}"), which was found inside a well. It bears an inscription which is dated in the Gupta year 250 (A. D, 549-50), and records that the image was dedicated by the Buddhist nun Jayabhatti to the Yasi-vihira,</p>
+<p>From this it may be inferred that 4 Buddhist sanctuary of this name once stood on the Katra site, and was still extant in the middle of the sixth century. On its ruins there rose in afterdays a Hindi temple dedicated to Vishnu under the name of Kesab Dev, which apparently was seen by the travellers Tavernier, Bernier and Manucci,{ but was shortly after destroyed by order of Aurangzeb, who raised a mosque over it. The plan of the temple is still traceable. The inscribed Buddha image was removed tu Agra, but is now preserved in the Lucknow Proyincial Museum (no. B 10).</p>
+<p>In the game well from which the Buddha image was extracted, were found five other pieces of sculpture including a colossal arm and hand and a statuette of Buddha seated in meditation, with an incomplete inscription in Gupta characters engraved on its base.</p>
+<p>Tn 1860, when the foundations of the Collector's Court-house were laid, a mound overhanging the Agra road 1} miles from the Holi Gate, had partly to be cleared. Growse calls it the Jamilpur mound from an adjoining hamlet of that name, whereas Canningham refers to it as “Jail mound.” The latter designation is somewhat misleading, as the present jail is nearly half mile farther down the Grand Trunk Road on the<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">6</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">7</a></sup></p>
+<p>Clo other side of the Tehsil and Museum buildings, I have, therefore, adopted the name “Jamilpur mound.” It proved to contain sculptural remains in large quantity such as statues, bas-reliefs, pillars, portions of railings, small stone sfipas and umbrellas, Cu nningham mentions the left hand of a statue measuring 1’ across the palm (no. A, 23), two rolossal standing Buddha statues, 7}’ in height, two seated ones of life size, and one somewhat smaller in size. The most remarkable pieca of sculpture which came to tight here was, according to Cunningham, female figure, which from its attitude reminded him of the Venus of the Capitol. Itis now preserved in the Lucknow Museum,</p>
+<p>Three statues of lions (ht. 3") similar to those in the Mathura Museum (nos. O, 1-7) were alsv discovered on this occasion, Exceedingly numerous were the railing pillars which exhibit three different types, 4r6", 3’ 8” and 2' 9” respectively in height, and consequently seem to have belonged to three different railings, Among the six specimens of the smallest type, two were found to be marked with the numerals 118 * and 129, Moreover a fragment of a cross-bar (Sanskrit stichi) turned up, which must have made part of the medium-size railing, and 9 coping-stone, ornamented on both faces with semi-circular panels or niches containing figures and flowers. Among the sculptures discovered in the Jamalpur mound there were several bearing inscriptions. According to Growse, three were dated in the reign of Kanishka and several in that of Huvishka. In this connection [ must also mention the discovery of thirty bases of columns, fifteen of them inscribed with dedicatory inscriptions. Growse mentions that the whole collection of sculptures discovered in the Jamalpur (or Jail) mound was removed ‘to Agra and thence to Allahabad. The bulk ultimately found a resting place in the Lucknow Museum. An exception, however, was made with the thirty pillar bases; of these ten were sent to the Calcutta Museum, while the rest remained at Mathura and are now in the local Muzeum. t</p>
+<p>After Mr. Growse’s transfer from the districtt the Jamilpur mound was completely levelled at a cost of Rs. 7,236. This was done as a famine work under the supervision of his successor.t Some of the<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">8</a></sup> sculptures obiained on this occasion are now in the Calcutta Museum; the others apparently remained at Mathura. One at least is now in the local Muscum, namely, the beautiful standing Buddha statue (no. A, 5). The inscription on its base records that it was dedicated by the Buddhist friar Yaéadinna; judging from the script, it must belong to the fifth century of ourera, (Cf. pl. LX). The inscribed pedestal dated in the Gupta year 135 (A. D. 454-55), which was among the sculptures in the Allahabad Institute and is now in the Museum (no. A, 48), is also said to originate from this site,.*</p>
+<p>Growse speaks of an inscription of some length commencing with the words :—Mahdrdjasya Devaputrasya Huvishkasya samvatsare 51 Hemanta-mése 1 div. ... It is not among the inscriptions edited by Cunningham and others; itis now at Lucknow (no. B, 3), A third inscribed slab ia recorded by Growse to have been found after Cunningham's visit, beginning with the word Siddham followed by a date, and cunsisting of at least seven lines of writing. This appears to be the slab erected “‘at the place sacred to the Lord, the Niga king Dadhikarps ” which is now in the Lucknow Museum (no. 56). + Here I may also mention a fragmentary inscription now in the Mathuri Museum (no. A, 49), which was found by Growse in the compound of the Magistrate’s Court-house and which, as he supposes, was excavated from the Jamalpur mound in 1860, but thrown aside as of no value, It is-dated in the year 25, and in the reign of a king whose name is partly lost. Growse assumed that it was to be assigned to the reign of Kanishka, but Professor Liiders has pointed out that more probably the name iz to be restored as Hushka.</p>
+<p>Ina small mound half a mile due west of the Jamilpur mound Growse discovered the lower portions of two large seated figures. ‘The one was a Buddha image with a partly obliterated inscription, of which the only legible words were varsha mdse 2 divas 6f. Theother is described by Growse as “a woman with her left hand clasping an infant in her lap. One foot rests on an elaborately ornamented stool, the other is doubled under her body. There are five small accessory figures, one in front and<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">9</a></sup> Growse states definitely that in 1860, in digging the foundations of the Magistrate’s court-house (kachahri), thirty bases of columns were found, partly inscribed with dedicatory inscriptions. According to Cunsingham the number of inscribed bases amounted to fifteen. Ten out of these thirty pillar bases were presented to the Asiatic Society of Bengal on the 3rd September 1862 by the Honourable G. F. Edmonstone, Lioutenant-Governor of the North-Western (now United) Provinces, *</p>
+<p>The inscriptions on these bases were simultaneously edited by Dowson and Mitra. The number published by Mitra is fourteen, that of Dowson fifteen, which agrees with the figure mentioned by Cunningham. Evidently the inscriptions are the same, though the readings differ considerably. Mitra notes of eight out of the fourteen inscriptions that they were deposited in the Museum of the Asiatic Society.</p>
+<p>What became of the twenty remaining pillar bases is not distinctly stated. When in 1881-2 Cunningham inspected the Mathuri Museum, he found not twenty but thirty bases of Indo-Scythian pillars, Twenty-seven of these were lying outside the building, and this was still the case in April, 1905, when I had them placed inside, Fourteen of them are incoribed. We must assume that in addition to the thirty specimens discovered in 1860 several more had come to light in 1877-8, when the Jamalpur mound was levelled. But of this “excavation ” no record is available.</p>
+<p>Cunninghamt mentions that a few wore still “lying about’? at Agra and Allahabad, Among the sculptures in the Allahabad Public Library I found indeed two such bases, one of which bears an inscription. Those have now been returned to the Mathura Museum. One more was discovered by my photographer in a wall at the entrance of the Tehsil building. The Museum now contains thirty-four specimens, one is in the Lucknow Muzeum and two were recently discovered by Mr. Marshall at the Taj at Agra, where they had been used as supports of modern lamp-posts. It is intended to return these also to Mathura.</p>
+<p>The total number of these bases, including the Calcutta ones, amounts, therefore, to forty-seven, of which at least thirty-one bear votive inscriptions, These epigraphs are of exceptional interest, as one of them<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">10</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">11</a></sup> contains the name of the monastery to which they belonged, while four supply the date of its construction. Itis much to be deplored, however, that at the time of their discovery no notice was taken of their position, and no plan was made of the building in which they were found. Any interesting information they might have supplied regarding the architecture of the Indo-Scythian period has thus been lost. When in March and November 1871 Cunningham revisited Mathura, he devoted his attention mainly to two other important sites: the Kankali Tili and the Chaubiri mounds. The former, situated half a mile to the south of the Katra, has proved the most prolific of all the sites around Mathura. The first discovery of soulptures* had been made some years previously by men digging for bricks. Subsequently the mound was partially trenched by Mr. Hardinge and two colossal standing Buddha (?) images (ht. 7/ 6") came to light, which apparently were sent to Agra and thence to Allahabad. (Cf. above p, 8).</p>
+<p>In the course of his excavations at the western end of the Kankali Tila, Cunningham obtained many broken statues of Tirthamkaras, gome of which were inscribed, as well as pillars and croas-bars of railings. He speaks aleo of brick walls and pavements, but unfortunately no drawings of these structural remains are now ayailable. They prove, as Cunningham remarks, that the Kakili Tila was the site of some important Jaina building which existed during the rule of the Indo-Seythians. The twelve inscriptions discussed by him range in date from the year 5 in the reign of Kanishka tothe year 9S in that of Vasudeva. ‘To these is to be added an inscription of the year 39 in Huvishka’s reign inscribed on an elephant capital which Cunningham discovered in a garden pear the Kankali Tila and which has since disappeared. That the Jain establishment, which once occupied this site, existed down to the Muhammadan period, is proved by inscribed Jina images dated in the 12th century of the Vikrama era 7</p>
+<p>In the space between the Kaikali Tila and the Katra, stands a temple dedicated to Siva under the name of Bhitésar (Sanskrit Dhitesvara<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">12</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">13</a></sup> “Lord of Demons”). At the back of this shrine there rises a high mound of limited circumference. The large railing pillar (no. J,1) in the Mathuri Museum once stood on the top of this mound and was thence removed by Mr. Growse. It is carved with the nearly life-size figure of a female parasol-bearer, Over it is a bas-relief with a scene presumably relating tu some jétaka. The railing to which this pillar, as the mortices at the sides indicate, belonged, must have been one of unusual size. Cunningham noticed on it the symbol for 100 and inferred from it that the railing consisted of no Jess than a hundred similar posts.*</p>
+<p>To the south of the Bhitésar temple is a tank known as Balbhadar Kund. In the enclosing wall Growse noticed eleven cross-bars of a railing, measuring 1/3" in leagthand ornamented with a rosette, a lotus, a winged monster and similar devices. Four were removed by Cunningham, the others were left on the spot. From an adjoining well was recovered a plain pillar measuring 4‘ 7" in height by 11” in width and carved with two rosettes. This is probably no. J, 5 of the Museum collection, though it should be noted that the height isin reality G/ 24".</p>
+<p>An important discovery was made on the game site. Built into the verandah of a native rest-Louse (dharmsdla or chawpal) were found five well-preserved railing pillars, two of which are now in the Museum (nos..J, 4 and5). They are 4'5" high and 11" wide; the front of each is carved with a mearly nude female figure standing on a prostrate dwarf. Above is shown a balcony, over which two smaller figares are partly visible. The back of each pillar is carved with three bas-reliefs. In one case (no. J, 4) the scenes evidently refer to the birth-story of Visvantara (Visvontera-jdtaka), and in the other instance (no. J,§) to that of the tigress ( Vyighri-jataka).</p>
+<p>Not only do these five pillars belong to the same railing, Lut the one previously acquired by Colonel Stacy, which exhibits a similar type, may safely be added to their number. Cunningham makes, moreover mention of two fragments which he assigns to the same monument, if</p>
+<p>Two of the five pillars discovered in 1871 were sent to Calcutta, where they are now preserved in the Indian Museum together with the one of Colonel Stacy. The remaining three specimens were intended by Mr. Growse to be placed in his Musenm; but at present only two<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">14</a></sup></p>
+<p>c. No. J, 18; Ht. 2'4. Rammc Prwar FRAGMENTS. may be seen here. The third has reached the Lucknow Provincial Museum, presumably vid Agra and Allahabad.</p>
+<p>It ic much to be regretted that these pillars, which originate from one monument, have thus been injudiciously dispersed. The intention evidently was to haye specimens in various Museums. But it should be noticed that these pillars, though similar in type, are by no means identical. Only if placed side by side, a8 on the photograph published by Dr. Burgess,* do they give us some idea of the effect they produced in their original position. Besides, it is a fact not at once recognised, that the bas-reliefs caryed on the back relate to jatake stories divided in a series of scenes over different pillars. No. J, 4, for instance, contains only one passage of the story of Visvantara. The distribution of these pillars over various Museums is almost as bad ag the Indian practice of dividing a valuable manuscript among the heirs of ifs deceased owner.</p>
+<p>Another important site explored by Cunningham in 1871 is that of Chaubari or Chauvyirai}, consisting of a group of some twelve mounds situated about a mile to the south-west of the Katra. In 1868, when the Sonkh road was laid through one of these mounds (D), a gold reliquary had come to light. It was presented to Mr, Growse and apparently remained in his possession. Cunningham opened another of these mounds (A) and discovered in its centre a steatite relic casket, which is now in the Calcutta Museum. In mound B he unearthed a Persepolitan capital (ht. 2’) formed by four reeumbent animals with human faces, curved-down horns and wings. This remarkable sculpture is now preserved in the Caleutta Museum (M14).</p>
+<p>A fourth mound (C) yielded a colossal head (ht. 14”) and the right knee of a seated figure with the left foot on the calf of the leg. Both fragments evidently belong to a Buddha statue of nearly double life-size. Growse mentions that a knee of a colossal statue found by Cunningham was placed in the Mathura Museum. Presumably it is the one just referred to, and no. A, 24 of the collection. At the foot of the same mound Cunningham found part of a seated image with the left hand resting on the left knee. The missing right hand must have<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">15</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">16</a></sup> been raised towards the shoulder in the attitude of protection (abhaya-mudra.)</p>
+<p>Subsequently to Cunningham’s visit Growse explored one of the Chaubiri mounds, apparently ‘the same which had yielded the steatite relic vase. His researches resulted in the discovery of a colossal head “of very Egyptian cast of features,” with a round hole in its forehead, probably meant to contain a precious stone as indication of the Gdrnd. It must be no. A, 27 of the Museum. He also acquired the lower portion of a large-size seated Buddha (Lucknow Museum no. B, 2) with an inscription dated inthe year 33 andin Huvishka’s reign, several pillars and cross-bars of railings and “a great number of small fragments of male and female figures, animals, grotesques and decorative patterns.” Sculpture no, J,7iothe Mathur&amp; Museum was also found on this occasion; the description of it given by Growse is somewhat misleading. Another sculpture he describes as representing “a capacious throne resembling a garden chair of rustic wood-work, with a foot-stool in front of it and some drapery spread over the seat, on which is placed a relic casket, In the background are two figures leaning over the high back of the chair, ””* Sume twenty paces from the base of the mound in which these discoveries had been made, Growse came upon a pavement with three large, square, graduated pedestals, of which apparently two were in situ. He surmises that the Persepolitan capital, found by Cunningham, formed part of a pillar to which one of these pedestals belonged. They were placed in the looal Museum.t Oa the margin of an ancient tank adjoining the mound, Growse found a stone fragment inscribed with three letters in ancient Brahmi, which he read : Danam chha.</p>
+<p>Besides the main sites mentioned above, Growse speaks of several extensive mounds, in nearly all of which he made sume trial excavation, In one of them, situated between the Chanbari mounds and the Kankili Tila, he discovered “a few arabesque fragments, and, at a depth of six feet below the surface, a small pediment containing in a niche, flanked by fabulous monsters and surmounted by the mystic wheel, a figure of Buddha, canopied by a many-headed serpent and seated on a lion throne.” It must be identical with our no. B, 26; but it should be<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">17</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">18</a></sup></p>
+<p>A mound near the boundary pillar of Mathuri, Mahéli and Palikhéra, due south of the Kankali Tila and east of the Girdharpur mound produced “a strange equat figure of a dwarf, 3’ 9" high and 2’ broad,” which may safely be identified with no. C, 3 of the Mathura Museum. (Cf. pl. XLV). In another mound just outside the Pali-khéra village an important find was made by Growse in the cold weather of 1873-4. It is the so-called Bacchanalian group, one of the most remarkable soulptures in the Mathura Museum (no, C, 2), It may be compared with Colonel Stacy’s “Silenus” in the Caleutta Museum, but as the latter is smaller in size (ht, 8' 5"), there isno reason to assume that the two sculptures are counterparts and belonged to the same monument. (Cf. pl. XITT).</p>
+<p>In the same mound Growse discovered in situ “three bell-shaped bases of large columns at 13 feet distance from one another, at the three corners of a square.” This would seem to indicate that the Pali-khéra mound marks the site of a temple. In the space between the pillar-bases were found “some small figures of baked clay, glazed, of a bluish colour, similar in character to the toys still sold at Hindu fairs; also a few small fragments of carved stone and some corroded pieces of metal bangles.” ‘These objects do not seem to have been preserved. The pillar-bases are still on the spot where Growse discovered them,</p>
+<p>In addition to the antiquities obtained in the course of his explorations, Mr. Growse rescued for the Museum some sculptures and inscriptions, which had been found accidentally and were being misused. The base of a large-seated statue (no. B, 29 of the Mathura Museum), bearing an inscription dated in the year 50 and in Huvishka’s reign, he found set up by a subordinate in the Public Works department to protect a culvert on the high road through cantonments. An inscribed pillar base (no. P, 22) had been plastered and whitewashed and embedded in one of the side pillars of the Tehsil Gatewny.*</p>
+<p>Finally, 1 may mention the figure of the Niiga (no. C, 15) which Growse obtained from the village of Kukargima in the Sa‘dabad pargana of the Mathura district.t</p>
+<p>Cunningham’s last visit to Mathura in March 1882 had as chief object the inspection of the new! y-established Museum.,} In the court-yard he found, as already stated, twenty-seven bases of Indo-Seythian pillars and inzide three more, making in all thirty bases which are till in the Museum (nos. P, 20—53). In his report he discnsses the inscriptions found on some of these bases and three other epigraphs. On the occasion of this visit, Cunningham discovered the curious sculrture of “ Heraklez strangling the Nemaean lion” (ht, 2’ 5") which he presented io the Calcutta Museum in October of the same year.*</p>
+<p>In examining the site of the old fort on the bank of the Jamna above Sitala Ghati, he noticed “a broken Jaina figure, naked, with an Indo- Scythian inscription, dated in the year 57 both in words and figures,” which Mr. Growse placed in the local Museum (no. B, 15).7</p>
+<p>To the north-west of the Sitali Ghiti sile there is another mound named after the Arjunpura Mahalla, Canningham noticed here numerous fragments of sculptures and large-sized bricks (15" by 10" by 23”). The antiquity of this site is indicated by the discovery of a railing(?) pillar desorated with lotus-flowers and inscribed with an inscription in three lines in Brahmi character of the Maurya period which Cunningham read: Amoghavakhitaye ddnah. The original is no longer traceable. It will be noticed that no other inscription of so early a date has yet been discovered at Mathura, except the Parkham image. Whenever excavations are resumed, the Arjunpura site would deserve fall exploration.</p>
+<p>In Rant-ki-mandi, north of Arjaopura, Cunningham obtained an inscribed Jina pedestal which had been found in a well fifteen years before. It is dated in the year 62, in the 3rd month of summer, the Sth day. The stone was sent to the Calcutta Museum. It is the sculpture marked M, 12 in that collection, which is described as “a pedestal of a statue in red speckled sandstone with an inscription in four lines ; the feet of the statue alone remaining, size 17"x13" x4". It was presented by the Archaeological Survey of India in December 1852.”}</p>
+<p>The last archaeological explorations at Mathura were those carried out by Dr, A. Fiahrer, in the three seasons 1888S—91, at the Kankali Tila and _ in Febroary-March 1596, on the Kafri site. On these important excayations no other information is available than the brief notes contained in Dr. Fiihrer’s Annual Progress Reports and in the Musewm Reports for those years.* In the Kankali Tila were discovered'a brick stipa ‘of 474 in diameter and two Jaina temples. Unfortunately, no’ proper draw ings of these monuments have been made, aod the few ph tographs taken in the course of the work fail to convey an idea of what they were like. At present, no remnants of any building: are traceible on the spot.</p>
+<p>Dr. Fiihrer’s excavations were remarkably froiifil in’ results, as regards the acquisition of sculptures and inscriptions. In the season 1890-1 alune no less than 737 pieces of sculpture came, to light. All the finds were placed in the Lucknow Museum, which thus has become the principal depository of Mathura sculptures, It appears from the Museum Report that Dr. Fiihrer’s explorations of the season 1882-90 were partly carried out at the expense of the Mathari Municipality, ‘ut the local Museum has not benefited by it. It is distinctly stated that “all the newly unearthed treasures” were sent to Lucknow. I may mention in passing that among the acquisitions of the Lucks now Museum for the year 1885-9, 7 I find, besides numerous sculptures from the Kankaili Tila “a collection of ornamental plinths, stringcourses, door-sills, door-jambs, pillars and pilasters of the original temple of KeSava-deva, destroyed by Aurangzeb in A.D. 1661, excavated from the Katri mound,” and “five large columns, beautifully carved and inscribed sarhvat 1226 (real 1227), from the Assi Khambha ‘temple at Mahdban.” It is much to be regretted that, in disposing of these antiquities, so intimately connected with the akare of Mathura, the claims of the local Museum were so entirely overlooked.</p>
+<p>Oa account of their exceptional interest, I quote the following -passage in full from Dr.° Fiihrer's Progress Report { regarding his last explorations of 1696 on the Katri site.</p>
+<p>“ During the months of February and March 1896, I was enabled to resume the explorations at Mathura, which in 1889—91 had yielded the splendid collection of important Jaina sculptures and inscriptions, on which a detailed monograph, illustrated by 103 plates, is now in the Presa. With the sanction of the Lozal Government, Rs, 380 were spent partly on ‘ prospecting operations’ in the large Katra<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">19</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">20</a></sup> mound, which is believed to conceal the ruins of Keéaya Deva’s ancient temple, destroyed by Aurangzeb in A.D. 1669, and partly on diggings in some unexplored portions of the Kankali Tila, which mound in former years had furnished numerous Jaina senlptures and epigrap'iical documents.”</p>
+<p>“The Katra is an oblong brick enclosure, built like a sardi, measuring 404 feet in length and 653 feet in breadth. In its centre isa raised terrace, 72 feet long and 86 feet broad, upon which stands Aurangzeb’s M_sjfd, occupying its entire length, but only 60 feet of its breadth; ubout 5 feet lower is another terrace, measuring 286 feet by 248, into the pavement of which are let some short votive Sanskrit inssriptions, dated Samvat 1713 and 1720, corresponding to A. D. 1656 and 1663. At the back of the Masjid, and running at right angles to it for a distance of ubout 163 feet, may be traced the plinth of some old brick sub-structure, which, according ts the popular belief, marks the ground floor of the sanctum of the once famous and imposing temple of Kegava visited and described by the French travellers Tavernier (1650) and Bernier (1663). About 50 paces to the north west of this plinth I dug a trial trench, 80 feet long, 20 feet broad and 25 feet deep, in the hope of exposing the foundations and some of the sculptures of this ancient Keéaya temple, However, uone of the hoped for Brahmanical scul ptures and inseriptione were discovered, but only fragments belonging to an ancient Buddhist atijpa. At a depth of 20 feet I came across a portion of the circular procession-path leading round this etipa. On the pavement, composed of large red sandstone slabs, a short dedicatory inscription was discovered, according to which this stiipa was repaired in samvat 76 by the Kushana King Vacushka; unfortunately, I was unable to continue the work and lay bare the whole procession-path, as the walls of the brick snb-structure, adjoining the Masjid, are built right across the middle of this st#pa, ”</p>
+<p>Thus the Mathuri explorations ended in 1896 on the same spot, the Katra site, where they kad been begun in 1853. The results obtained in the course of these forty-four years’ research have been very consi- - derable. An imposing series of epigraphical records of great pnlacographical, linguistic and historical interest has come to light. In them we can follow the transition of the script of Agoka’s edicts to that of the imperial Guptas, which has finally developed into the alphabets of modern India. In these inscriptions we see the ancient Prakrits gradually superseded by Sanskrit, which henceforward becomes the sole language used in epigraphical documents. ‘The Mathura inscriptions have supplied dates for the great Kushana ralers of India, and thus enabled ug to fix their order of succession and the approximate duration of their reigns, When once the difficult problem of the era used in these epigraphe bas been definitely solved, they will form the basis for the chronology of the Indo-Seythian period. ‘The past explorations have farther revealed the existence of a Mathura scaool of sculpture which flourished in the Kushana period. ‘The importance of this Mathura school in the history of Indian art as a link between old-Indian and Mediaeval sculpture and its close affinity with the Grwco-Buddhist school of Gandhira will be treated in a following chapter.</p>
+<p>1ll.—The Monuments of Ancient Mathura.</p>
+<p>When about A.D. 400 the Chinese pilgrim Fa-hien travelled through the country of Mathuri, he counted no less than twenty Buddhist monasteries which stood on both banks of the Jamni and contained some three thousand monks. Hiuen Tsiang, who visited Mathura in the first half of the 7th century, found the same number of monasteries, but estimates that of the residing priests at only two thousand, He mentions, besides, five Brahmanical or Deva temples. When the Chinese pilgrims speak of monasteries, the word is not to be taken in the sense of a single dwellinghouse for monks or nuns. It means a monastic establishment, consisting of a group of sacred buildings including convents, temples and stipas,</p>
+<p>The ccattered and mutilated remnants of these Buddhist sanctuaries, now preserved in the Mathuri Museum, still convey some faint idea of their former splendour. They call to our imagination monuments of imposing dimensions, covered with ornamental carvings and possessing numerous statues, some of giganticsize. It is less easy to form a more exact idea of the appearance of those buildings, of the plans on which they were designed and of their architectural features. The broken bas-reliefs and headless images leave no doubt that they met with a violent end at the hands of some enemy of the Buddhist faith. Who this enemy was, it is difficult to decide. ‘The destruction of these buildings probably happened many centuries before the Muhammadans made their appearance in India. For the latest Buddhist inscriptions hitherto found at Mathuri belong to the Gupta period. There would, therefore, be reason to assume that the Huns are responsible for the ruin of the Buddhist monuments of Mathura. We know from Hiuen Tsiang that their king Mihir Gul or Mihiragula (c. A. D. 75) was a bitter enemy of the Buddhists, and “issued an edict to destroy all the priests through the five ‘Indies, to overthrow the law of Buddha, and leave nothing remaining.” This assumption, however, seems incompatible with the existence of twenty monasteries and the Hourishing state of Buddhism at Mathura at the time of the pilgrim's visit,</p>
+<p>However, it is certain that at the time when the remnants of these monasteries were excavated, hardly apy walls were found standing, so ‘that Growse even doubted whether on the site of the Kankalj Tila there had-ever existed a building at all and whether perhaps the mas: of images found on the spot had been collested from somewhere else.* It is, however, not very difficult to account for the complete disappearance of structural remains, The walls were built of bricks, and theee have been gradually dug up and nsed as materials for later buildings. This is ‘the common fate of ancient monuments which, like those of Mathura, are situated in the neighbourhood of a large town. I must, however, add that Dr. Fibrer, in the course of his subsequent excavations, did find distinct remains of buildings. It cau hardly be doubted that, if explorations at the various ancient sites round the city bad been carried on more systematically, and if the results had been published in detailed and illustrated accounts, our knowlelge of tie architecture of ancient Mathura would have been much greater than it is now.</p>
+<p>As it is, we have largaly to depenl oa the evidence of ths soulpturas themselves and on the testimony of Buddhist monuments elsewhere. Woe know that three classes of suz: monumeatyéxiste in India : the stiipa, the temple and the convent, ~The last-tHentioned class can be cafely left out of discussion, as the convent, ued as a dwelling-place for the monks, “was usnall y not of a highly decorative character, though it often, if not always, comprised a chapel with an image of Buddha.</p>
+<p>The Buddhist conyent assumed the shape of a square block formed by \~ four rows of cells built along-the sides of an inner courtyard. It had indeed the same type as the sarai of molern India, with this difference “that the larger convents consisted of several storeys, Along the inner courtyard there was usually a yerandal, supported on pillars. It is not “impossible that the pillar-bases, thirty-four of which are preserved in the Museum (nos. P, 20-53), belong to such a building. From an inscription on one of them, now-in Calentta, it appears that it belonged to the ‘vihdra of the Maharaji Havishka, which once stool on the site of the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">21</a></sup> Magistrate’s court-house. The worl vikdra, however, means both a monastery and a temple, so that the inscription affords no certainty regarding the point under discussion.</p>
+<p>It is very probable that highly ornamental pillars and pilasters, like nos, P, 54 and 55, formed part of a temple, and that the two carved stones, nos. P, 1 and 2, also belonged to such a building. But regarding the temple architesture of that period little is known, ‘On the fragment of a railing pillar (no, J, 24) we find a building which seems to represent a temple, It-has a high conical roof which apparently is providel with several cornices, The lowermost cornice rests on four pillars or pilasters. Between the two inner pillars is an arched doorway and at each side a square window. The building is unfortunately shown on so small a seale that it is-impossible to judge of the details, and the carving is, moreover, much defaced. Its spire looks very similar to that of the temple of Bhitargaon (Cawnpore district), which is the oldest brick temple existing in this province. (Pl. II and IIT a.)</p>
+<p>We are better informed about the third and most important class of Buddhist monuments—the stijpu or tope*. Stipas aré solid structures of brick or stone, often of enormous size, consisting of a basement of one or more square terraces (medhi) approached by a flight of stairs (sopéna), a circular drum and dome sanda) and a cube (harmika)} surmounted by a range of parasols (chhattrdvali.) These parasols (chhattra) ners attached to a metal mast (yzsh¢i) on the top of which a “rain vase” (varsha-sthdla) was placed. In the oldest stiipas there is no drum; the dome stands immediately on a circulur base, In the latter example:, this base has, as it were, become a drum, and the whole structure is raised on a square plinth, sothetimes consisting of several terraces. The dome at the same ‘time beconies more elevated and the whole structure assumes the character’ of a “tower,” the name by which stipas are usually designated by the Chinese pilgrims. They are in the first instance raised to contain relics of Buddha -himself and of his chief disciples. Next they were built to commemorate some important event in his life or in one of bis previous existences. Finally stipas were erected merely for the sake of merit and specimens of miniature size were given as votive offeritigs,<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">22</a></sup> The Mathuri Museum possesses a specimen of such a votive stipa (no. N, 1; pl. 1V) inscribed withadedicatory inscription. It will convey some idea of the shape and decoration of the monumental stipa of the period. It should, however, be remarked that this stipa model is not complete, as both the lowermost and uppermost members are missing. It consists merely of a dram and a dome. On the top of this dome we still find the mortice which was meant to receive the tenon of the Ati and the bottom of the stone has a flange showing that it fitted on to a basement. The remaining portion, however, is sufficient to show that this sfipa belongs to the later type ; and this is of special interest, as, on account of the inscription, we may assign it to the flourishing period of Mathura architecture—that of the Kushanas.</p>
+<p>The shape of the Ati placed on the top of the slipa dome can be best seen from no, 1,9—the upper portion of a bas-relief on which evidently two: Nigas were shown worshipping a slipa. Complete sliipas may also be seen on the reverse of some railing pillars, such as nos. J, 10 and 11 (pl. XXIII.)</p>
+<p>The Museum postesses two fragments of large stone parasols (nos. N, 10 and 11), carved with concentric decorative borders, These may have belonged to the pinnacles of stiipas; but it isalso possible that they were placed over statues of colossal size. That this was the custom is evident from the two inscribed Bodhisattva statues which have been found at Sahéth (Bahraich district) and at Sarnath near Benares. The inscriptions, the latter dated in the 3rd year of Mahfrija Kanishka, state definitely that these images were dedicated together with parasols ; and at Sirnath a carved parasol with inscribed post was found near the image.</p>
+<p>One of the most interesting objects in the Museumis no. N, 2—the drum of a miniature st#pa from Dhrava Tila*. It will be seen that it is carved with eight scenes of Buddha’s life. Thus it helps us to understand how fragments like no, H,7, which exhibit similar scenes, were used to decorate stipas of larger size. But as these fragments are not curved but straight, they must have belonged to the square basement and ‘not to the drum of some small-sized stipa. ‘The bracketed cornice of this efpa drum (no. N, 2) deserves also notice not only on account of its debased classical style, but also because it explains the use of fragments like nos. N, 4—6.</p>
+<p>*cs.V. A. Smith, Jain Stipa plates CV-CVII, and my Moles de sculpture bouddhique, B-E.P-E.0. Vol. VILL (1908) pp. 492—500. Votive Sttra: Kusnana Peston.</p>
+<p>There is one decorative detail in the votive stipa (no. N, 1) which deserves special mention. It will be seen that the top of its drum is decorated with a garland carried by little figures. The same device we find on the bas-reliefs nos. I, 2—6, and there is, therefore, reason to assume that these stores once formed part of the facing of a stiipa. It will, however, be noticed that they cannot have belonged to the drum, but adorned some flat surface. The special interest of these garland-carrying figures in the history of Buddhist art will be pointed out in the next chapter.</p>
+<p>It is well known that the famous st#pas of Barihat (Bharhut), Sanchi and Amarivati were enclosed within stone railings of a highly ornamental character. The procession-path thus formed round the stipa was approached through four gateways (foray), facing the four cardinal points snd adorned with profuse carvings, Railings and gateways of the same type existed round the stipas of ancient Mathura. Ooa so-called tablet of homage (@ydgxpafz)* which was recovered near the Holi Gate (no. Q, 2; pl. V.), we find the complete representation of a stip with the staircase leading up to the terrace which is surrounded by a railing. At the top of the flight of steps we notice the gateway with ita three architraves, similar in shape to those of Barihat and Sanchi. This alone would suffice to show that the gateways of the Mathuri stipas were derived from such old-Indian examples. I must remark here that the tablet of homage just mentioned is not Buddhist but Jain, as appears from ita inscription. But this is immaterial for our presant purpose, The Buddhist and Jain slipas were similarin appearance, so that according to a curious legend preserved in a Chinese text t even the great Indo-Seythian King Kanishka, who was a fervent Buddhist, could mistake the one*for the other.</p>
+<p>The type of a so-called Buddhist railingf can be best seen on the fragment no. I, #9 where we distinguish three elements; first, the pillar (Sanskrit stambha) decorated with a luman figure;second, the copingthird, the eross-bar or transom (Sanskrit sichi). Detached stone, and, embers of a Buddhist railing, varying in size specimens of these three m</p>
+<p>V.A. Smith, Tée Jain Slips af Mathurd, plate CIIL, C/. also Plate X11, which shows.a similar tablet’ of which the upper portion ia missing. It ja now in the Lucknow Museum,<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">23</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">24</a></sup> and ornament, have been found in great numbers on the ancient sites of Mathura. Nos. K, 1—6 of the Museum collection are portions of coping stones. The carving on no. K,1-2 is similar to that on the fragment no. I, 52. The cross-bars are usually decorated on both sides with amedallion.* “In the ornamentation of the bosses or medallions,” Cunningham says, “ the choice of su’ jects recms tohave been left entirely to the artist. Here, accordingly, we see him display lis tastein the variety of his flowers, or letting his fancy revel almost wildly in the creation of fabulous animals. Weeee fish-tailed lions, both with and without wings ;a crocodile or magar, and an alligator or garial, each with only two feet,” Of greater interest are the railing-pillars}, of which the Museum possesses a representative number, varying in size from the large pillar no. J, 1 (ht. 6'&#36;}") which once stood in front of the Bhiitésar temple, to the miniature specimen no. J,15 (ht.2/8}"). First ofall we notice that all these pillars are provided with a tenon at the top which fitted in the coping-stone, and with three mortices on each side to receive the eross-bars. Itis noteworthy that, whatever the size of the pillar may be, the number of eross-bars is inyariahly,three. ‘The railing pillars are all carved on two sides except only nos. J, 1-3,</p>
+<p>On one side, we usually find a nude female figure, standing on a prostrate dwarf, either under a tree, of which she clasps a branch, or under a balcony, over which one.or two smaller figures are partly visible, These female pillar figures, which are typical of Mathura sculpture, have sometimes been identified with Miya standing under the sdf tree, but are mostly designated as dancing-girls. The prostrate dwarfs, however, on which they are commonly placed, do not admit of eitherinterpretation. On the railing pillars of the Barihat stipa, we find figures standing on animals in the same position, and these are marked by in seriptions as semi-divine beings. - * There is, to my mind, little doubt that the Mathnri pillar figures, which are derived from old-Indian examples, have the same meaning and represent fairies or ny mphs (Yakshi), which were supposed to guard the sacrel monument round which they were arrayed. The lascivious attitude of several of these figures, does not militate against this interpretation: On. the other hand, it should be noted thst in some cases they are armed (no. J, 63), and assume the distinct character of guardians. They “wor. Ve A. Smith, op. eff, plates LEV-LXXVI for eross-bars, and plates LXXVIT- LEXXIV for coping-stones.</p>
+<p>tof. VA. Smith, op. cit. plates LIFLXIV. evidently occupy the same function as the door-keepers (Sanskrit dvirapdla) of the Brahmanical temples and of the Rakshasas placed at the entrance of Javanese shrines.</p>
+<p>The female figures just described, are by far the most common on the railing-pillars of Mathura. We find, however, sometimes male figures, It is interesting that some of these wear Scythian dress—a conical cap, a long coat, trousers and heavy boots—exactly as it is found on the coins of the Kushana kings. Apart from epigraphical evidence, these figures point to the Indo-Seythian period as the flourishing time of Mathura sculpture. In other railing figures we recognise Bodhisattvas (pl. III), The reyerge of the Mathura railing-pillars, is carved in two different ways. The older method fullowed on the railings of Barahat is to decorate them with medallions containing aconventional flower, a sacred symbol or a phautastical animal. But on some of the Mathura pillars, for instance those from the Bhitésar site, we find the reverse divided in three panels placed one over the other, and carved with various scenes. Sometimes these scenes eeem merely to represent devotional subjects, such as the worship of a stiipa or sacred tree. But in other cases they refer to some jitaka.*</p>
+<p>We have noticed that one of the Bhitésar pillars (no. J, 4) contains three scenes of the Visvantara-jataka,in which the future Buddha in hisexistence as prince Visvyantara performs the extraordinsry act of giving away his own children in charity.</p>
+<p>The other Bhitésar railing-pillar in the Museum (no. J, 5) contains three scenes which seem to refer to the jataka in which the Bodhisattva gave his own body to feed a hungry tigress. On a fragment of arailingpillar of unknown origin (no. J, 36) we find the concluding scene of the jitaka of the loquacious tortoise, and on another fragment (no. J, 41) there are two monkeys pouring out water over the head of an owl, which must refer to the jalaka of the owl (Ulika-jataka).}</p>
+<p>I may mention here that on the large railing-pillar (no. J, 1) there is a curious bas-relief, which apparently algo represents a jataka in which two monkeys, an ogre and an owl are the actors, but which has not yet been identified. On the large pillar no. J, 2 also, we find a medallion<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">25</a></sup> which possibly referz to some birth-story, It is noteworthy that in both ceases the jataka scene is carved not on the back of the post, but over the pillar figure. There remains one point to be mentioned with regard to the decoration of a Buddhist stiipa. The Museum contains several specimens of lion figures {section O), most of which consist only of the front portion of the animal. In the Trans-Indus country—the ancient Gandhira—such half engaged lions were used to decorate the basements of stipas which they weresupposedtosupport. We may assnmethat at Mathura they served the same purpose. “Le lion” says M. Foucher*,“ bien qu’il achéve seulement de s’Gleindre dans I’Inde a Gté traité dans un style assez conventionnel, et sa crinuitre soigneusement peignée ou bouelée se cent des modes WAssyrie. Le plus souvent, il orue les coins des bases (A défaut de balustrades) des stipa en attendant qu'il supporte le tréne (simhdsana) du Bienheurenx. Que son avant-train seulement soit dégagé de la pierre, comme sur les exemples de Sanghao (Peshiivar) et de Mathura, ou qu'il soit complétement détachécomme 4 Amarivati, le mouvement indique d’habitude qu'il est assis sur le3 pattes de derritre, exactement tel qu’il se dresse, langue pendante, au hant de l’un des piliera d’Agoka." It deserves notice that the Museum contains lion figures of the two kinds described by M. Foucher—viz. half-engaged and detached. In this respect aleo Mathura forms a link between Gandhara and Amariiyati. The names of only a very few of the ancient monuments of Mathura have been preserved ininseriptions. We have already noticed that on the site of the Magistrate's court-house, there once stood a Buddhist Convent founded by the Indo-Scythian king Huvishka and evidently named after him. The sculptural remains found on the spot still attestits royal magnificence. It iz curious that side by side with this sanctuary there existed once a shrine dedicated to the Naga king Dadhikarna, Another important Buddhist establishment occupied the site of Aurangzeb's mosque. It must have comprised several edifices including a fane of the name of Yaéi-vihira anda stipa restored by a king Visushka. The mounds on the bank of the Jamna to the south of the modern city, seem to mark the spot of a third group of Buddhist buildings, which existed in the days of the Satraps, and coinprised a sanctuary of the name of Guhi-vihira and a st#pa founded by the Chief Queen of the Great Sutrap Rajila.t<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">26</a></sup></p>
+<p>No. Q, 2; Ht. 2' 4”. Taster or Homace rrom How Gate.</p>
+<p>The Chaubiri mounds are undoubtedly the remnants of Buddhist stipas and thus represent a fourth group. An inscription found here mentions a locality Madhurayanaka.*</p>
+<p>The Jain community of ancient Mathuri had its main sanctuary on the site of the Kankali Tili. In the days of the Kushana rulers thera existed here a monument called in an inscription “the Vodva Stipa, built by the gods.” From this we may infer that even at that time its origin was lost in obscurity. From other inscriptions we know that the great Jain establishment of the Kankali Tili existed till the time of the Muhammadan conqnest, when all Buddhist monuments of Mathura had long since fallen into ruins.</p>
+<p>Thus we can still imagine the ancient city of Mathura, as it revealed itself to the wondering eyes of the pilgrims, with the glittering domes of its #f#pas—enclosed by elaborate railings and surmounted by rows of parasols, with the dazzling splendour of its temples, in which gigantic Buddhas silently received the homage of the faithfal, and with its massive convents thronged by hundreds of yellow-robed monks,</p>
+<p>1V.—The Mathura School of Sculpture.t</p>
+<p>The yast amount of sculptural reinaing discovered at Mathura would suffice to show the importance of this place in the history of Indian art. One of the very few statuesin the whole of India which can be assigned to the Maurya period is the colossal image (no. C, 1; pl. XII) which once stood at Parkham, a village 14 miles from Mathura on the road to Agra. That it belongs toso early a period is proved by its inscri ption written in the character of the Agoka edicts. The Saka satraps who ruled in Mathura in the first century B. C. were patrons of Buddhism and Buddhist art, a3 appears from the Kharoshthi inscriptions on the lion-capital. The great flourishing period of the Muthura school of sculpture coincides with the reign of the great Indo-Scythian rulers Kanishka, Huvishkaand Vasudeva. The bulk of the inscriptions found on or in connection with Mathura sculptures are written in Brahmi character of the Kushana type, and several of them are dated in the reign of one of those thrae kings, We have seen thatthe Buddhist monastery which once stood on the site of the Collector’s court-house was founded by Havishka himself in the 47th year of Kanishka’s era. Buddhist tradition pictures us Kanishka the<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">27</a></sup> Kushana as the greatest patron of the sacred law, next to Agoka. On some of his gold coins we find the figure of Buddha with the legend Boddo in Greek letters. This royal patronage explains the flourishing state of Buddhist art under his own and his successors’ rule.</p>
+<p>That the Mathura school still existed in the Gupta period is attested by several Buddha images with votive inscriptions in the Gupta character. One of them is the beautiful Buddha statue, no. A,5,of the Mathura Museum (pl. IX}. As appears from the character of the inscription, it belongs to the Sth century of our era. The Museum also contains the pedestal of a Buddha image (no. A, 48) which has an inscription dated in the year 155 of the Gupta era, corresponding to A. D. 454-5. Both these inscriptions were excavated fromthe Jamilpur mound, which once occupied the site of the Collector’s court. There is, therefore, reason to assume that they belonged to the monastery founded by Huvishka. Another inscribed Buddha image, dated in the year 220 of the Gupta era or A. D. 549-50, was discovered in 1862 inside a well at the Katra. These and similar images prove the existence of the school in the days of Gupta rule, But its production during this period is small as compared with that of Kushana times, After A. D. 600 the great activity of the Mathura sculptors apparently ceased. Only a few inscriptions of a later date are found, and these all oceur on Jaina images (Cj. nos. B, 22-24 of the Mathuri Museum.)</p>
+<p>There is plenty of evidence that the Mathura school greatly influenced Buddhist art throughout the period of its existence. “ Everywhere in the North-West,” Cunningham remarks, “I find that the old Buddhist statues are made of the Sikri sandstone, from which it would appear that Mathuri must have been the great manufactory for the supply of Buddhist sculptures in Northern India.” his observation is fully confirmed by epigraphical records, The colossal Bodhisattva statue erected at Benares in the third year of Kanishka’s reign and the nearly contemporaneous Sravasti image are not only carved in the spotted red sandstone of the Mathura sculptures, but both were the gift of the Buddhist friar Bala who, in all probability, was a resident of Mathura, as his name occurs also on an image found near that place.* A third colossal Bodhisattva, discovered on the site of the Jetavana (Srivasti), bears an inscription which mentions Mathura, evidently as the place of residence of the maker.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">28</a></sup> Cunningham* remarks that the earliest Buddha image found at Bodh-Gaya is made of a sandstone resembling that of Mathura. Its style is that of the Mathura school. The famous Nirvana statue of Kasia (Gorakhpur district), which may be assigned to the fifth century, appears also to haye been the work of a Mathura sculptor Dinna by name. He is mentioned as the maker of an inscribed Buddha statuette which I discovered in the winter of 1906-7 in the course of my Kasii excavations. This discovery led me to restore his name also in the inscription on the Nirvana image.f A point of special interest, which from the beginning was noted by students of Mathura sculptures, is the Greek or rather Hellenistic influence which several of them betray. The first piece discovered at Mathura—the so-called “ Silenus” in the Caleutta Museam—was, at once, described as “a relic of Grecian sculpture” and attributed to “an able artist who could not possibly have been a native of Hindustan.” Prinsep speaks of it as “ a piece of sculpture bearing reference to Greek mythology, if not boasting as unequivocally of the beauty and perfection of Grecian sculpture.”t¢ It was, however, apparent that, though the sculpture in question was classical in character, it did not reach even the lowest standard of Greek or Hellenistic art. For this reason Growse rejected Cunningham's theory of the existence of “a small body of Bactrian sculptors who found employment among the wealthy Buddhists at Mathura, as in later days Europeans were employed undee the Mughal emperors.”</p>
+<p>In this connection it is of interest to consider the relationship between the Mathura sculptures and those of the Peshawar district (the ancient Gandhira) which likewise betray classical influence, Oo this point two widely different theories have been advanced. Mr, V.A. Smith&#36; expressed the opinion that “ the Mathura sculptures have very little in common with those of Gandhira and seem to be the work of a different school.” For this school he proposes the term Indo-Hellenic to distinguish it from the Romano-Buddhist schoo! of Gandbira to which he assigns a later date.</p>
+<p>The opposite view is that propounded by M. Foncher|], who ranks first among the students of Buddhist sculpture. According to him, the Mathura school, far from being a direct and earlier expression of Greck influence, received its classical inspiration indirect through Gandhara, The influence of the Greco-Buddhist achool on all later Buddhist art has so clearly been shown in M. Foucher’s standard-work that no doubt can now subsist on this point. Mathura, owing to its geographical position and—TI may add—to its political importance during the Kushana epoch, was the first to feel that influence, ‘This explains the mixed character of the Mathura echool in which we find, on the one hand, a direct continuation of the old-Indian art of Barahat and Sinchi and, on the other hand, the classical influence derived from Gandhara.</p>
+<p>The most important point in which the Mathura school differs from the old-Indian school is the Buddha image. Daring the Maurya period, representations of Buddha, either as detached statues or in bas-reliefs, are wholly unknown. In scenes dealing with episodes of his life, his presence is indicated by some sacred symbol. At Mathura, on the contrary, images of Buddha are exceedingly numerous, and we find him figured both in illustrative and decorative bas-relief, This innovation is, no doubt, due to influence from the North-West ; for all evidence points to the fact that the Buddha image is a creation of the Hellenistic sculptors of Gandhira, This point I wish to discuss more fully io the oext chapter.</p>
+<p>The Mathuri Museum possesses a number of sculptures with scenes of Buddha's life. Here Gandhara influence is evident not only from the oceurrence of the Buddha figure, but also from the treatment of such scenes. The episodes of Buddha’s life are far less numerous and varied than in Grwco-Buddhist sculpture. Most frequent are the four main events of his existence: his birth, enlightenment, first sermon and death, These we find on the slab of the Raj Ghat (no. H, 1; pl. VIa) and onthe stipa drum of the Dhruy Tili (no. N,2), The birth scone we find combined with that of the first bath in which the new-born Buddha (or better Bodhisattva) is being worshipped by the two Naga kings, Nanda and Upananda, who areshown emerging half-way from masonry wells, This treatment seems to be peculiar to the Mathura school. It is true that on Sarnath sculptures also the first bath is usually shown together with the birth. But there we see the two Nigas standing in the air and pouring water over the head of the holy infant,</p>
+<p>Besides the four main events of Buddha's life, there are four episodes of secondary importance which form a favourite subject of Indian art, These are;—the descent from the Heaven of the thirty-three gods, the sub-jugating of the elephant Nalagiri, theofering ofhoney by the monkey, and the miracle of Stayasti. On the stipa drum of Dhray Tila we find, be- SLAB FR</p>
+<p>RAJ</p>
+<p>GGHAT. CoM BuDDHA VISITED BY INDRA. SLAB REPR.</p>
+<p>ait) sides the four main events, four scenes, which, howayer, only partly agree with those four minor epizodes. It would seem that at the time when the Mathura school flourished, the choice of the four minor scenes had not yet been definitely fixed. _ It is surprising that representations of the offering of the monkey are wholly absent, as this event, according to Hiuen Tsiang, was located not only at Vaigali but also st Mathura.</p>
+<p>On the stipe drum of Dhrny Tila these two scenes are replaced by the offering of the four bowls by the Lokapilas and by Indra’s visit to Buddha in the Indragaila Cave. Of this lest scene the Museum possesses two very full representations—oneon the torana lintel no. M, 2, and another on the bas-relief no, H, 11 (pl. VIb). There are certain details in the latter sculpture which leave no doubt that it is an imitation of Grwco-Buddhist work. The peacock over the Buddha figure and the two wild animals in their caves are especially remarkable. On the other hand it should be noticed that the Mathura school has introduced a new element in this secene—Indra’s elephant Airivata, which 1s also found on the replica in the Calentta Museum, This points again to the truly Indian character of the Mathura school. A ecoiwparison of the bas-reliefsin the Mathuri Museum and the exquisite bas-relief of Loriyan Tangai (Swit) in the Calcutta collection will, notwithstanding the points of similarity, serve to emphasise the wide gulf between the Gandhira and Mathura echools, as regards artistic merit. In Gandhara the classical influence is still obvious in the harmonious arrangement of the figures and in the variety of their attitude and expression, At Mathuri the figures are reduced to a few fixed types, and the bas-reliefs representing scenes of Buddha's life, bear distinct evidence of being only clumsy imitations of their Gandharan prototypes.</p>
+<p>These points are also evident in the decorative clements which Mathura borrowed from Gandhara, Here I wish first of all to draw attention to the friezes with garland-carrying figures of which the Museum possesses several specimens (nos. I, 2-6), . These figures are ultimately derived from the garland-carrying Cupids which are found on the sarcopbagi of Hellenistic and Roman art. On the Buddhist monuments of the North-West they are extremely common. “ They are represented,” Griinwedel says, “on string courses, plinths or friezes, as boyish figures carrying garlands or playing between garlands. In the intervening portions lotus-flowers are sometimes introduced, or the intervals are filled in with symbols, animale or birds.’’*<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">29</a></sup></p>
+<p>Grinwedel was the first to point out that the same device, ina modified form, is found on the rail coping of the Amarivati stipa. Here “the boys at play have turned into men who, bearing huge snake-like bodies, advance in studied and graceful attitudes.” A connecting link between Gandhira and Amarivati is supplied at Mathura, where we find the gar- Jand-carriers in an intermediate stage of their development —less classical than in Gandhira and Jess indianised than at Amarivati. It has been noticed above that this device occurs not only in detached fragmeats of friezes of various sizes preserved in the Mathuri Museum, but also on the miniature stipa (no. N, 1; pl. IV). This proves that at Mathura such friezes were indeed used for stipa decoration in exactly the same mapuer as in Gandhira. Another curious instance in which influence of the Greco-Buddhist school of Gandhira is plainly visible is no. I,1 of the Mathuri Museum. Among Gandhara sculptures we often meet with semi-circular or curvilinear pediments divided into yarious compartments by means of eonceptricarches. The centre of each lunulate area thus formed, is occupied by a seated Buddha or Bodhisattva figure, by an alms-bowl or some other object of worship, whilst on both sides we find an equal number of standing or kneeling figures of devotees. At the end of each group of worshippers there is usually a winged Triton, the coil of whose snake-like body effectively fills the narrow end of the lunulate space. If we compare our no. I, 1, it will be evident that it is derived from such pediments, though its shape is different and it cannot have served the same structural purpose. Each side is divided into three luoulate spaces ; in the centre we fin. Buddha and Bodhisattva figures, Buddha's alms-bowl and head-dress each approached on both sides by worshipping figures. But here the latter have become flying Devas of a thoroughly Indian type, and at the end of each group {here is a yawning crocodile, which has replaced the classical Triton. The spandrils are occupied by conventionalised Garudas, Here again we notice how the Mathura school, in copying Gandhira examples, has replaced many classical elements by typical Indian motives. With the bas-relief in question may also be compared the remarkable sculpture excavated by Dr. Fiibrer from the Kaakali Tila and discussed by Professor Biihler.* It evidently served the same purpose, but is much more elaborately carved. It is clear that in the instance just quoted, there is no question of direct Greek or even Hellenisticinfluence. The sculpture is thoroughly<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">30</a></sup> Indian, both*in its general conception and decorative details. But the influence of the Greeo-Buddhist school is upmistakeable. In other instances Mathura has preserved some of the classical elements which eluracterize that rchool, but usually in «a more indianised form, so that without the connecting link in Gandhara, their true origin would be hardly diszernible, ‘This applies also to the garland-carrying figures.</p>
+<p>It is trua that Mathori has produced a few sculptures, such as the Bacchanalian group and the so-called Herakles, of a distinctly classical parentage, though no immediate prototypes can be pointed out in the North-West. It is, however, by no means improbable that some day such prototypes will be found. Those few sculptures which have hitherto received ¢o much attention do not justify us in assuming a direst Greek or Hellenistic influence or even the existence of a body of Bastrian sculptors in anzient Mathura, as Cunningham suggeste {. It ia not impossible that the men who fashionel those so-called Grecian sculpture had inherited their skill from some Greek or Bac‘nan ancestor. But that they were European Greeks, nobody will assert who has one2 set his eyes on a Greek sculpture. A study of Mathura sculpture a3 a whole only confirass the fundamentally Indian character of this school which followed the traditions set by the sculptors of Barahatiand Sinchi. At the same time it received its inspiration partly from the North-West, but here its activity resulted in thoroughly indianising the creations of Gandliira. Not only the stipa drum of Dhruy Tila, the friezes of garland-carrying figures, but every Buddha or Bodhisattva image which Mathura bas produced, bears testimony to this process.</p>
+<p>Apart from the style of the sculptures, there is some more tangible evidence of Gandhara influence having been at work in ancient Mathuri. One sculpture has been found which is not only thoroughly Gandhirian in style, but which is made of the blue schist universally used for Gandhara sculptures. It is the female statue discovered by Bhagvanlal Indraji in the Saptarshi mound and recently returned to Mathuri, There can be no doubt that this sculpture was made in Gandhara and was brought from there (o Mathuré. We may perhaps connect it with the inscribed lion-capital, which epparently was found on the same site, and dates back to the time when Mathura was ruled by foreign satraps. ‘The close relationship between these satraps and those of Taxila must have favoured the intercourse of artists from both places, and we may well assume that the Gandhira figure just mentioned was sent to Mathura by order of the Court. Anyhow, it is evident that the sculptors of Mathura had actual Gandhara sculptures at hand, which they could imitate on the spat. It is not a little curious that in the beginning of Kanishka’s reign we find Mathura, in its turn, sending down images to the sacred sites of the Gangetic Plains, thus setting examples to the sculptors of Benares and Gaya.</p>
+<p>V.—Iconography.*</p>
+<p>The name Buddha was the title given to Siddhartha or Gautama, the founder of the Buddhist religion. It iz a Sanskrit word meaning awakened” or “enlightened.” Other titles of Gautama Buddha are Sakyamuni and Sakyasinka, “the Sage or the Lion of the Sakya race.” The Sakyas were a clan who were settled in the Nepil ‘Tarai, and Buddha’s father was a Sikya chieftain, Suddhodana by name, whose capital was Kapilavastu. It is related that his queen Miya gave birth to the future Buddha in the Lumbini garden not far from Suddhodana’s capital. The site of Buddha’s Nativity is marked by an Asoka pillar which was discovered by Dr. Fiihrer in 1896 near the village of Rummindei in Nepil territory at a distance of 5 miles from the British border. It can best be reached from Dulha in the Basti district. From the inscription on the pillar it is clear that as far back as B.C, 250—the tradition of the Buddha’s birth was aszociated with this spot. Gautama did not really become “ Buddha” until the moment when he attained enlightenment (Sanskrit Bodhi) uader the pipal tree of Bodh Gaya. Up to that time the Buddhist texts designate him as Bodhiactiva, viz. a person predestined to become a Bnoddha. In the texts, Buddha is described as a being of supernatural powers, to whom the goda and demi-gods of ancient India were subject. He is called the Lord (Bhagavan), the Omniscient (Sarvajta), the Suprema (Anuttaru) and the god of gods (Devitideva)| Hereceived the worship due to a deity, and this explains the multitude of Buddha statues found all over India. It must, however, be remembered that the first images of Buddia were made several centuries after his death, In the monuments of the Maurya period, as noted above, the Buddha is invariably represented by a symbol. It is curious that in all probability the Buddha image originated with the Hellenistic sculptors of Gandhira, the present Peshiwar dis-<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">31</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">32</a></sup> BopHIsATTVA STATUETTE FROM KatTra, trict, whoapparently, in fashioning his face, took the Greek sun-god as an example. In any case, the Buddha type found in sculpture, is purely conventional. It is, however, partly based on the Buddhist texts in attributing to Buddha, the thirty-two bodily marks peculiar to agreat man (Sanskrit maha-purtsha). To these belong the protuberance of the skull (Sanskrit ushnisha)—apparently a kind of bump of intelligence—on the top of the head, and the circular mark between the eye-brows (Sanskrit arn) which, at first sight, one might take for a ita or seot-mark. The trentment of the hair—arranged in schematic little enrls turned to the right ~is aleo in accordance with the characteristics of the mahd-purusha, though it would have been more natural to represent Buddha with a shaven head like a Buddbist monk, ‘There are indeed Buddha images of the Kushana period in which this is the case (nos. A, land 4; pl. VIL&amp; XV a), but from the Gupta period onwards we meet only with the curly-headed Buddha. Among the peculiar marks of the Buddha, are also to be reckoned the symbols of the wheel (Sanskrit chakra) and of the three jewels (Sanskrit triratna) visible in the palms and on the soles of the feet.</p>
+<p>The dress of the Buddha ig that of a Buddhist monk*. It consists of three pieces (Sanskrit trichivara): first, the lower garment (antaravdsaka), something like a petticoat, hanging low down and bound to the loins with a girdle;second, the upper garment (uitardsanga), which covers the breast and shoulders and reaches below the knees; and third, the cloak (scaghati) worn over the twounder-garments. On the images, the long folded cloak is naturally most prominent; but the lower garmentis also shown over the lower portion of the legs, and in images of the Gupta period, the girdle is mostly skilfully indicated under the folds of the aaaghaei (cf. nos. A, 3 and 6-10). The treatment of the drapery is of particular interest, as it was evidently derived from classical art th rough Gandbara. The indication of the drapery is indeed foreign to Indian art. Though very common in the Buddha images of Gandhara and Mathura, it is seldom found on those of the Gupta period and of the Middle Ages. In Mathura art the treatment of the robe is much more schematic than in Gandhiara, which reseived its Hellenistic influence more directly.</p>
+<p>Another feeture which the Buddha figure has borrowed from the West is the nimbus. It does not, however, appear in classical art until thetime of Alexander, and belongsoriginally to astral deities. Professor<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">33</a></sup> Griinwedel * remarks that “the nimbus is a purely pictoria) element which, executed in stone, presents n strange appearance, and points in the clearest way to aa old school of painting.” Strangest it seems, if associated with recumbent figures of Buddha in the scene of his Nirvina (nos. H, 1 and 7). The fact that Buddha is always pourtrayed with a halo, points also to his divine rank. It deserves notice that in Gandhira senlpture the nimbus is plain: to this rule there are but few exceptions.+ In the Mathura images of the Kushana period we find regularly a halo with asimple scalloped border (pl. XV), whereas those of the Gupta epoch are distinguished by elaborately carved haloes, which however have retained the scalloped border of the earlier type. A fine specimen of such an ornamental nimbus will be noticed on the standing Buddha image (no. A, 5; pl. 1X) which on the strength of its inscription may be assigned to the time of the (iuptas.~ Ona torso (no. A, 13), apparently of the same period, we find remnants of a halo, enveloping not only the head, but the whole figure,</p>
+<p>Buddha images sre invariably executed in certain conventional attitudes (Sanskrit mudrd, literally “a seal, mark or stamp”) of symbolical meaning. In Mathura sculpture these attitudes are practically limited to two. The standing statues are invariably shown with the right hand raised towards the shoulder, the open palm turned outward. This mudré is known as that of imparting protection (Sanskrit abhayamuadra). Several of the seated ones have the same attitude, It will be remarked that in the statues of the Gupta period (no. A, 5) this attitude is much more graceful and easy than in those of the earlier Kushapa epoch (no. A, 4). In the latter it should be noticed that the stone between the raised hand and the shoulder is not cut away, but carved in a decorative fashion so as to assume the appearance of a cushion. In the images of the Gupta time we find the hand regularly free from the ehoulder. Evidently the sculptors of India had then become familiar with the execution of detached statues, Another point of difference, which may here be noted, ia that the Kushana images are usually carved in the round, while the later ones are always carved in relief projecting from a tack-slab.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">34</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">35</a></sup> Othorseated Buddha images assume the attitude of meditation (dhytinamudra), They are sitting cross-logzed with the soles of the feet turned upward and the two hands resting in the lap, the one upon the other. Besides these two, there are the mudrd; of touching the earth (San3krit bhimi-sparéa-mudrd) and that of expounding the law (diarmachakra-mudra.) The latter particularly symbolizes Baddha’s first sermon at Benares and is consequently very common in the sculptures of Sirnith, but at Mathuri I do not kaow of a single instance. In the representation of the fir-t sermon onthe miniature sliipa drum of Dhray Tila (no. N, 2e) we find the Buddha seated in the act of turning a wheel plaved at his side. In the previous scene (6) of his ealightenment, Buddha is rightly shown touching the earth with his right hand in order to call her to bear witness to his mevitorious deels, butit is the only instanze of this mudra kuownin Mathura scalpture.* Apparently thoeano. of thea mudrda was not yet fixed at the time when the Mathura school foarished.</p>
+<p>Asearly a3 the time of Asoka, there existe among Buddhists the belief that previous to Gautama, there had been a number of other Barldhas, who, like him, had presche 1 the law to save mankind from suffering, Both the northern and southern texts mention six prelece:sora of Gantama, and at Nigliva in the Nepal Tarai an ASoka pillar has been found which was erected at the reputed birth-plaze of one of thaze previous Buddhas, Atthe same time, it was believed that after Gautama Bad tha there was to be another Buddha of the name of Maitreya. This future Saviour became very soon an important figure in Buldbist worship.</p>
+<p>In later Buddhist iconography, the various Buddhas ara all similar in appearance. They are only distinguished by their gesture (mudrd) and by a peculiar cognizance. But from the above remark it will be clear that no sue) distinction existe! at Mathura, eo that it is impossible to tell whether a certain image represeats Gautama vor some other Tiuddha.</p>
+<p>With the future Buddha Maitreys, however, the case stands different. He is still a Bodhisattva and is therefore represented not in monk’s dress but in royal attire. We know that Gautama was a prince before he became a Buddha; it is, tharefore, only natural that the future Buddha Maitreya should be represented under the same aspect. He is, moreover, usually distinguished by an attribute—asmall vessel in his left<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">36</a></sup> hand, This has been explained as an ointment vessel to mark his royal rank, The same attribute issometimes held by the Bodhisattva figures of Gandhira. We find it also in the left hand of a statuette (no. A, 43; pl. XV a) in the Mathuri Museum, and for this reason I feel inclined to identify it with the future Buddha Maitreya.</p>
+<p>Both the Northero and Southern Buddhists, recognize Maitreya the future Buddha, but it is a distingnishing feature of the Northern echool that it has adopted a plurality of velestial Bodhisattvas, among whom Avalokitesvara takes a prominent place. In mediaeval Buddhist sculpture Gautama Buddha is asnally attended by Maitreya and Avalokitevara, and numerous images of these and other Bodhisa'tyas found at Bodh Gaya, Sarnath and other important Buddhist sites show the great popularity of these divinities in mediaeval Buddhism.</p>
+<p>The Mathuri sculptures, however, point to the fact that during the Kushana period this Bodhisattva cult was not yet developed. The statuettes, no. A, 43 and 65 of the Mathura Mnseum are the only figures which can be identified with Maitreya. Ido not know of any representation of Avalokitesvara, not to speak of other less popular Bodhisattyas, Even those well-known groups of a seated Buddha between two stand ing Bodhisattvas, so common in later Buddhist art, do not seem to occur at Mathura. This is the more remarkable, as such triads were already known in Gandhara.</p>
+<p>Ina previous chapter I have mentioned the two colossal statues of Sirnith and Sahéfh-Mahéth, which were erected at those places by Bala, a Buddhist frisr from Mathura. In the inscriptions on these images they ara distinctly marked as Bodhisattvas, but their aspect is totally different from that of the celestial Bodhisattvas of later Buddhist art, They wear a very plain dress, consisting of a kind of petticoat and a thin upper garment thrown over the left shoulder, and haye neither diadem nor ornaments. They haye indeed the appearance of Buddha figures without a monk’s robe.</p>
+<p>The fact that these two colossal statues were set up at places intimately connected with the legend of Gautama Buddha “on the Promenate of the Lord” (Bhagavato Chaikrame), aa the inscriptions say, makes it highly probable that they were meont for the historical Bodhisattva Gautama before he attained Buddha-hood. The Sarnath image has a small lion figure between its feet, and we may assume that this refers tohia appellation Sikyasimha “the lion among the Sikyas.” I may note that standing Bodhisattva images of the Kushana period frequently have such symbols, placed between their feet, the meuning of which remains as yet unexplained. Among the sculptures preseryel in the Mathuri Mu:eum there is a statue (no, A, 40) which in its style and attitude betrays a close affinity to the Bodhisattvas of Sarnath and Sahéth-Muhéth. Unfortunately, the head and arms of this image are missing, but there can be little doubt that it likewise represents a Bodhisattva and belongs to the Kushana period. Whether it is meant for Gautama, Maitreya or some other Bodhisattva, it is impossible to decide, but it is moteworthy that, unlike the Bodhisattvas of Sarnith and Sahéth-Mahéth, the figure wears ornaments.</p>
+<p>With these figures may also be compared a life-size statue said to lrave been found among the ruins of Gan@éra about 3 mile: north-west of Mathura and now in the Lucknow Museum.* The head and feet are lost, but both the arms are preserved. They exhibit the stiff posture peculiar to the Bodhisattvas of Siraath and Sahdth-Mahégh: the left fist is placed against the hip and the right hand is raised at the height of the shoulder, the palm turned outward. It is the gesture which in Buddhist iconography symbolises, ai we saw, the granting of protection. We notice here also this peculiarity that the riglt hand is not carved in the round, but connected with the shoulder, the stone being carved so as io assume the appearance of a cushion against which the band seems to rest. ‘The Lusknow image wearaa necklace and bracelets ; the dress consists of a @Adti and an upper garment arranged in the same fashion as on Bodhisattva figures like no, A, 40 of the Mathura Museum. But the girdle here assumes the aspect of a thick cord tiel together in front and hanging down between the knees in a decorative tassel. A similar girdle is peculiar to the Bodhisattva figares of Gandhira. The similarity in altitude and dress also makes it highly probable that these were the prototypes from which the Bodhissttva images of Mathura are ultimately derived.</p>
+<p>The Ganésri image waz supposed by Dr. Failrer to represent the Tirtharnkara Vardhamina, but Mr. V. A. Smith rightly points out that there is no foundation for this identification. I have little doubt that this figure also is a Bodhisattva image, thouzh I do not venture to suggest the name of any particular Bodhisattva. Possibly another statuet at</p>
+<p>*V. A. Smith, op, cif, plate LAXXVIL The village of Gunéira les some 3 miles due west of the Katra, north of the Govardhan road, ‘The sculptoral remains foond there are distinctly Buddhist.</p>
+<p>tv. A, Smith, op. cif. plate LEXXIX, Luckuow, said to originate from the Kan kali Tila, represents a Bodhisattva, though the attitude is different (vara-mudr4) and the apparel of a much richer kind.</p>
+<p>The evidence afforded by the standing images would seem to justify usin framing the following rule: images in full monk’s dress including the robe (sanghati) are Buddha figures ; those of the Sarnath type in monk’s dress without robe, represent Gautams as Bodhisattva, while those in secular dress and royal ornaments, like that of Ganésri, are other Bodhisattyas But a serious difficulty presents itself, if we extend our survey to the seated images. The Mathura Museum possesses two statuettes (nos. A, 1 and 2; pl. VIL &amp; VIIT), one from the Katri and the other from Anyor, both of which are inscribed and must belong to the early Kushana period. The Katri image is in a perfect state of preservation, whereas that of Anyor has lost its head and right arm. ‘The two figures are exactly similar in dresa and attitude; yet the inscriptions designate the one as a Bodhisattva and the other a3 a Buddha image. It should be noticed that in both cases the back-slab displays the foliage of the pipal tree (ficus religiosa) so that both figures undoubtedly represent Gantama—the one before and the other after the bodhi, a3 would appear from the inscriptions. Butin the sealptures themselves this difference is not indicated, unless we are to assume that it was expressed in the head. On the pedestal of the Katra statuette we notice three lions. The two at the sides, which occupy their usual position, are probably indicative of the throne (Sanskrit simhasana literally “lion’s seat’), but the third, placed in tie centre, may here have the same meaning as on the Bodhisattvastatue of Siroaith and mark the image as that of “the Lion among the Sikyas,” ‘The four attending figures—two chauri carriers and two celestials—are common in later Budlhistart, but there the standing figures are replaced by the Bodhisativas Avalokitesvara and Maitreya. The Kafri statuette possesses the distinctive marks of the Buddha referred to above: the excrescence of the skull (ushaisha), the mark between the brows (Gry@) and the symbols on the palm and solex. We are thus led to the conciusion that, in seated images at least, the Mathura sculptors of the early Kushana periol made no distinction between Gautama the Bodhisattva and Gautama the Buddha, The Museum possesses a statuette (no, A, 21; pl. XVI), which was obtained from the Sitala Ghati and belongs to a somewhat later period.*<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">37</a></sup> Buppua STATUETTE FROM ANYOR.</p>
+<p>ors) It is clad in an ample robe which covers both shoulders,and may, therefore, safely be identified a3 a Buddha. The most interesting feature is the pedestal on which we find a seated Bodhisattva with figures of worshippers standing on both sides. Such a devotional scene is commonly found on Buddha images from Gandhara, and we cannot but conclude that here we have another element borrowed from the North-West. The Bodhisattva type in secular attire is also represented by a seated statuette (mo. A, 45; pl. X), the head and right armof which are unfortunately broken. It is represented in the attitude of meditation (dhyana-mudra), asindicated by the position of the hands resting in the lap. The goles of the feet are marked with the symbols found iu Buddha figures, while a circular halo with scalloped border is still traceable, The dress is similar to that of standing Bodhisattva figures, particularly to that of the Gandsra statue. We notice the cord-like girdle. the tasseled ends of which are displayed on the top of the pedestal. Especially interesting are the ornaments—the flat torque, the heayy necklace with a clasp of makara heals, the string of amulet-holders passing under the right arm, and the bracelets with plaques bearing a figure of Vishnu (7) astride on a Garuda. I now wish to offer a few remarks regarding images of Jinaa or Tirtharnkaras, the patriarchs—twenty-four in number—-of the Jainas. As stated above, the great Jaina site of Mathura is the Kankali Tila, where Dr. Fiihrer excavated a large number of 'Tirthamkara figures varying in size and in date, These have all been deposited in the Lucknow Museum. The Mathura collection contains more than eighty pieces (Section B), but they are mostly broken or defaced. The ‘Tirthamkara image is in all probability a purely Indian creation ; at least it does not bear any mark of classical influence and we find such figures on “ tablets of homage” which, from their inscriptions, appear to belong to atime anterior to Kushanarule*. The most striking feature of the Tirtharnkara figure is its nudity, by which it can easily be distinguished from Buddha and Bodhisattva images, This remark, however, is only true with regard to images of the Digambara or “‘Skyclad” sect, whereas the Syetimbaras represent theirs as clothed and decorate them with crowns and ornaments. ‘Those in the Mathura Museum belong all to the former class. The Jina has symbols not only on the palms and soles, but also in the centre of the breast, The hair is usually arranged in short curls in the shape of spirals turned</p>
+<p>*V. A, Smith, Jain Stipa, plates VII, 1X ond X, towards the right, as is also the ease with mosh Buddha images. But in the earlier specimens we find sometimes a different treatment: the hair assumes the appearance of a periwig, or it bangs down on the shoulders in straight locks. In the latter instance we have probably to deal with a particular patriarch. In contradistinction with the Buddhas, the earlier Tirthathkaras have neither ushnisha nor irna, but those of the later part of the Middle-Ages have a distinct excrescence on the top of the head.</p>
+<p>The attitude of the sealed images is invariably that of meditation (dhyana-mudra), the hands being placed in the lap. In artistic merit these Jain images are far inferior to those of the Buddhists; their conventionalism and uniformity will appall even the most enthusiastic admirer of Indian art. This does not imply that in the course of time they have undergone no change.</p>
+<p>A specimen of the earlier type is no. B, 4 (pl. XI), which bears an inscription dated in the reign of the Kushaya king Vasudeva. The pedestal,on which the inscription is incised, deserves special notice. Between the two lions, which, as usual, are placed at both sides to indicate the throne or “ lion-seat,” there is a bas-relief representing a wheel of the Jaw and a number of worshippers arranged in two groups at both sides of it. Such devotional scenes are commonly found on the pedestals of Tirtharhkara figures of the Kushana period. They occur also on the bases of Buddha images, as appears from the instance above quoted, in which, however, the object of worship in the centre is not a wheel, but a Bodhisattva. There is some reason to assume that in both cases the figures of devotees carved on the pedestal represent the actual donors of the sculpture.</p>
+<p>A Tirtharhkara image of a somewhat later date is the seated colossus no. B, 1, the provenance of which is unknown. It displays the same characteristics as the one of Vasudeva’s reign just described; but the elaborate nimbus leads me to attribute it to the Gupta period. The standing Jain images are, if possible, even more devoid of grace and expression than the seated ones. The treatment of the arms, stretched out along the body, is particularly stiff and inartistic. I must make special mention of the four-fold Jaina figures (the inscriptions designate them as pratima sarvato bhadrikd “an image auspicious on every side”), of which the Museum possesses several specimens.* They consist of a block, square in section, on each of the four faces</p>
+<p>(*) Cf. Smith, op. cif, plate X c, carved with a Tirtharhkara either seated or standing. The four corners of the pedestal are often occupied by figurines of human devotees. It deserves notice that usually one of the four Jinas is distinguished by a enake-hood expanded over his head, and another by long hair falling down on the shoulders in straight locks, whereas the remaining two have the usual type with curly hair and nimbus. The figure with the snake-hood must represent either Supiréva the 7th or Pirévaniths the 28rd Tirtharmkarn*</p>
+<p>It should be noticed that in the earlier Jain soulptures of the Kushana and Gupta periods there is nothing to distinguish the individual Tirthamkaras, except the snake-hood in the case of Supfréva and Parkvanatha. The name of the pontiff represented is, however, sometime: recorded in the inscription incized on the base of the statue,</p>
+<p>In mediaeval sculpture there is usually a symbol or cognizance (Sanskrit chihna, lifichhana) carved on the pedestal, to show which ‘Tirthamkara the image represents.t Thus we find a bull as emblem of Rishabhanatha or Adinatha the first Tirthathkara (no. B, 21). The Jain sculptures of this period are often very elaborate, the main figure being surrounded by numerous attendants—chauri bearers standing at his sides, kneeling devotees and crouching goblins (Yaksha) with the usual lions on the pedestal and garland-carrying celestials and elephant-riders on both sides of the triple umbrella placed over his head, Very often we find twenty-three miniature Tirtharnkaras, arranged along the sides and top of the back-slab, which together with the main figure complete the full number of Jain patriarchs.t Finally, a few words may be said about the representations of the demi-gods, called Yakshas and Nagas, which form the third section (C) of the Mathura collection. The Yakshas are comparable with the goblins of Western mythology. They are misshapen dwarfs who guard the treasures of the northern mountains, and their king is Kubera, the god of wealth, They are usually malignant of disposition and sometimes even feeding on human flesh; but the benign influence of the Buddha's teaching makes them forego their cruel habits. In architecture they appear frequently as Atlantes, for instance on one of the foranas of Sinchi. A<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">38</a></sup> good specimen of a Yaksha is the crouching figure (no. C, 3; pl. XIV) of the Museum collection. We may perhaps assume that the colossal Parkham statue (no. C, 1; pl. XII) alao representsa Yaksha, though it is not designated as such in the inscription. In the famous Bacchanalian sculpture (no. C,2; pl. XIII), I recognise groups of Yakshas and Yakshis (female Yakshas), the corpulent figure seated on a low rock (Kailisa?) being their king Kubera. This I infer from certain statuettes (nos. C, 4 and 5), apparently later in date but similar in subjeei, in which the main figure holds a moneybag, the typical attribute of the god of wealth, It is not impossible that the Faun-like figures standing under trees (nos. C, 18 and J, 7; pl. XX{I a), one of which seems to hold a bag, represent Yakshas, though of a much more pleasing appearance than the deformed dwarfs figured elsewhere, Tue changeable mool of these mountain spirits is thus apparently expressed in plastic art also.</p>
+<p>The Yakshis lived certainly in the imagination of ancient India as beings of beauty. Inthe Mabibharata* we hear the messenger of the wicked king of Sindh address Draupadi, the sponse of the five Pindayas, in the following terms: “ Who art thou that, bending down the branch uf the kadamba tree, shinest lonely in the hermitage, sparkling like, at night, a flame of fire shaken by the breeze, oh well-browed one! Exceedingly art thou vested with beauty, yet nothing fearest thou here in the forest. Art thou a goddess or a Yakshi or a Dinayi or a celestial nymph ora fair Daitya dameel ora beautions maiden of the Niga king or a night-wandering (Rikshasi) woman wandering in the wood?” On the gates of Barahat there are female figures which the inscriptions describe as Yakshis, and itis not unlikely that the lascivious nymphs standing on dwarfs which decorate the railing pillars of Mathuri are also meant for such semi-divine beauties. It will be noticed that their attitude is exactly that of Draupadi “bending down a branch of the kadamba tree.”</p>
+<p>In this connection I may draw attention toa railing pillar (no. J, 55) carved with a female figure leaning in « graceful attitude against the trunk of a flowering agoka tree, It seems that the sculptor has intended here to illustrate the poetical conception, frequently referred to in old Indian lyrics, of the agoka tree induced to burst into bloom by the touch of the left foot of a fair woman. It will be seen that on the sculpture the figure stands with her left foot placed against the trunk of the tree.<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">39</a></sup> Kalidasa alludes to it when in his “ Clond Messenger” he makes the exiled Yaksha say :*</p>
+<p>* Profuse agoka sheds its radiant flower,</p>
+<p>And budding keawra adorns the bower;</p>
+<p>These are my rivals, for the oue would greet,</p>
+<p>As I would willingly, my charmer’s feet,</p>
+<p>And with my fondness, would the other sip,</p>
+<p>The grateful nectar of her honied lip.”</p>
+<p>It should be remembered that in this passage there is question of a Yakshi, though in Sanskrit poetry ¢.g., in the play “ Malavika and Agnimitra” the ceremony of “kicking the aioka” is usually performed by mortal women.</p>
+<p>The Nagas play a not less conspienous part in Indian lore than the Yakshas. The name Naga is usually rendered by “Snake-god’’ or “Serpent-god.” But, though in soulpture they are almost invariably figured with a snake-hood expanded over their head, they have the character of water-spirits both in the ancient legends and in the popular worship of to-day.f They are believed to dwell in spriags, Inkes and tanks, and have the power to yieldrain. In this respect they are benevolent deities. But, if roused to anger, they hurl down rocks from the mountain tops and destroy fair cities garlanded with grain. Naga images can easily be recognised from the canopy of five or seven snake heads, but it has already been noticed that the Tirtharhkaras Suparéva and Piréva wear the came emblem. The Museum possesses a life-size statue (no. C, 18) which in an inscription incised on the back is denoted as a Naga. It was erected during the reign of Huvishka and in the 40th year of Kanishka’s era, The Naga is figured with his right hand raised over the head, as if about to strike. The left hand, which is broken, must have held a cup. This we may infer from a comparison with another smaller Naga image (no, C,15) which Mr. Growse erroneously identified as Balarama, the elder brother of Krishna. Mr, Growse was led to this identification by the circumstance that such ancient Naga figures are now-a-days regularly worshipped as Diu-ji, the popular appellation of Balarama. It is not a little curious that modern images of this deity, such as the white marble statuette (no. D, 36) which was manufactured at Brindaban, are exact copies of the Nagas of the Kushana period. In this connection it is interesting to note that, according to the Puranic accounts, Balarima was an incarnation of Sesha-naga, and that at the time of his death a large show-white snake was seen issuing from his mouth, Are we to assume that the elder brother of Krishna started his career as u simple “‘ Suake-god ?”</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="709" height="991">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="726" height="992">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="710" height="990">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="708" height="992">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="708" height="968">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="685" height="985">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0056.jpg" alt="Page 56 of the scan: a picture, a plate or a page with little text." loading="lazy" width="731" height="988">
+<figcaption><strong>Scan page 56.</strong> Page 56 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="705" height="988">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0062.jpg" alt="Page 62 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1012">
+<figcaption><strong>Scan page 62.</strong> Page 62 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="721" height="1007">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0068.jpg" alt="Page 68 of the scan: a picture, a plate or a page with little text." loading="lazy" width="694" height="1004">
+<figcaption><strong>Scan page 68.</strong> Page 68 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="737" height="1005">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0076.jpg" alt="Page 76 of the scan: a picture, a plate or a page with little text." loading="lazy" width="732" height="1004">
+<figcaption><strong>Scan page 76.</strong> Page 76 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="737" height="1005">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 24–83 of the <a href="https://archive.org/details/in.gov.ignca.22444">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>[Skt.] 2nd ed, pp. 152 ff. ; 3rd ed. pp. 163 ££. Cf. also Indian Antiquery, Vol.</p>
+<p>+The figure 50,000 mentioned in Indian Antiquary, Vol. VI, p. 216, as the awount spent before 1857, is evidently due to a misprint, “@ Upon the word musalsa?, which is used hero to denote nrabesque carving, the late Mr. Blochmann communicated the following note:—“'The Arnbic nafafa means "Lo pant, and the Intensive form of the verb has either the same signification or that of ‘causing to sppear like plants,’ hence musadia? comen to moan ‘traced with flowers,’ and may be compared with mushajjar, ‘caused to appear like trees,’ which is the word applied to silk with tred-patterns on it, like the more common dwfasddr."&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Note by Man Mohan Lal, Secretary, Manieipal Board, Muttes, dated the 15th Derocabie 1999. =&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Government Order P. W. 0. no. 294M,/222, dated Eth February 1909, to the Commis sioner of the Agra Division. It appeara that a complaint made in November 1809 by Babo [Skt.] C. Mokharji sbout the neglected state of the Mathuri Museuw first drew the attention of the Local Government to the matter.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Si it the above, the collection has been considoral iy by. made by Pandit Wuibe Kiisboe, the necessary funds having been placed at his disposal by Mr. J. H, Marsball, Director-Genaral of Archaeology.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Anderson, Cafalogee p. 180 Tf no M,l 5a. Conningham, 4. [Skt.] Vol. III, p. 21, plate [Skt.] Borges, Ancient Monuments, plate 69, Cf.also Kittoe, J. a. 8.2. Vol. XVI (1847) p, 335,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>ne * Cunningham, A. 5. BR. Vol. 1, p. 237, and Vol. 111, p. 15; plates 1V and XII A and’ B. Tho inscription found by Cunningham (4. 8. 8. Vol. 111, p, 37, no, 24, plate XVI) bus been edited by Fleet, Gupta Zuscriptions, p. 25 ff. no, 4,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Tavernier, Feyager (Paris, 1678) Vol. 11, p. 71. Bernier, Popages (Amsterdam, 1690) Vol. 11, p. 76, Manucci, Storia de Megor (transl: Irvine) Vol. J, p. 208 f, “an *, anejent Hindi town called Matora (Mathara) distant ee leagues from Agroh where thére is an imposing temple,’ Cf, Proc 4.8. B. for 1874 p. 15.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>That marked with the nomoral 118 is no. 3,15 of the Mathurii Museum, the other is at Locknow (no, B91). +See beneath nos, P, 20-52. [Skt.] Growse was Joint Magistrate under Mr. Hardinge whom he succeeded as Colloctor. (The “ Hardinge Gate” is dated A.D. 1870), He was transferred to Bulandshahr early jn 1877. The excavation was probably done in the famine year 1877-8, two on either side at the beck.” *Canninghim, 4.4.2. Vol. 11], p. 80, no. 22 and Fleet, Gupfa Jager, p. 202 ff. no. 63.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Bibler, Ep. Jad. Vol. I, p. 890,00. [Skt.] where it is erroneously stated that the slab waa found in the Kadkili [Skt.] Cy. Growes, Mathura, 2nd ed, p. 108 and facsimile, t Ibis in the Lucknow Museum (no, B, 15),&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>4.8, RB, Vol, I, p. 239. Anderson, Catalogue, part I, pp. 178-179. The inscriptions on thesa ten pillar-bases have lately been re-edited by Baba [Skt.] D, Banerji in Jowrnal and Proceedings Asiatic Society of Bengal (New Series) Vol. V, no. 7 7 1909, p. aa7f&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>4. 5. B, Vol. XVII, p, 107.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Growso, Afatdurd 2nd ed. p. 109, gives o list of eight sculptures discovered iu the Kadkali Tila, some of which are now in the Museum, The northern portion of the mound was apparently examined by Mr, Growee in 1875,&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Growse, Mafhurd p.119, mentions on image dated saneat 1194; Filrer, frorin eial Museum Report 1995-9 “ four basements of Jina statues inscribed savieal 11347" and ie that for 1890-1 “two colossal images with the dates sameat 1035( read 1038) and 1134 found in 1889 and another donative inscription dated sameat 1080," These three are in the Lueknow Museum.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>4 8, #, Vol. U1, p. 31, Growse, Mothard, 3rd ed, p, 120. The numeral in question appeare to mo to be 30,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Ancient Monuments, plates 68-59,&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>According to Growse (Mathura p. 122) the site is named after o rest-house fohaurdrd)</p>
+<p>which once stood on this spot. td. 5. B., Vol. [Skt.] p. 18, plate [Skt.] Andereon, Crfalegue, part I, p. 180. noted that the central figure is not a Buddha, but a ‘Tirthaznkara.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Mathurd, 2nd ed. p, 1l4and J, 4, 3.B. Vol. XLVI p, 119, plate XX. The fragment is no longer traceable. It is also shown on no, B41 of the iodine Mesvumn (Dr. Bloch’s Listy p35 photographic negatives of the&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>They may perhaps be identified with nos, , 29 and 34, *Growse, Mathura 20d ed, p. 154, Grd ed. p. 165 and Ind. Ant. Vol. VI, p. 217. Mathura p.169 ond J... 8. B. Vol. XLIV (1875), part I, p. 214 £; plate [Skt.] The ideatifention at this sculpture with Balarama, proposed by Growee, cannot bo maintained. 4. 5, B., Vol, XV, p. 107 Ef. plates XXX and XXXI and Vol. XX p. 90 ff, *Anderson, Catalogue, part 1, p 190 no. M, 17. +4. 8. B. Vol. XX, p. 36. Cf. Growse, Ind. Ant, Vol, VI, p. 218. TAnderson, Cafalogwe Part I,p.185, J. 4. 8.2. (N.8,) Vol. V, no, 7, 1909, p. 299 po, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Tho pnaeages regarding the Kaikili Tili from the Museam Beperts will bo foandia [Skt.] A. Smith, The Join Sips of Mafhora pp. 3—4,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Minutes of the Managing Commitiee, Provincial Museum, Lucknow, 1885-9, pp, 136-137, 1889-90, pp. 102-103 and pp. 232-233,</p>
+<p>tadanwal Progress Report of tia Archaeological Surecy, Circle North- Wealern Provinces and Owd5, for the year ending 90/4 June 1006, pp. 1-2.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Growae, Maliurd, p. 118, “Cf Foucher, L'ar! gréeo-bomddhigue da Gandidra, Vol I, pp. 46—68, Fergusson, History of Indian and Eastern Arediteeture (London 1899) chapter [Skt.] PP. a&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>For this member we use the Burmese term Ati.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Ind.‘ Ant. Vol. XXXII (1903) p. 385.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>On the Mathura railings of, Cunningham, 4.8.2. Vol. 11, pp. 23-25. The Sanakrit-Pa'i term fora railing appears to be vedi, cedikd of, A. [Skt.] Vol, Il, p. 38, no, 21, plate XVI ond Mahdeanso (ed, Turnour) p. 228.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>*A jafoks or “dirtd-atory” ia a story relating to some previous existence of the Buddha, They forms special section of the Pali canon and have also been preserved in a Sanskrit collection known as Jéfakamald,</p>
+<p>t Cf, A. 8, RB. for 1906-7, pp. 155-157 pl. Ll and BB. F. B. O. Vol, VIII (1908) pp, b25— 550, A, Foucher, E’art gréco-douddhigue du Gandidra, p. 216, f. fig. 03,&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Ep. Ind, Vol, IX pp. 14] and 148,&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>*Ep. Ind. Vol, VIII, p, 182.</p>
+<p>TG/ my paper The Mathura Solool of Sculpture in the Anawal Report of the Arehacological Survey sor 1006-7, pp. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Ep. Ind, Vol. [Skt.] pp, 173—183, Mahabodhi, p. 53 f. plata XXV. It is now in the Caleatta Museum, 4, 8. BR. for 1006-7, pp. 49 7. J. A. 8, B. Vol. [Skt.] (1836) pp. 567—570. J. A, 8. B. Vol. [Skt.] (1839) Part I, pp. 140 and 156, Hort gréco-bonddbigaa du Gandddra, p- 22d.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Buddhist Art in India, p.143,&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Ep. Ind, Vol. 11, p. SLY, [Skt.] A. Smith, Jain Stipa, plates XIX and XX. *&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>CL—-Griow del-Borgess, Buddhist Apt ia India (Loudon 1901) pp. 198—177 and Foucher, Etude aur UiconograpAie bouddhique de Inde (Paris 1900) pp. 76—05+,&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>Ci—Kern, Manual of Indian Buddhism (Strassburg 18y6) p. 63.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Kern, op. cif. pp. 72-80.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>BuddAistische Kans? in Jadiea (Berlin 1909) p. 83. Tho passage has been misinterpreted in the English version, p. 86 f.Cf. aleo Drouin, Rerwe awmismatigue, series LV, Vol. V. 1901, pp. 154-166 (transl. Sad, Ant, Vol. XXXII (1903) pp, 427-— 432),&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Cf. Buddhist Art in India, fig. 143,</p>
+<p>f Another specimen from Sarnath is reproduced 4. 8, 2B, 1904-5, plate RE1Xe.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>There is susther instance in 9 sculpture no. Lb 208 of the Lucknow Museum, bt. 1" 1047 width 4’ 1} representing o series of scones, namely, 1. The sun god on a chariot with four horses, 2, The Hodié, 3. Tho firat sermon, 4, UTodra’s visit, Rest missing. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Compare the similar inscribed statuette from Sabéth which was presented by Simbadera, achiof of Siketa or Ayodbya, Ik appears tobe late Kushanaor carly Gupta. J..R. A. 3. for 1909, p. 1065, pl. 1il, b.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>[Skt.] In later Jain iconography Supariva base five-fold and Piréva a seven-fold smakehood. [Skt.] Burgess, Digamfara Jaina Jeonography, Ind, dat, Vol, XXXII, pp, 459—404 and Progress Report, Archi. Survey, Northern Cirele, for 1903-4, p, 61 £, [Skt.] Smith, op. cit, plates XCIV and [Skt.]&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Bopp, Dilucium cum triéue aliis Mahdbidrati pracstantissimis episodiis (Berlin, 1992) Ft. I, p- 51, [Skt.] stents 76 (od. Stensler, p- 16). Lbave quoted Wilson's version. Cf. also Raghueamés [Skt.] 62 and Bobtlingk, Indiwhe Sprache let, ed. 2580 (Kaeyaprakasa 105). +Fora different theory eee C. F, Oldham, Serpent Worship in India, J. B. A. 8. for 1891, pp. 361—892.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="bibliography-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: BIBLIOGRAPHY.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+BIBLIOGRAPHY.
+</div>
+</div>
+</a>
+<a href="catalogue.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CATALOGUE.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CATALOGUE.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

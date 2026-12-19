@@ -1,0 +1,622 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-history-3/rare-history-3/lib-ic-2663505-text/geodesy.html">
+<link rel="prev" href="geology.html">
+<link rel="next" href="botany.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5d3d6290dc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. GEODESY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-geodesy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. GEODESY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report of the Board of Scientific Advice for India for the Year (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-board-of-scientific-advice-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual Report of the Board of Scientific Advice for India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-for-1912-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT FOR 1912-13
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryeconomic.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. APPLIED CHEMISTRY—ECONOMIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryagricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APPLIED CHEMISTRY—AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="applied-chemistryforest.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APPLIED CHEMISTRY—FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. METEOROLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="terrestrial-magnetism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TERRESTRIAL MAGNETISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. GEODESY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="geodesy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. GEODESY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 GEODESY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BOTANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-economic-botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. II.—ECONOMIC BOTANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mycology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MYCOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-agricultural-bacteriology.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. IV.—AGRICULTURAL BACTERIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sylviculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SYLVICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-economic-forest-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. II.—ECONOMIC FOREST PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-zoology.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. GENERAL ZOOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="zoologyeconomic.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ZOOLOGY—ECONOMIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veterinary-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VETERINARY SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-research-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MEDICAL RESEARCH WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="departmental-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+Departmental Publications
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-geodesy" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 GEODESY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-geodesy">Chapter 8: GEODESY<a class="headerlink" href="#chapter-8-geodesy" title="Permanent link">&para;</a></h1>
+<h2 id="81-geodesy">8.1 GEODESY<a class="headerlink" href="#81-geodesy" title="Permanent link">&para;</a></h2>
+<p>LIEUTENANT-COLONEL G. P. LENOX-CONYNGHAM, R.E.,</p>
+<p>Superintendent of the Trigonometricat Survey.</p>
+<p>PRINCIPAL TRIANGULATION,</p>
+<p>Bengal and Madras.</p>
+<p>Orissa Division and Ganjam District. The Sambalpur Series.</p>
+<p>At the time of submission of last year’s report to the Board of Scientific Advice, this series, which emanates from the Caleutta Longitudinal Series in latitude 23° 30’, longitude 85°, had been carried southward along the meridian of 84° as far as latitude 22°, to a point about 30 miles north of Sambalpur. During the season 1912-18, the series has been extended, still following the same meridian, through Sambalpur, the Orissa Feudatory States, the Khondmals and into the Ganjam District of the Madras Presidency, reaching a mean latitude of 19° 30’.</p>
+<p>The heavily wooded, inhospitable, tractless country through which the triangulation had to be carried, put many difficulties in the path of the observer and gave promise of but slow progress. Nevertheless, two quadrilaterals, two tetragons and one hexagon were fully completed while a third quadrilateral was partially observed, extending the series by 167 miles. The area covered by these figures is 5,014 square miles. The observations were made with Messrs. Troughton and Simm’s 12 inch micrometer theodolite No. V. The average triangular error exhibited by the 22 triangles is small, 0°185", the largest triangular error amounting to only 0°564’. Two astronomical azimuths were observed, one at Sendur in latitude 20° 16’ and the second at Andhari in latitude 21° 59’. After March 15th, no observing was possible on account of the haze and the smoke of forest fires, and operations had to be suspended. Of this series, three more figures remain to be completed to effect a junction with the East Coast Series in the neighbourhood of Parlgkimedi.</p>
+<p>SECONDARY TRIANGULATION,</p>
+<p>Central Provinces. Nimar and Betul Districts and Central India Agency. (Indore State.)</p>
+<p>To meet present topographical needs, secondary operations were commenced in the western portion of the Central Provinces and in the Centra] India Agency.</p>
+<p>The Khandwa Series</p>
+<p>This series, 141 miles in length, has been carried along the parallel of 22° between the Great Are Series in longitude 78° and the Khanpisura Series in longitude 75°. It consists of 22 triangles covering an area of 1,820 square miles.</p>
+<p>The observations were made with an 8 inch micrometer theodolite. The average triangular error was found to be 1°41".</p>
+<p>The Akola Series.</p>
+<p>This is a meridional series emanating from the Khandwa series in longitude 76° 30’. During 1912-13, only the first four stations were selected and built. The series will be carried southwards during 1913-14 to effect a junction with the Bir Series in latitude 19°.</p>
+<p>Eastern Bengal and Assam.</p>
+<p>The Manipur Series. A commencement has been made on a secondary series which will connect the Assam Valley triangulation with the Manipur Meridional Series. It will eventually form part of the laiter and the observations have, therefore, been carried out with a 12 inch theodolite similar to that used on the Manipur Meridional Series. In March, low-lying haze covered the country through which the triangulation was being carried and rendered further observations impossible. Had it not been for the unfavourable atmospheric conditions, the series would have been completed. Seven triangles still remain to be observed.</p>
+<p>Khasi Hills. The Khasi-Garo Hills Series. In 1909-10, the Khasi and Jaintia Hills secondary series were run west and east from the Eastern Frontier Series in latitude 25° 80’. As, however, this latter series was known to have been seriously disturbed by the earthquake of 1897, the positions of stations of the secondary series could he considered as only provisional until a connection could be made with a principal series further to the westward, out of the disturbed area. The opportunity to effect this connection was not forthcoming till this last season, when the Garo Hills secondary series was completed, joining up the Khasi and Jaintia Hills series with the Brahmaputra Meridional Series. The co-ordinates of points of all three secondary series will be recomputed, using the data afforded by the latter principal series.</p>
+<p>Bombay.</p>
+<p>Bombay City and Island Triangulation.</p>
+<p>This triangulation, to serve as a framework for a large scale city survey, was commenced in 1911-12. It has now been completed and supplemented by precise traverse work. The framework comprises 112 permanent points distributed over the city and island. The positions of 65 of these have been determined by triangulation based on a side of the Bombay Longitudinal Series. Of the remaining points, the co-ordinates of 26, situated in the southern and central portions of the island, have been found by running traverses between the triangulated points. The positions of 21 points in the northern part of the island still remain to be determined by traverse.</p>
+<p>On account of the difficulty of devising and erecting signals for observation in the densely crowded portions of the island, the determination of co-ordinates by the methods of triangulation could not be effected for all the points it was proposed to introduce into the framework. Re-course had, therefore, io be made to traverse operations. ‘To obtain the requisite degree of precision, the steel 100 ft. tapes which were used (invar tapes not being available at the time) were compared daily with a standard of length laid down between brass plates set in the verandah floor of a suitable building; the temperatures of the tapes were determined from time to time during the day’s work; the tapes were strained by the action of weights suspended over pulleys and auxiliary apparatus, reference marks, observation signals, etc., were specially designed. Tn the computations, corrections for the temperature of the tape at the time of observation have been applied and all linear measurements have been reduced to terms of the standard length. Final results are not yet available, but it may be of interest to note that the difference found between two linear measurements of the same traverse line made on different days amounted to 0:06 ft. in 5,131 ft., the ratio of difference to length measured being thus 1/85,500,</p>
+<p>Kashmir.</p>
+<p>Indo-Russian connection. Hunza Valley.</p>
+<p>In 1909, the International Geodetic Conference passed a resolution embodying the desirability of establishing a junction between the Indian and Russian systems of triangulation. Accordingly, during the summer months of 1911, reconnaissances were undertaken of the country intervening between the Kashmir Principal Series and the Pamirs with a view to discovering a practicable route to be followed in making the connection. Three schemes were suggested to the officers entrusted with the reconnaissances. The first was to extend the Kashmir Principal Series as far as the Sakiz Jarab range, on which stations would be established to the east of the Darkot pass. From these points, it was hoped, observations might be made to Concord and Salisbury peaks on the Afghan Russian border, which peaks would he included by the Russian observers in their triangulation on the Pamirs, The investigation of the practicability of this scheme was undertaken by the late Lieutenant Bell, R.E. He reported that the main chain of peaks of the Sakiz Jarab range was inaccessible and that the hills immediately to the south, only a little less difficult to negotiate, though they offered a satisfactory view to the north, were hidden from the south by high inaccessible masses effectually obstructing triangulation carried from the terminal points of the Kashmir series. A second scheme involved the carrying of secondary triangulation from the principal series up the Yasin and Karamber valleys to the neighbourhood of the Gazan and Bhort passes, from which the Concord and Salisbury peaks might be visible. It was found that such triangulation could be carried as far as Harmot, but that, beyond this place, the valley narrows between precipitous hills to such an extent as to render further progress impossible, The third alternative scheme was for secondary triangulation to break off from the principal series just south of Gilgit and to follow the Hunza and Kanjut valleys as far as the Kilik and Minktaka passes and from thence to extend over the Taghdumbash Pamir to a junction with the Russian points. This was found to he practicable. The valley as far as Hunza is comparatively open and the hills, though difficult, not inaccessible. Beyond Hunza, though the valley narrows somewhat, fairly well-conditioned figures can still be laid out as far as Misgar. Here in order to obtain triangles of sufficient length of side the series has to turn westward, out of the valley, and, bending again in a northerly direction, approach the Kilik pass from the south-west. From this pass the triangulation can he easily carried across the Taghdumbash Pamir to the Russian points near the Beyik pass.</p>
+<p>It proved to be impossible to complete the whole of this connection in the season of 1912. The season was a short one and the detachment was continually hampered by unfavourable weather. Further, the death of Lieutenant Bell, R.E., who was in charge of the operations, caused a short cessation of the work and a dislocation of the arrangements made for its execution. The whole course to be followed by the triangulation was, nevertheless, reconnoitred in detail and, except for a distance of some 30 miles, the stations were selected and built. At a few of the stations at the northern and southern ends of the series observations were completed.</p>
+<p>Operations were suspended between the end of October 1912 and May 1913, when the detachment returned to complete, it is hoped, the observations remaining to effect the desired connection.</p>
+<p>Note on the Base Line Apparatus of the Survey of India.</p>
+<p>As the Survey of India is now, after an interval of 32 years, about to turn its attention once again to base line operations, it may, perhaps, be of interest to review the past connections of the Department with work of this nature, more particularly in regard to the apparatus used, and to consider briefly the methods and equipment that will be employed in the measurements about to be undertaken.</p>
+<p>When considering the past base line operations of the Survey of India, we find they fall into two groups, one covering measurements made between 1800 and 1825 and the second those between 1830 and 1870. From the end of the period covered by the second group till the present time, excepting one base measured in 1881, no operations of the kind have been undertaken.</p>
+<p>We are now on the eve of a period which will give us a new group.</p>
+<p>The triangulation has extended both to the east and to the west considerably beyond the network controlled by the base lines of the second group and additional lines for the verification of the new figures have</p>
+<p>» eae I been among the most prominent of geodetic desiderata during the past decade. Between 1802 and 1825, during the first phase of development of the Survey of India, eleven base lines, the first operations of the kind carried out in India, were measured by Colonel Lambton. They were used to control the great network of triangulation which was then being extended over the southern portion of the peninsula, from Cape Comorin as far north as the parallel of 19°, for the purposes both of geodetic research and of topographical surveying. Below the latitude of 16°, eight of these base lines were distributed at intervals of from 90 to 250 miles over the whole area of the peninsula. The remaining three lines were situated close to the meridian of 78°, between latitudes 16° and 24°, and were intended as checks to triangulation carried out mainly for geodetic objects. The apparatus then available consisted of two 100 ft. steel chains, by Ramsden, and a 3 ft. brass scale made by Cary. One of the chains, received by the Survey in 1802, having been compared with the ‘ standard in London ’’ was never used in the field, but was maintained as a standard of reference with which the older chain was compared from &lt;4 one time to time. This latter chain had a curious history, having been originally destined as a present to the Emperor of China and refused by him. It was afterwards taken to Calcutta where it was bought by Lord Clive, then Governor of Madras, and made over to Colonel Lambion.</p>
+<p>The manner in which the measurements were performed was not always the same. At some of the base lines the chain was laid in a series of five wooden coffers, supported on posts and adjusted to the horizontal from end to end. The chain was strained by the weight of an 8} inch shell suspended from the forward end, the rear end being attached to a post by a device which permitted of adjustment of the rear defining mark over a reference mark on the ground. The transference of the defining marks to the ground was effected by means of a plummet. Five thermometers were placed alongside the chain in the coffers and the mean temperature indication was recorded. At other bases, the coffers were dispensed with, and the chain, laid on the ground carefully prepared beforehand, was strained by two small capstans. The tension thus produced could not be estimated nor regulated.</p>
+<p>rvey, these chains were unsatisfactory.</p>
+<p>As linear units for geodetic su During the latter half of the period of their use, doubt gathered about</p>
+<p>‘There was no satisfacthe assumed invariability of the standard chain. tory means of checking its length and, in addition, there arose uncertainty as to the unit that had been employed in laying off its original length. Efforts were made to determine the amount of variation of the chain by periodical comparisons against a 100 ft. length laid off on a low wall by means of Cary’s 3 ft. brass scale and a large beam compass, @ procedure not calculated to lead to results of the precision requisite in operations of this nature. The results of these experiments threw suspicion on the accuracy of the comparisons and on the value assumed as the original length of the chain and led to a decision to reject the bases measured with it, as being insufficiently accurate for geodetic purposes and to obtain more efficient apparatus for the measurement of new lines on which to base the geodetic triangulation. This decision put a period to the first group of base line operations.</p>
+<p>the lines which form the second group, the</p>
+<p>For the measurement of</p>
+<p>1830, two standard 10 ft. bars of wrought survey acquired, about the year iron and the Colby apparatus of compensated bars and microscopes. The bars were designated A and B and were of simple design. The section was a rectangle, 2 inches in depth by rather less than 1 inch in breadth, the ends of the bars being cut away to half their depth to allow of the defining dots, marked on platinum plugs, being placed in the neutral axis. Each bar was supported by rollers at one-quarter and three-quarters of its length.</p>
+<p>Bar A became the Indian 10 ft. standard while Bar B appears to have been used as a means of comparing the Indian standard with those of other geodetic surveys. Bar A remained in India till the year 1908 and was used at the eleven base lines measured between 1832 and 1870, and in 1881. In February 1908 it was sent to Sevres to be compared with the international metre and returned to India in November of the same year. Bar B was sent to England in 1843 and was made over to the Ordnance Survey. Between that date and 1865, it was compared with the Ordnance standards and, by Capiain A. R. Clarke at Southampton, with the 10 ft. supplementary bars /, and /; which were made for the Great Trigonometrical Survey in 1864.</p>
+<p>From these comparisons, the relation between Bar A, defining 1() Indian feet, and the English standard yard was found to be—</p>
+<p>Bar A =3°33331886 times the yard at 62° F,</p>
+<p>This value was determined by combining Captain Clarke’s results with quantities observed by officers of the Great Trigonometrical Survey at Dehra Dun. Into its derivation, comparisons involving the Bars B and / were necessarily introduced.</p>
+<p>Viewed in the light of modern comparisons, the precision of this quantity cannot be highly rated. The comparison was not a direct one: it was built up of observations some of which were made in 1865 at Southampton, others between 1867 and 1870 at Dehra Dun. Between the two periods, the bar /s: which formed a link in the chain of comparison, made the voyage from England to India, and whether, during the period between the observations in England and those in India, the bar underwent any change of length there was no means of ascertaining. The bars were of materials possessing large coefficients of expansion and the precise determination of their temperatures during comparison was of the highest importance; the means then available, however, of ensuring steadiness of temperature and of providing that the thermometer reading should truly indicate the temperature of the metal bar must, to-day, he considered imperfect. In addition, judged by modern standards, the defining marks on Bar A cannot be held to admit of precise comparison. These marks are dots graved by a needle in platinum plugs and, when compared with the fine lines cut on a modern standard, they appear of excessive size, imperfect both in quality of outline and in shape, However, this question of the relation of the Indian to foreign standards was, at the time, mainly academic. The uniformity of unit that now exists among associations and departments occupied in geodetic research had not yet established itself. There was no necessity for the reduction of our measurements to terms of any foreign unit. Bar A was accepted, not as an intermediary, but as the ultimate unit, whatever its length might be, of the Indian Survey. The junction of the Indian Survey with foreign operations was a factor so distant in the future as to be of negligible weight in considering methods and equipment. The lengths of the base lines were first measured by the Colby apparatus and afterwards reduced to terms of Bar A by means of the relation of the Colby bars to this standard. The Colby apparatus consists of a set of six compensated bars and microscopes, the lengths of each of which was determined by comparison with the standard. A detailed description of the apparatus and the method of its use is given in the departmental records and it will be sufficient to remark here, that the term ‘‘ compensated ’’ was used in view of the fact that, in the construction of the bars and microscopes, advantage had been taken of the differences of the thermal expansions of brass and iron to devise an apparatus which would, theoretically, indicate a certain invariable length unaffected by changes of temperature.</p>
+<p>The comparisons between the Colby bars and the standard A were made by bringing each bar in succession into the line joining the focal points of two microscopes erected, at a distance apart closely approximating to 10 ft. on masonry pillars. Micrometer measurements were then made with each microscope to the defining dots of the bar adjusted below it. A comparison of the measurements thus made gave the linear relation between the bars. The temperatures of the latter were assumed to be those indicated by thermometers, the bulbs of which were placed in small wells cut in the body of the bar and filled with mercury or oil to provide contact between the metal of the bar and the bulb. Some provision was made to procure steadiness of temperature during the conparisons by enclosing the bars in wooden cases, by protecting the comparison room from the sun’s rays and by preventing the admission of the outer air.</p>
+<p>Between 1832 and 1869, ten bases, all but one of lengths varying from 6'4 to 7°9 miles in length, were measured with this apparatus, one of them being the old chain measured base at Sironj. They served to control the geodetic triangulation which, in 1870), had extended over the whole of India Proper. Since 1870 only one base line has been measured. This was in 1881, at Mergui, to provide a linear datum for the operations about to be carried over Burma.</p>
+<p>On these eleven bases, from 275 to 750 miles anart. depends the whole of the triangulation of the Survey of India, as it now stands.</p>
+<p>During the last thirty years this triangulation has spread over Burma, on the east, and Baluchistan, on the west. In the north-east of Burma the triangulation has reached a point 700 miles from the nearest base in India and 1,000 miles from its own base in Burma. In the west ot Baluchistan, there is triangulation 700 and 800 miles, measured along the chains of triangulation, from the nearest Indian bases. The necessity for providing some check for all this outlying triangulation, in the shape of additional base lines, has given rise to the third period of base line operations upon which we are about to enter.</p>
+<p>The measurement of new base lines reopens the question of standards und measuring apparatus, questions, in some respects not so easy of solution to-day as they were eighty years ago. The science of geodesy has developed enormously, even in the last forty years, in ‘matters connected with both methods and instruments. The range of materials and design of apparatus from which selection has to be made is greater now than formerly and, at the same time, greater care has to be exercised in making the selection as the criteria of good work have become more exacting. The creation of an International Geodetic Association has so stimulated interest and endeavour in the various branches of geodesy that, though sympathy and co-operation have been thereby fostered, questions which formerly roused merely local discussion, now attract widespread attention and possibly draw a greater variety of opinions to be weighed and considered. Moreover, in India, we are now effecting our first junction with a foreign system of triangulation and it is probable that in the not distant future we shall form other connections both to east and west, and matters, at one time only affecting ourselves and admitting of a purely local solution, must now be considered with a wider outlook.</p>
+<p>When we came to enquire into the standards of accuracy now established abroad, the necessity for the adoption of such standards, and the possibility of attaining the necessary precision with our existing apparatus, it became quite evident that the old base measuring apparatus would have to be discarded. The lowest degree of precision now required in the case of a geodetic base may be represented by ogni and a failure to attain this standard would almost certainly lead to the subsequent geodetic operations being considered as of almost negligible value, The Colby apparatus is unable to attain this degree of precision. The “*compensation ” principle involved in its construction, though sound in theory, was impossible of perfect materialisation. Though the thermal expansion of the Colby unit had been reduced to a very small quantity, the effects of changes of temperature had not been eradicated entirely. There was difficulty in ascertaining the temperature of the components of the unit and it had to be assumed that the temperature was the same for each component. The changes of temperature during field operations were often considerable and the validity of this assumption was very doubtful. Moreover, by reason of the complexity of the apparatus, the many adjustments that had to be made and the cumbrous nature of the pieces, the field practice was laborious and slow. Though, in its day, it was probable the best base measuring apparatus that had been devised, it must now give way to modern apparatus more portable and simple, yet, at the same time, permitting of the attainment of a higher degree of precision. The apparatus generally in vogue to-day is designed, in one form or another, to apply Jaderin’s system of measurement by wires hung in catenary. This type of apparatus, simple of construction, has been found to combine high accuracy with great portability, rapid progress anc simplicity of field procedure. It is an apparatus of this nature that has been chosen to supplant the Colby bars. But, entangled with the question of measuring apparatus was that of standard and unit. The accuracy of a measurement with any base line apparatus depends ultimately on the precision with which a certain length can be laid off with the basic standard. It had to be considered whether the precision attainable in an operation of this kind made with the present 10 ft. Bar A was of a degree that allowed full advantage to be reaped from the accuracy of measurement attained by the wires themselves; whether the quality of Bar A, as a standard, was sufficiently good to justify its being used in combination with the new apparatus. The enquiry into these matters made it evident that the precision attainable by the intermediary instrument, that is to say, the apparatus with which the actual measurements will be performed, is of a higher order than that inherent in the ultimate unit, the standard, and the retention of the latter could not be justified. It was necessary to declare as obsolete, not only the Colby bars, but also the standard Bar A of 1832. Both measuring apparatus and standard having to be replaced by modern types, the question arose whether this new equipment should be in terms cf the foot or the metre. For the sake of simplicity in the operation of comparing base line apparatus with standard, all the equipment should be in terms of one and the same unit. For the purposes of geodesy, it was immaterial which unit was adopted, but, in consideration of the fact that the metre has been adopted now by practically all other geodetic bodies and for the sake of uniformity and the simplification of discussions dealing with work common to our own and to other systems of triangulation, in which the metre would most probably be the unit, it seemed desirable to abandon the foot and to adopt the metre.</p>
+<p>The outcome of the decision to use the metre as the unit of future operations will be that the base line measurements of the third group will be in terms of an abstract unit, whereas those of the second group were in terms of a concrete unit, Bar A.</p>
+<p>The change of unit having been decided upon, new metre standards und base line apparatus were designed and constructed for the Survey of India. The equipment of standards consists of two 4-metre bars, one of invar, the other of nickel-steel (42 per cent, nickel) and two one-metre bars, one of invar and the other of pure nickel. They are all of the same type of section, a flanged H with the defining graduations cut on the upper surface of the cross bar. The 4-metre bars are graduated at every metre of their length, permitting of the determination of their linear value in terms of the one-metre bars.</p>
+<p>If it be found that the use of a 4-metre bar is necessary in the field, the invar bar will in all probability be employed as the field standard while the Ni-steel will be maintained in Dehra Dun as a reference bar.</p>
+<p>The most important desiderata in regard to a standard bar are a small thermal expansion and a great molecular stability. So far no metal or alloy has been found to combine in itself these two characteristics and it is to allow us to profit by the advantages conferred by both that two 1-metre bars have been provided. The invar bar, having a small thermal expansion, is little susceptible to changes due to temperature variations, while the nickel, though having a much larger coefficient of expansion, is more stable than the invar and less subject to molecular changes.</p>
+<p>The length of each 1-metre bar has been determined in terms of the international metre.</p>
+<p>Modern ideas of accuracy and the high degree of refinement attained in the construction of standards of length and observing instruments demand the taking of extreme precautions in the carrying out of bar comparisons. ‘The chief difficulties to be contended with arise from changes and irregular distribution of temperature and, consequently, we find in modern comparators elaborate devices for ensuring steadiness and controllability in this respect. The old type of comparstor existing at Dehra Dun, in which bars under comparison were but indifferently protected from temperature disturbances, will be replaced by apparatus permitting of the control of temperature to 0°01 C. and by which almost perfect uniformity of temperature distribution is secured. The description of this new comparator is briefly as follows : — On two masonry pillars, about 2 ft. high and 16 ft. apart, rests an iron box-girder, suitably protected from the effects of changes of temperature. Held in mountings capable of movement along the face of this girder, are two microscopes fitted with micrometer eye-pieces. The mountings can be clamped at any point on the girder, permitting of the microscopes being placed at any distance apart from 0°5 metre to 4 metres, Below the girder, on rails laid transversely to its length, travels a platform carrying two tanks, each about 14 ft. long. These tanks are fitted to receive the bars under comparison. One tank will accommodate two bars, side by side, while the second will take only one, the bars being so placed as to be entirely immersed when the tanks are filled with water. In connection with the tanks are motor-driven pumps, capable of circulating the whole of the water in the tanks in 90 secs. In the circuit between the pump and the larger tank are an electric heater and a thermostat. By the operation of the former, the temperature of the water can be raised by rather more than 3° C. per hour. The thermostat is designed to automatically control the action of the heater so that, when the water has been brought to any required temperature, it can be steadily maintained within 0°01 C. of this point. The temperature is indicated by several thermometers placed alongside the bars.</p>
+<p>The smal] tank, having no heater, is designed to maintain the bar within it at a steady normal temperature. The larger tank provides the means of raising one or two bars to, and keeping them at, any temperature, for the time being abnormal.</p>
+<p>By suitably selecting the positions of the microscopes on the girder and traversing the platform along the rails till a bar arrives in the correct position below the microscopes, micrometer observations can be made on the terminal graduations of the bar. If two bars are brought in succession under the microscopes, comparative readings can be made which will allow of the length of the one being deduced in terms of that of the other.</p>
+<p>The provision of two tanks, in one of which the temperature may be regulated as desired, makes it possible to carry out a series of comparisons between two bars, one of which is maintained at a constant normal temperature for the whole duration of the observations, while the other is brought to a different temperature for each comparison of the series. Utilising the length of the bar under constant temperature as a datum for the time being, the length of the second bar at varied temperatures can be determined and the characteristics concerning its dilatation investigated.</p>
+<p>By placing both bars under comparison in the same tank, determinations can be made of their relative lengths at any and the same temperature.</p>
+<p>The comparator thus affords means of investigating the coefficients of expansion of the bars and of determining their lengths in terms of an adopted standard.</p>
+<p>The base measuring apparatus consists of a set of 24-metre invar wires designed for use by Jiderin’s system.</p>
+<p>The determination of the length of a base necessitates the adjusting of the wire in successive positions which, starting from one end of the base, finally close on its further terminal. In each position of the wire the points defined by its limiting graduations are indicated by adjustible reference marks. The mark indicating the forward graduation of the Wire in one position becomes the point to which the back graduation must be made to correspond in the next successive position. The determination of the true distances between these reference marks in each position constitutes the fundamental operation in the measurement of a base.</p>
+<p>In each position, the wire is hung “in catenary,’’ supported on two pulleys and strained by the action of weights.</p>
+<p>The final length of the base is derived by combining the individual measurements given by each of the set of, generally, three wires.</p>
+<p>To arrive at the length of the base, it is necessary to know the relation of the distance between the terminal graduations of the wire when hung in ecatenary, to the ultimate standard. To obtain this relation between our 24-metre wires and the international metre, a 24-metre comparator will be erected in Dehra Dun. The comparator consists of seven microscopes, securely mounted at intervals of 4 metres along a low masonry wall. Below the microscopes are laid rails along which travels a cradle designed to carry one of the 4-metre bars. By moving the cradle along the rails and thus bringing the 4-metre bar opposite each of the 4-metre intervals between microscopes, in succession, and by taking micrometer readings with each microscope of the bar graduation below it in the successive positions of the bar, it is possible to determine the distance separating the extreme microscopes in relation to the length of the 4-metre bar, which, by means of the 4-metre comparator, can be ascertained in terms of the international metre, as represented by the 1-metre standards.</p>
+<p>Having determined the length between the extreme microscopes in metres, to get the length of each wire, all that remains to be done is to suspend each wire, in turn, below these microscopes and observe the positions of their defining graduations.</p>
+<p>It will not be necessary to move this 24-metre comparator and a 4-metre bar into the field to the site of the base line to be measured. The procedure to be followed will be to standardise six wires at Dehra Dun, before leparture for the field ; on arrival at the base line, to lay out a 24-metre length between suitable marks on masonry pillars by means of three of the wires, which will, henceforth, not be used in the actual measurement of the base but be maintained as reference wires for the periodical checking of the distance between the marks on the pillars, the field comparator. The remaining three wires will be used to measure the ‘base, their lengths being compared daily with the field comparator. On re-wee turn from the field all six wires will again be standardised by means of the 24-metre comparator and thus a check obtained on any variations of length which may have occurred in the field.</p>
+<p>PENDULUM OPERATIONS. During the season 1912-13 measurements of gravity were made at 14 stations along a line extending from Bhopal to Khurja, near Bulandshahr, including Kalianpur, the station of origin of the Indian triangulation. The results are shown in the summary. The three last columns in the summary need to be explained. The first, headed (g.—y,) shows the amounts by which gravity is in excess or defect on the assumption that surface masses have no effect thereon, the height of the station being alone allowed for in deriving g., the value of gravity at sea-level, from g the observed value. This method of reduction is sometimes known as the free air method. The second (y,—,) shows the excesses or defects on the assumption that all visible masses are of mean surface density and are entirely uncompensated. ,'’ is derived from g, by the application of Bouguer’s rule. Unless otherwise stated it is these residuals that are referred to in the subsequent discussion of results. The third column g—, gives the residuals based on Hayford’s hypothesis of isostasy or underground compensation of surface masses. We have now completed a chain of stations along the meridian of 78° from Mussoorie (latitude 30° 28") to Amraoti (latitude 20° 56’), a distance of about 650 miles, and it may be interesting briefly to review the results. From Mussoorie to Gesupur (latitude 28° 33’) the defects of gravity decrease rapidly from “11 to 02 dynes. Between Gesupur and Khurja we find a rise to ‘04 and from thence to Agra the negative residuals again decrease, becoming positive at the latter station. Between Agra and Bina we find 2 belts of deficient gravity or ‘‘ valleys’? separated by a positive area or “‘ridge.”” From Bina io Amraoti we have a succession of positive values with only two small negatives at Bhopal (004) and Shahpur, latitude 22° 12’ ('005). The existence of this area of excessive gravity, often called the hidden chain, was deduced by Colonel Burrard in 1901 from the evidence of the deflections of the plumb Jine. The pendulum has verified it, and this year the northern edge has been located between Kalianpur and Goona. This fact lends strong probability to the assumption that the deflection of the plumb line at Kalianpur is southerly. It is interesting also to note that the positive areas at Sipri and Agra and the sudden change between Khurja and Gesupur are indicated by the plumb line deflections in these localities. This seems to show that the variations of density which produce these abnormalities are situated near the surface.</p>
+<p>Mention was made in last year’s report of the investigation of the isostatic correction to gravity results. This has now been extended and about 40 stations have been dealt with. Generally speaking the effect of this new method of allowing for the effects of the topography is to decrease negative residuals and increase positive ones at all stations except those near the sea coast. At coast stations positive residuals are decreased. At stations which are distant both from the sea and from mountains the change amounts to from 0°03 to 0°05, but near the sea and near mountains much greater changes are produced. The following table shows a few of these changes :—</p>
+<p>90'—Yo g-y</p>
+<p>Station. Locality. -~|—_——] Cheage</p>
+<p>Bouguer. Hayford. Mussoorie, . Onthe edge of the Himalnys =.) —-110 +075 4-195 DebraDun . .. miles from Himslaya . —126 +29 4-155 i - 4) =095 —-007 +-088 Gemupur. . .'180, 4 -020 +020 4-049 Chars 2. 1890 4» » » andooast; +009 +030 +-021 Madre... =, Onecoust . 0. Ow, .| +0l4 -025 —039</p>
+<p>As will be seen from the summary of results and the table above the great majority of the Hayford residuals are positive. This merely means that another formula for computing Yo: the normal value of gravity at sea-level, will have to be used. The point to be noted is that the Bouguer residuals are as a rule negative near hills and positive near the coast and that the new method will reduce the residuals in each case. Local anomalies, such as have been found during the last season, will, however, not be affected.</p>
+<p>+ ee er op hia rc “ 4 was Mani on || 8 lua a eons</p>
+<p>HOt) st0O- 800.0— LeL-OL8 riros ectece Te0-+ 0.0 ner 820-626 s19 e008 tee ee |* qNBjiy</p>
+<p>Wot [&#36;0.0- Of00- Sor.6u8 Ost-626 ‘ ereee 90+ smo 0.04 eo0-ces ero £9 19 22 OL HL 8 i * ean</p>
+<p>£90.4+ Woot too.04 896-846 993.876 61626 900.— 1200- SF1.0+ omecs esate ||| Oe ee were * radig wont sneieill [memes bonnie eas es00ue 10. o00- 9900+ cansas zea wee: mes andyoqa eo0.+ 1000- eto0+ cores roreze 81828 G10+ os00- ' es00+ j ewoce 202 era mmm," amex</p>
+<p>= |e eee poen @O1826 = OCT-6:8 OGO.+ ra00- sme+ smoase me moose spon |* stu soe Hoor ar wesw ames — wesls no- soo- |roro+ sizes out corde tae sedewina</p>
+<p>= oo.o+ waese seest5 168K conF woo ozo some Sse'L wH IL RL IF OL YE . + sony</p>
+<p>“se me 0.0% soe.sus eoe.ecs 86810 400. (gsoo- ovrot somate oos't et ut 42 eee re + wu00p tot [emo Jcono+ voseis veces ensue one aa0- “atto+ viese5 Oot" OE Be wwe |” sodyiwt</p>
+<p>“oe woot Tet Wenn coves — ownsze sent — ce0.0- omet ose os cvecue wosss * * pueue</p>
+<p>8+ 6100— isooo+ groese gesze ; sions g1o.+ 0.0 1000+ sons 880 a EL BE see —</p>
+<p>Wor [root eoot cones emoce cores stot e100 (Csoo+ jerome «S| WORE OF OL LE + wsy a= peg 6=°6 ese se ‘| BOA NOMA EHOD SI-CI6T ‘8nns04 fo Krung</p>
+<p>(q ets 1690004 1) 00 820 °h</p>
+<p>LEVELLING OPERATIONS.</p>
+<p>During the year 1912-13, the following lines of precise levels were run :—</p>
+<p>(a) In Kashmir.</p>
+<p>Kohala to Srinagar.</p>
+<p>Srinagar to Islamabad.</p>
+<p>Islamabad to Phalgam.</p>
+<p>Srinagar up the Sindh Valley.</p>
+<p>Srinagar towards Bandipur.</p>
+<p>Srinagar towards Shopian.</p>
+<p>(b) In the Punjab.</p>
+<p>Multan to Mahiwala.</p>
+<p>Ambala to Jagadhri.</p>
+<p>Delhi to Hodal.</p>
+<p>Murree to Kohala.</p>
+<p>(c) In the United Provinces.</p>
+<p>Jagadhri to Meerut.</p>
+<p>Meerut to Delhi.</p>
+<p>Hodal to Muttra.</p>
+<p>(d) In Bengal.</p>
+<p>Comilla to Chittagong. Brahmanbaria vid Ashuganj, Bhairab, Dacca and Goalundo to Faridpur; crossing the Meghna, Lakhya, Dhaleshri and Padma rivers, distances across being, respectively, 65, 35, 52 and 109 chains of 66 feet. To cross the first three rivers, the “‘ target’? method was adopted, and for the last, vertical angles were observed. The line Dacca to Mymensingh had been included in the programme, but it was not found possible to complete it. It will be completed in 1913-14.</p>
+<p>(e) In Burma.</p>
+<p>Henzada to Bassein along the left bank of the Ngawun river.</p>
+<p>Pegu to Mokpalin. In the programme it had been intended to carry this line on to Magwe which would have completed the first circuit in Burma, but owing to stress of weather, work was stopped at Taungdwingyi, some 60 miles distant from Magwe. It will be finished in 1913-14. The line Thazi to Taunggyi had also been included in the programme, but it was not found possible to take it up. It is now intended to complete it in 1913-14, In addition to the above lines of precise levelling, about 41 miles of single levelling were carried out at Darjeeling, in the cantonments of Takdah and Lebong and in the Happy Valley landslip-area, as an aid for the surveying of contours for large scale maps of these places.</p>
+<p>TIDAL OPERATIONS, During the year tidal registrations by automatic tide-gauges have been continued at the following ports, with satisfactory results : —</p>
+<p>Aden, Karachi, Apollo Bandar (Bombay), Prince’s Dock (Bombay),</p>
+<p>Madras, Kidderpore, Rangoon, Moulmein, and Port Blair.</p>
+<p><em>Scan pages 75–92 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report_of_the_Board_of_Scientific_Advice.../nid=2663505">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="geology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. GEOLOGY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. GEOLOGY
+</div>
+</div>
+</a>
+<a href="botany.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. BOTANY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. BOTANY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
